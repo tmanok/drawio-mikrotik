@@ -4043,19 +4043,45 @@
           "product_name": "LtAP LR8 LTE kit",
           "product_code": "RBLtAP-2HnD&R11e-LTE&LR8",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/ltap_lr8_lte_kit",
-          "research_notes": "Compare LtAP chassis and LoRa/GPS/LTE external ports; distinguish included accessories from unit.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "Official product dimensions 170 × 162 × 40 mm. The open-bay product photo and annotated OEM brochure LtAPLR8LTEkit_230204.pdf identify separate LoRa and GPS female SMA bulkheads. The base LtAP gallery shows only the GPS bulkhead, confirming a distinct usable external port layout. The product listing and conformity declaration name the unsuffixed LR8 SKU; the product page separately labels performance data LR8r2.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2022_xl.webp",
+              "native_resolution": "1301 × 1200",
+              "orientation": "enclosure",
+              "inspected": true,
+              "evidence_notes": "Recessed top lip, ribs across the cover, LED openings and embossed brand."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2026_xl.webp",
+              "native_resolution": "1500 × 1200",
+              "orientation": "open connector bay",
+              "inspected": true,
+              "evidence_notes": "DC, 4-pin automotive, USB Type-A, RJ45 PoE-in, DE-9 male RS-232, LoRa and GPS SMA, plus three SIM slots."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2024_xl.webp",
+              "native_resolution": "1500 × 1200",
+              "orientation": "underside",
+              "inspected": true,
+              "evidence_notes": "Aluminium mount and honeycomb recess; underside has no external cable interfaces."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.svg",
+          "xml_path": "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.svg": "1f9b776e3cf8397d294f9db9a8107291412c3c76",
+            "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.xml": "a0291c0d0b936ca528fe08ef0eed1a30fc7e6e44"
+          },
+          "library_title": "RBLtAP-2HnD&R11e-LTE&LR8",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "3c3807bdc906504fb6cc25fcd94a33fdb36f3d98"
         },
         {
           "id": "mt-0169",
