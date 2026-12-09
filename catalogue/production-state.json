@@ -3956,19 +3956,38 @@
           "product_name": "Chateau LTE7 ax",
           "product_code": "S53UG+5HaxD2HaxD-TC&R11e-LTE7",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/chateau_lte7_ax",
-          "research_notes": "Confirm exact LTE7 revision and compare other Chateau chassis before deciding alias.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "Manufacturer brochure ChateauLTE7ax_260101.pdf confirms 240 × 156 × 44 mm. The rear label and official specification confirm the fifth jack is 2.5G; the separate non-ax Chateau LTE7 has five 1G ports. The front/rear stencil depicts seven cable connectors. The modem Micro SIM slot is documented in the manual and omitted from the cable elevations.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2558_xl.webp",
+              "native_resolution": "893 × 1200",
+              "orientation": "front oblique",
+              "inspected": true,
+              "evidence_notes": "White housing with upper and lower grille, two paddles, front status LEDs and MikroTik branding."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2559_xl.webp",
+              "native_resolution": "1244 × 1200",
+              "orientation": "rear",
+              "inspected": true,
+              "evidence_notes": "Reset, DC barrel input, four Gigabit RJ45 and one 2.5G RJ45, vertical USB Type-A receptacle and Mode."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.svg",
+          "xml_path": "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.xml",
+          "artwork_fingerprints": {
+            "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.svg": "91872e27ca159b56b254977b91a51a9e97e4b0c8",
+            "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.xml": "3369f4ca8fe9d26c03fb3062f9771aa84cc91643"
+          },
+          "library_title": "S53UG+5HaxD2HaxD-TC&R11e-LTE7",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "2966a6a00fbeedde0d6231249ae7e1fec1bab2da"
         },
         {
           "id": "mt-0158",
