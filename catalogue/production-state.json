@@ -4198,7 +4198,7 @@
           "initial_csv_status": "queued",
           "status": "BLOCKED",
           "product_page": "https://mikrotik.com/product/RBSXTG-5HPacD-HGr2",
-          "research_notes": "The manufacturer lists RBSXTG-5HPacD-HG even though its product URL ends HGr2. Manufacturer specification identifies the international SKU, 140 × 140 × 105 mm housing, one 1GbE PoE-in jack and one USB Type-A receptacle. Official MUM slide 33 shows the HG5 ac radome and the closed rear cover on a pole. The manufacturer overvoltage guide covers the SXT ac family, but does not identify an open HG5 ac bay photo.",
+          "research_notes": "The manufacturer lists RBSXTG-5HPacD-HG even though its product URL ends HGr2. Manufacturer specification identifies the international SKU, 140 × 140 × 105 mm housing, one 1GbE PoE-in jack and one USB Type-A receptacle. Official MUM slide 33 shows the HG5 ac radome and the closed rear cover on a pole. The manufacturer overvoltage guide covers the SXT ac family, but does not identify an open HG5 ac bay photo. The HG-specific setup guide puts Ethernet and reset behind a sliding door without a connector illustration. An RF exposure exhibit for FCC test 170511 explicitly identifies RB SXT HG5 ac (17.4 dBi) and has the same test number and serial pair as external photo exhibit 3433287, whose cover labels the equipment RBSXTG-5HPacD. This makes the external exhibit a specific HG lead; the paperwork alone does not establish the mounted connector layout.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/1043_xl.webp",
@@ -4213,6 +4213,13 @@
               "orientation": "closed rear oblique (manufacturer presentation)",
               "inspected": true,
               "evidence_notes": "Identifies HG5 ac with pole bracket and cable exit; door remains closed."
+            },
+            {
+              "url": "https://www.i4wifi.cz/img/i4wifi/overvoltage_instructions_01_2016.pdf#page=185",
+              "native_resolution": null,
+              "orientation": "SXT ac family disassembly and PCB, pages 185–187",
+              "inspected": true,
+              "evidence_notes": "The manufacturer's repair photos show the side seam, the radome removed and the connector components on a removed PCB. They do not identify the photographed housing as the HG ac revision or show the ports seated in its open bay."
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL_CLOSED_ENCLOSURE_ONLY",
@@ -4223,10 +4230,10 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [
-            "No accessible exact-variant open connector-bay image or dimensioned bay drawing. The official XL gallery and MikroTik MUM slide 33 show the closed enclosure. The product specification confirms a Gigabit PoE-in RJ45 and USB Type-A, but does not show their mounted locations or orientation. The SXT series guide identifies a sliding door. The 2017 FCC photo exhibit describes the base RBSXTG-5HPacD and external-photo downloads returned HTTP 403. The accessible open-door TechnoTrade photo is also the base SXT 5 ac. Do not copy that bay into this HG stencil without exact-variant evidence."
+            "No visually verified exact-revision view or dimensioned drawing shows both the 1GbE PoE-in RJ45 and USB Type-A installed in the open HG bay. MikroTik's SXT ac repair manual shows a removed family PCB, and the HG setup guide specifies the Ethernet/reset door without showing port positions. The FCC 170511 RF exposure exhibit specifically names the HG5 ac; direct PDF downloads of the associated external photos 3433287 returned HTTP 403, and accessible exhibit text does not identify connector placement. The open-door TechnoTrade photograph depicts the shallower base model."
           ],
           "alias_target": null,
-          "checkpoint_expected_parent": "4121958f675059f92b00afbdb65840b27a4550fb"
+          "checkpoint_expected_parent": "caa2918b782f7dc261155d9b5445c8255a2547cf"
         }
       ],
       "consumed_review_labels": [],
