@@ -4134,19 +4134,31 @@
           "product_name": "RB411AR",
           "product_code": "RB411AR",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RB411AR",
-          "research_notes": "Bare board; inspect board top, connector side, exact mounting holes and interfaces; do not invent enclosure.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "Official user guide rb411ARug_130544.pdf gives a 105 × 105 mm PCB, one passive-PoE Fast Ethernet RJ45, a male DE-9 RS-232 console, DC barrel input, MiniPCI socket and MMCX. Official design archive RB411dim_130550.zip provides the board and edge elevations and positions of the four holes. The exact RB411AR gallery top view supplies the RF can, PCB layout and six-LED row.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/675_xl.webp",
+              "native_resolution": "1100 × 1200",
+              "orientation": "board top",
+              "inspected": true,
+              "evidence_notes": "Bare PCB with four mounting holes, integrated RF can and MMCX, MiniPCI socket, three edge ports and six-LED row."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/RB411AR.svg",
+          "xml_path": "vector-sources/RB411AR.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RB411AR.svg": "d219b8f3f0d536b2533cd8af91816040d6e62dd4",
+            "vector-sources/RB411AR.xml": "14948e59d1ea00f275a59223673599ad9ea9c7e7"
+          },
+          "library_title": "RB411AR",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "2863a758e73e371b17e6edcdd86194b51dfcd251"
         },
         {
           "id": "mt-0241",
