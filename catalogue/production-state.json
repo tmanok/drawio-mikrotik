@@ -3994,19 +3994,49 @@
           "product_name": "LHG LTE kit",
           "product_code": "RBLHGR&R11e-LTE",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": "https://mikrotik.com/product/lhg_lte_kit",
-          "research_notes": "Exact RBLHGR&R11e-LTE kit; compare LHG R and LTE variants; inspect actual device and covered Ethernet port.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "research_notes": "The four official XL gallery files for RBLHGR&R11e-LTE and RBLHGR are byte-for-byte identical in corresponding views. The official pages specify the same single 10/100 PoE-in RJ45 and platform. The kit adds the internal R11e-LTE modem; it has no separate stencil. The RBLHGR chassis remains queued in Batch 07 (mt-0162).",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1662_xl.webp",
+              "native_resolution": "1133 × 1200",
+              "orientation": "front oblique, untextured",
+              "inspected": true,
+              "evidence_notes": "Byte-identical to LHG R XL gallery image https://cdn.mikrotik.com/web-assets/rb_images/1874_xl.webp."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1663_xl.webp",
+              "native_resolution": "1071 × 1200",
+              "orientation": "front oblique",
+              "inspected": true,
+              "evidence_notes": "Byte-identical to LHG R XL gallery image https://cdn.mikrotik.com/web-assets/rb_images/1875_xl.webp."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1664_xl.webp",
+              "native_resolution": "1600 × 1200",
+              "orientation": "opposite oblique",
+              "inspected": true,
+              "evidence_notes": "Byte-identical to LHG R XL gallery image https://cdn.mikrotik.com/web-assets/rb_images/1876_xl.webp."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1665_xl.webp",
+              "native_resolution": "1249 × 1200",
+              "orientation": "front",
+              "inspected": true,
+              "evidence_notes": "Byte-identical to LHG R XL gallery image https://cdn.mikrotik.com/web-assets/rb_images/1877_xl.webp."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "NOT_APPLICABLE_DUPLICATE_KIT",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBLHGR",
+          "checkpoint_expected_parent": "42d729fb4ce681cebb6183561d163b2b9b6ce6a5"
         },
         {
           "id": "mt-0167",

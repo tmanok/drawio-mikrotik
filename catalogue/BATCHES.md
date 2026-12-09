@@ -303,6 +303,8 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | mt-0241 | RB922UAGS-5HPacD | RB922UAGS-5HPacD |
 | mt-0348 | SXT HG5 ac | RBSXTG-5HPacD-HG |
 
+Verified exclusion: [LHG LTE kit](https://mikrotik.com/product/lhg_lte_kit) uses the same illustrated chassis and external interface as [LHG R](https://mikrotik.com/product/rblhgr), queued in Batch 07. Batch 02 has nine assigned candidates and at most eight unique drawings.
+
 ## Batch 03
 
 | ID | Product | Code |
