@@ -4196,24 +4196,44 @@
           "product_name": "SXT HG5 ac",
           "product_code": "RBSXTG-5HPacD-HG",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "BLOCKED",
           "product_page": "https://mikrotik.com/product/RBSXTG-5HPacD-HGr2",
-          "research_notes": "Page URL includes r2 but listed code is RBSXTG-5HPacD-HG; verify hardware revision and connector cover.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "research_notes": "The manufacturer lists RBSXTG-5HPacD-HG even though its product URL ends HGr2. Manufacturer specification identifies the international SKU, 140 × 140 × 105 mm housing, one 1GbE PoE-in jack and one USB Type-A receptacle. Official MUM slide 33 shows the HG5 ac radome and the closed rear cover on a pole. The manufacturer overvoltage guide covers the SXT ac family, but does not identify an open HG5 ac bay photo.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1043_xl.webp",
+              "native_resolution": "1284 × 1200",
+              "orientation": "closed front oblique",
+              "inspected": true,
+              "evidence_notes": "White radome, cylindrical ribbed side and housing seam."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/mum/presentations/ID15/presentation_2629_1445249907.pdf#page=33",
+              "native_resolution": null,
+              "orientation": "closed rear oblique (manufacturer presentation)",
+              "inspected": true,
+              "evidence_notes": "Identifies HG5 ac with pole bracket and cable exit; door remains closed."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_CLOSED_ENCLOSURE_ONLY",
+          "visual_qa": "NOT_RUN_CONNECTOR_BAY_UNVERIFIED",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "No accessible exact-variant open connector-bay image or dimensioned bay drawing. The official XL gallery and MikroTik MUM slide 33 show the closed enclosure. The product specification confirms a Gigabit PoE-in RJ45 and USB Type-A, but does not show their mounted locations or orientation. The SXT series guide identifies a sliding door. The 2017 FCC photo exhibit describes the base RBSXTG-5HPacD and external-photo downloads returned HTTP 403. The accessible open-door TechnoTrade photo is also the base SXT 5 ac. Do not copy that bay into this HG stencil without exact-variant evidence."
+          ],
+          "alias_target": null,
+          "checkpoint_expected_parent": "4121958f675059f92b00afbdb65840b27a4550fb"
         }
       ],
       "consumed_review_labels": [],
       "review_history": [],
-      "blockers": []
+      "blockers": [
+        "mt-0348: Exact RBSXTG-5HPacD-HG open connector-bay layout remains unverified."
+      ]
     },
     "03": {
       "batch_id": "03",

@@ -305,6 +305,8 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 
 Verified exclusion: [LHG LTE kit](https://mikrotik.com/product/lhg_lte_kit) uses the same illustrated chassis and external interface as [LHG R](https://mikrotik.com/product/rblhgr), queued in Batch 07. Batch 02 has nine assigned candidates and at most eight unique drawings.
 
+Pending: [SXT HG5 ac](https://mikrotik.com/product/RBSXTG-5HPacD-HGr2). Exact enclosure photos were inspected. An exact-model view of the open connector bay is still needed before drawing the ports.
+
 ## Batch 03
 
 | ID | Product | Code |
