@@ -19,8 +19,8 @@ The [releases page](https://github.com/HugoFiermein/drawio-mikrotik/releases) co
 
 | Location | Contents |
 | --- | --- |
-| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 43 devices. |
-| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 37 contributed devices. |
+| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 44 devices. |
+| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 38 contributed devices. |
 | [Photo references](vector-sources/PHOTO-REFERENCES.md) | Manufacturer image links, connection-point counts and review notes. |
 
 The [device catalogue and review queue](catalogue/mikrotik-network-devices.csv) records known devices, drawing status and scheduled review batches. See [catalogue notes](catalogue/README.md).
@@ -93,6 +93,7 @@ Rackmount drawings use a consistent 1U scale where applicable. Connection points
 | `RBwAPG-5HacD2HnD-BE` | [SVG](vector-sources/RBwAPG-5HacD2HnD-BE.svg) | [XML](vector-sources/RBwAPG-5HacD2HnD-BE.xml) |
 | `S53UG+5HaxD2HaxD-TC&R11e-LTE7` | [SVG](vector-sources/S53UG%2B5HaxD2HaxD-TC%26R11e-LTE7.svg) | [XML](vector-sources/S53UG%2B5HaxD2HaxD-TC%26R11e-LTE7.xml) |
 | `RBLtAP-2HnD&R11e-LTE&LR8` | [SVG](vector-sources/RBLtAP-2HnD%26R11e-LTE%26LR8.svg) | [XML](vector-sources/RBLtAP-2HnD%26R11e-LTE%26LR8.xml) |
+| `LtAP-5HaxT2HaxD&EG120K-EA` | [SVG](vector-sources/LtAP-5HaxT2HaxD%26EG120K-EA.svg) | [XML](vector-sources/LtAP-5HaxT2HaxD%26EG120K-EA.xml) |
 
 ## Roadmap
 

@@ -4088,19 +4088,46 @@
           "product_name": "LtAP LTE12 ax",
           "product_code": null,
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/ltap_lte12",
-          "research_notes": "Official manual index identifies LtAP-5HaxT2HaxD&EG120K-EA; verify product code on page, compare older LtAP chassis; CSV code left unchanged.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "Official product page and DoC confirm LtAP-5HaxT2HaxD&EG120K-EA. LtAPaxDimensions_261251.pdf gives a 202 × 201 mm front envelope and identifies bracket-dependent depth from the side drawing. The AX uses a substantially different enclosure and exposed connector bay from the older LR8. Three Gigabit Ethernet jacks, separate RJ45 console, two DC inputs, two discrete I/O terminals, vertical USB Type-A and GNSS populate the drawing. The original CSV code field remains as imported.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2861_xl.webp",
+              "native_resolution": "1500 × 1200",
+              "orientation": "front oblique",
+              "inspected": true,
+              "evidence_notes": "Closed smooth black housing with rounded edges, lower cap seam and retaining bolt."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2860_xl.webp",
+              "native_resolution": "1500 × 1200",
+              "orientation": "open connector bay",
+              "inspected": true,
+              "evidence_notes": "RJ45 console, two DC inputs, three Ethernet jacks, two GPIO blocks, vertical USB Type-A, dual SIM tray, GNSS bulkhead and reset."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2862_xl.webp",
+              "native_resolution": "1500 × 1200",
+              "orientation": "rear oblique",
+              "inspected": true,
+              "evidence_notes": "Finned cast mounting back and fasteners."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.svg",
+          "xml_path": "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.xml",
+          "artwork_fingerprints": {
+            "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.svg": "50860a0e51246e4fb57a2e6747e59c91c2dc2b2d",
+            "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.xml": "9919f3cdd0d381fc046923fe908e049252e51889"
+          },
+          "library_title": "LtAP-5HaxT2HaxD&EG120K-EA",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "verified_product_code": "LtAP-5HaxT2HaxD&EG120K-EA",
+          "checkpoint_expected_parent": "8ec2275c28bd89f343aec58282bf8af96c61ddb0"
         },
         {
           "id": "mt-0206",
