@@ -4165,19 +4165,31 @@
           "product_name": "RB922UAGS-5HPacD",
           "product_code": "RB922UAGS-5HPacD",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RB922UAGS-5HPacD",
-          "research_notes": "Bare board; distinguish NetMetal enclosure, inspect board top and interface centers.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "The exact product page and RB922 ac brochure give a 105 × 105 mm bare PCB and identify 1G RJ45 with passive PoE-in, one SFP cage, USB Type-A, DC barrel input, one MiniPCIe and two MMCX. The gallery distinguishes the unpopulated third RF channel from CH0 and CH1. The separate NetMetal enclosure is a different catalogue product. SIM tray is shown but has no cable anchor.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/984_xl.webp",
+              "native_resolution": "1113 × 1200",
+              "orientation": "board top",
+              "inspected": true,
+              "evidence_notes": "Dual populated MMCX, unpopulated CH2, two shield cans, vertical MiniPCIe, SIM tray, finned heatsink, and DC/SFP/RJ45/USB on the connector edge."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/RB922UAGS-5HPacD.svg",
+          "xml_path": "vector-sources/RB922UAGS-5HPacD.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RB922UAGS-5HPacD.svg": "4b67b0ee29691699258aa427bd5a01ee30d75d50",
+            "vector-sources/RB922UAGS-5HPacD.xml": "46d65132e6c3f1b400e03695901b90523a3e95dd"
+          },
+          "library_title": "RB922UAGS-5HPacD",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "461583d6f0fe7229483af40dc262e55729fef5ae"
         },
         {
           "id": "mt-0348",
