@@ -19,9 +19,11 @@ The [releases page](https://github.com/HugoFiermein/drawio-mikrotik/releases) co
 
 | Location | Contents |
 | --- | --- |
-| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 29 devices. |
-| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 23 contributed devices. |
+| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 39 devices. |
+| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 33 contributed devices. |
 | [Photo references](vector-sources/PHOTO-REFERENCES.md) | Manufacturer image links, connection-point counts and review notes. |
+
+The [device catalogue and review queue](catalogue/mikrotik-network-devices.csv) records known devices, drawing status and scheduled review batches. See [catalogue notes](catalogue/README.md).
 
 The existing library filename is retained for compatibility. Release numbering remains at the maintainer's discretion.
 
@@ -67,6 +69,21 @@ The following 23 devices are included in the combined library and available indi
 | `RB4011iGS+RM` | [SVG](vector-sources/RB4011iGS%2BRM.svg) | [XML](vector-sources/RB4011iGS%2BRM.xml) |
 
 Rackmount drawings use a consistent 1U scale where applicable. Connection points are provided for the depicted network interfaces and console ports where applicable. The RB1000 is depicted as a bare-board view.
+
+### Catalogue expansion — batch 01 (awaiting review)
+
+| Model | Vector artwork | Individual library |
+| --- | --- | --- |
+| `CCR2004-16G-2S+` | [SVG](vector-sources/CCR2004-16G-2S%2B.svg) | [XML](vector-sources/CCR2004-16G-2S%2B.xml) |
+| `CRS305-1G-4S+IN` | [SVG](vector-sources/CRS305-1G-4S%2BIN.svg) | [XML](vector-sources/CRS305-1G-4S%2BIN.xml) |
+| `CRS309-1G-8S+IN` | [SVG](vector-sources/CRS309-1G-8S%2BIN.svg) | [XML](vector-sources/CRS309-1G-8S%2BIN.xml) |
+| `CRS310-8G+2S+IN` | [SVG](vector-sources/CRS310-8G%2B2S%2BIN.svg) | [XML](vector-sources/CRS310-8G%2B2S%2BIN.xml) |
+| `CSS106-5G-1S` | [SVG](vector-sources/CSS106-5G-1S.svg) | [XML](vector-sources/CSS106-5G-1S.xml) |
+| `CSS610-8G-2S+IN` | [SVG](vector-sources/CSS610-8G-2S%2BIN.svg) | [XML](vector-sources/CSS610-8G-2S%2BIN.xml) |
+| `E50UG` | [SVG](vector-sources/E50UG.svg) | [XML](vector-sources/E50UG.xml) |
+| `L009UiGS-RM` | [SVG](vector-sources/L009UiGS-RM.svg) | [XML](vector-sources/L009UiGS-RM.xml) |
+| `RB5009UG+S+IN` | [SVG](vector-sources/RB5009UG%2BS%2BIN.svg) | [XML](vector-sources/RB5009UG%2BS%2BIN.xml) |
+| `RB5009UPr+S+IN` | [SVG](vector-sources/RB5009UPr%2BS%2BIN.svg) | [XML](vector-sources/RB5009UPr%2BS%2BIN.xml) |
 
 ## Roadmap
 

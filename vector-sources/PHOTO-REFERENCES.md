@@ -35,3 +35,20 @@ All 23 contributed models were revised against MikroTik's official product photo
 - CCR1072-1G-8S+: labeled USB2, added microSD and USB1 controls, BOOT marking
 - CRS125-24G-1S-RM: adjusted console and Ethernet group spacing, moved connection points
 - CRS226-24G-2S+RM: adjusted console and Ethernet group spacing, moved connection points
+
+## Expansion — batch 01 (awaiting review)
+
+The official product pages and available `_lg.webp` gallery images were inspected. Links below use the preferred XL suffix, which could not be rendered directly in the review environment. RB260GS includes a separate rear elevation to expose the SFP cage; other drawings are front-only. Live draw.io import and comprehensive rendered QA are outstanding.
+
+| Model | Manufacturer photo | SVG | Connection points |
+|---|---|---|---:|
+| RB5009UG+S+IN | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2065_xl.webp) | [SVG](RB5009UG%2BS%2BIN.svg) | 9 |
+| RB5009UPr+S+IN | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2192_xl.webp) | [SVG](RB5009UPr%2BS%2BIN.svg) | 9 |
+| L009UiGS-RM | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2267_xl.webp) | [SVG](L009UiGS-RM.svg) | 9 |
+| CRS305-1G-4S+IN | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1661_xl.webp) | [SVG](CRS305-1G-4S%2BIN.svg) | 5 |
+| CRS309-1G-8S+IN | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1730_xl.webp) | [SVG](CRS309-1G-8S%2BIN.svg) | 10 |
+| CRS310-8G+2S+IN | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2282_xl.webp) | [SVG](CRS310-8G%2B2S%2BIN.svg) | 10 |
+| CSS610-8G-2S+IN | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1982_xl.webp) | [SVG](CSS610-8G-2S%2BIN.svg) | 10 |
+| CCR2004-16G-2S+ | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2563_xl.webp) | [SVG](CCR2004-16G-2S%2B.svg) | 19 |
+| E50UG | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2409_xl.webp) | [SVG](E50UG.svg) | 5 |
+| CSS106-5G-1S | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1329_xl.webp) / [Rear XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1328_xl.webp) | [SVG](CSS106-5G-1S.svg) | 6 |
