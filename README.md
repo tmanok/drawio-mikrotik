@@ -135,3 +135,7 @@ All 22 named devices previously unchecked in the roadmap are included in the new
 The illustrations are intended for network documentation, not as engineering or mechanical drawings. Hardware revisions, lettering and small physical details may differ. The contributed assets have undergone reference-based review, but comprehensive visual QA and live draw.io import testing remain outstanding; see the [photo-reference review](vector-sources/PHOTO-REFERENCES.md) for details.
 
 Original project by [HugoFiermein](https://github.com/HugoFiermein), with community contributions. MikroTik product names and branding identify the illustrated equipment; manufacturer photographs are linked as references, not embedded in the contributed vector drawings.
+
+## Catalogue automation: Checkpoint and resume
+
+The existing queue is preserved. See [batch summary](catalogue/BATCHES.md), [device-level production state](catalogue/production-state.json) and [checkpoint workflow](catalogue/WORKFLOW.md). Batch 01 remains committed and awaiting optional review; Batch 02 is next. [Research handoff](catalogue/research/batch-02.md) supplies official product-page starting points. Fully verified individual devices may be committed as atomic checkpoints within an incomplete batch; no partial batch is treated as complete. Existing artwork and upstream roadmap are unchanged.
