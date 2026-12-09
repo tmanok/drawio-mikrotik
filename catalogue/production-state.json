@@ -3852,26 +3852,59 @@
     },
     "02": {
       "batch_id": "02",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0116",
           "product_name": "RB4011iGS+5HacQ2HnD-IN",
           "product_code": "RB4011iGS+5HacQ2HnD-IN",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/rb4011igs_5hacq2hnd_in",
-          "research_notes": "Distinguish Wi-Fi desktop enclosure and antenna configuration from existing RB4011iGS+RM; confirm port-facing view.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "Official code and Wi-Fi variant verified. Chassis 228 × 120 × 30 mm. Ten Gigabit RJ45 jacks, 10G SFP+, RJ45 serial console and DC barrel jack. Front and rear orthographic elevations include all external cable connectors. Top logo and underside mounts appear in the references.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1630_xl.webp",
+              "native_resolution": "1920 × 1194",
+              "orientation": "front",
+              "inspected": true,
+              "evidence_notes": "Ten RJ45 ports in two blocks of five, SFP+ at left, reset and status lights, two rows of five port LEDs."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1632_xl.webp",
+              "native_resolution": "1920 × 1194",
+              "orientation": "front oblique",
+              "inspected": true,
+              "evidence_notes": "Confirms four antennas, vented side extrusion and placement of the MikroTik logo on top."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1634_xl.webp",
+              "native_resolution": "1920 × 1194",
+              "orientation": "rear",
+              "inspected": true,
+              "evidence_notes": "Four antenna hinges, left-side ground point, right-side DC barrel jack and inverted RJ45 serial console."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1651_xl.webp",
+              "native_resolution": "1920 × 1194",
+              "orientation": "underside",
+              "inspected": true,
+              "evidence_notes": "Separate underside view confirms vent and mount geometry; no additional cable interfaces."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/RB4011iGS+5HacQ2HnD-IN.svg",
+          "xml_path": "vector-sources/RB4011iGS+5HacQ2HnD-IN.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RB4011iGS+5HacQ2HnD-IN.svg": "27e3a2f61dca144069d11bc1ef5ae64b9021d597",
+            "vector-sources/RB4011iGS+5HacQ2HnD-IN.xml": "322b6ca73da88e2f5de7ef2c9e2f674aee9da93b"
+          },
+          "library_title": "RB4011iGS+5HacQ2HnD-IN",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "a30448169cb3e3f46e0b439aadc00242ee737f41"
         },
         {
           "id": "mt-0123",

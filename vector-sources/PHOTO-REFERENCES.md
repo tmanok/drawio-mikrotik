@@ -52,3 +52,9 @@ The official product pages and available `_lg.webp` gallery images were inspecte
 | CCR2004-16G-2S+ | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2563_xl.webp) | [SVG](CCR2004-16G-2S%2B.svg) | 19 |
 | E50UG | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2409_xl.webp) | [SVG](E50UG.svg) | 5 |
 | CSS106-5G-1S | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1329_xl.webp) / [Rear XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1328_xl.webp) | [SVG](CSS106-5G-1S.svg) | 6 |
+
+## Expansion — batch 02 (in progress)
+
+| Model | Manufacturer photo | SVG | Connection points |
+|---|---|---|---:|
+| RB4011iGS+5HacQ2HnD-IN | [Product page](https://mikrotik.com/product/rb4011igs_5hacq2hnd_in) / [Front XL](https://cdn.mikrotik.com/web-assets/rb_images/1630_xl.webp) / [Front oblique XL](https://cdn.mikrotik.com/web-assets/rb_images/1632_xl.webp) / [Rear XL](https://cdn.mikrotik.com/web-assets/rb_images/1634_xl.webp) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/mikrotik-catalogue-expansion/vector-sources/RB4011iGS%2B5HacQ2HnD-IN.svg) | 13 |
