@@ -19,8 +19,8 @@ The [releases page](https://github.com/HugoFiermein/drawio-mikrotik/releases) co
 
 | Location | Contents |
 | --- | --- |
-| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 40 devices. |
-| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 34 contributed devices. |
+| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 41 devices. |
+| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 35 contributed devices. |
 | [Photo references](vector-sources/PHOTO-REFERENCES.md) | Manufacturer image links, connection-point counts and review notes. |
 
 The [device catalogue and review queue](catalogue/mikrotik-network-devices.csv) records known devices, drawing status and scheduled review batches. See [catalogue notes](catalogue/README.md).
@@ -90,6 +90,7 @@ Rackmount drawings use a consistent 1U scale where applicable. Connection points
 | Model | Vector artwork | Individual library |
 | --- | --- | --- |
 | `RB4011iGS+5HacQ2HnD-IN` | [SVG](vector-sources/RB4011iGS%2B5HacQ2HnD-IN.svg) | [XML](vector-sources/RB4011iGS%2B5HacQ2HnD-IN.xml) |
+| `RBwAPG-5HacD2HnD-BE` | [SVG](vector-sources/RBwAPG-5HacD2HnD-BE.svg) | [XML](vector-sources/RBwAPG-5HacD2HnD-BE.xml) |
 
 ## Roadmap
 

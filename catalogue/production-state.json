@@ -3911,19 +3911,45 @@
           "product_name": "RBwAPG-5HacD2HnD-BE",
           "product_code": "RBwAPG-5HacD2HnD-BE",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/wap_ac_be",
-          "research_notes": "Black edition; confirm revision and bottom/rear connector access; do not substitute older wAP ac.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "Exact BE product page identifies the IPQ-4018 two-port revision and 185 × 85 × 30 mm enclosure. Open bay photo confirms ETH1 PoE-in, ETH2 and DC input. Official mounting drawing wAP-dimensions_210751.pdf confirms the cap seam and rounded body. The optional tabletop stand is omitted.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1993_xl.webp",
+              "native_resolution": "1440 × 1200",
+              "orientation": "front on stand",
+              "inspected": true,
+              "evidence_notes": "Black faceplate with lower cap seam and embossed RouterBOARD branding; stand is optional."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1994_xl.webp",
+              "native_resolution": "1440 × 1200",
+              "orientation": "open connector bay",
+              "inspected": true,
+              "evidence_notes": "Two RJ45 ports with link indicators, ETH1 PoE-in, DC barrel jack, RESET and PWR/USR indicators."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1995_xl.webp",
+              "native_resolution": "1440 × 1200",
+              "orientation": "oblique",
+              "inspected": true,
+              "evidence_notes": "Confirms rounded corners, faceplate rim and lower cap seam."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/RBwAPG-5HacD2HnD-BE.svg",
+          "xml_path": "vector-sources/RBwAPG-5HacD2HnD-BE.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RBwAPG-5HacD2HnD-BE.svg": "6acf96181b2b3de1ebb1f78a44734053490e8db5",
+            "vector-sources/RBwAPG-5HacD2HnD-BE.xml": "ce6672621362a52b8db7978a86e16543b86c6899"
+          },
+          "library_title": "RBwAPG-5HacD2HnD-BE",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "6bce23a9b6f90ba43287ef5f32bffed4fcd82f62"
         },
         {
           "id": "mt-0153",

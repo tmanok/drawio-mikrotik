@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="490" height="495" viewBox="0 0 490 495">
+  <title>MikroTik wAP ac BE — enclosure and recessed connector bay</title>
+  <desc>Face and open connector-bay views of the 185 × 85 × 30 mm black edition of the two-port wAP ac.</desc>
+  <g id="front">
+    <rect x="12" y="7" width="212.5" height="462.5" fill="#272829" rx="48" stroke="#17181a" stroke-width="1.3" />
+    <rect x="23" y="18" width="190.5" height="440.5" fill="#343535" rx="39" stroke="#3c3d3d" stroke-width="1.8" />
+    <path d="M 15 296 H 221.5" fill="none" stroke="#222323" stroke-width="1.7" />
+    <path d="M 25 297 H 211 V 417 Q 211 456 172 457 H 63 Q 25 457 25 417 Z" fill="#303131" />
+    <g transform="translate(198 181) rotate(-90)">
+      <text x="49" y="0" font-family="DejaVu Sans,sans-serif" font-size="16" fill="#282929" text-anchor="middle">routerboard</text>
+      <text x="10" y="-13" font-family="DejaVu Sans,sans-serif" font-size="6.5" fill="#272828" text-anchor="middle">MikroTik</text>
+      <path d="M 46 -14 Q 53 -13 55 -22 M 49 -12 Q 57 -13 58 -19" fill="none" stroke="#252626" stroke-width="1" />
+    </g>
+    <text x="118" y="486" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#65676a" text-anchor="middle">FRONT</text>
+  </g>
+  <g id="connector-bay">
+    <rect x="258" y="150" width="220" height="76" fill="#252627" rx="7" stroke="#111212" stroke-width="1.6" />
+    <rect x="266" y="158" width="204" height="60" fill="#353637" rx="3" stroke="#444445" />
+    <rect x="274" y="166" width="34" height="33" fill="#8c8e89" rx="2" stroke="#202122" stroke-width="1.3" />
+    <g transform="translate(291 182)">
+      <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
+      <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+    </g>
+    <rect x="278" y="168" width="8" height="4" fill="#788858" rx=".6" />
+    <rect x="296" y="168" width="8" height="4" fill="#977e35" rx=".6" />
+    <text x="291" y="209" font-family="DejaVu Sans,sans-serif" font-size="6" fill="#dbdbdb" text-anchor="middle">ETH1</text>
+    <rect x="319" y="166" width="34" height="33" fill="#8c8e89" rx="2" stroke="#202122" stroke-width="1.3" />
+    <g transform="translate(336 182)">
+      <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
+      <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+    </g>
+    <rect x="323" y="168" width="8" height="4" fill="#788858" rx=".6" />
+    <rect x="341" y="168" width="8" height="4" fill="#977e35" rx=".6" />
+    <text x="336" y="209" font-family="DejaVu Sans,sans-serif" font-size="6" fill="#dbdbdb" text-anchor="middle">ETH2</text>
+    <text x="291" y="216" font-family="DejaVu Sans,sans-serif" font-size="4.5" fill="#dbdbdb" text-anchor="middle">PoE in 18–57 V</text>
+    <circle cx="377" cy="182" r="12" fill="#171819" stroke="#696a6a" stroke-width="1.5" />
+    <circle cx="377" cy="182" r="4" fill="#494a4a" />
+    <circle cx="377" cy="182" r="1.8" fill="#b0b0ae" />
+    <text x="377" y="208" font-family="DejaVu Sans,sans-serif" font-size="5.5" fill="#dbdbdb" text-anchor="middle">10–57 V DC</text>
+    <rect x="398" y="165" width="64" height="44" fill="#252626" rx="3" stroke="#1c1d1e" />
+    <rect x="402" y="167" width="12" height="37" fill="#363737" rx="2" stroke="#171819" />
+    <g transform="translate(411 183) rotate(-90)">
+      <text x="0" y="0" font-family="DejaVu Sans,sans-serif" font-size="5.5" fill="#dbdbdb" text-anchor="middle">RESET</text>
+    </g>
+    <rect x="418" y="169" width="15" height="17" fill="#2b2c2d" rx="2" stroke="#161717" stroke-width="1.3" />
+    <rect x="440" y="169" width="15" height="17" fill="#2b2c2d" rx="2" stroke="#161717" stroke-width="1.3" />
+    <circle cx="424" cy="200" r="2.8" fill="#242525" stroke="#18191a" />
+    <g transform="translate(425.2 192.5) rotate(-90)">
+      <text x="0" y="0" font-family="DejaVu Sans,sans-serif" font-size="4.4" fill="#dbdbdb" text-anchor="middle">PWR</text>
+    </g>
+    <circle cx="435" cy="200" r="2.8" fill="#242525" stroke="#18191a" />
+    <g transform="translate(436.2 192.5) rotate(-90)">
+      <text x="0" y="0" font-family="DejaVu Sans,sans-serif" font-size="4.4" fill="#dbdbdb" text-anchor="middle">USR</text>
+    </g>
+    <circle cx="447" cy="200" r="2.8" fill="#242525" stroke="#18191a" />
+    <text x="368" y="244" font-family="DejaVu Sans,sans-serif" font-size="9" fill="#65676a" text-anchor="middle">CONNECTOR BAY</text>
+  </g>
+</svg>
