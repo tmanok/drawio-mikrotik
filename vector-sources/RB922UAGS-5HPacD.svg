@@ -688,14 +688,14 @@
     <g transform="translate(198 515) scale(1.24 .93)">
       <g transform="translate(0 0)">
         <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
-        <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -8.0 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -5.7 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -3.4 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -1.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 1.2 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 3.5 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 5.8 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 8.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
       </g>
     </g>
     <text x="198" y="546" font-family="DejaVu Sans,sans-serif" font-size="5.8" fill="#65676a" text-anchor="middle">ETH / PoE in</text>

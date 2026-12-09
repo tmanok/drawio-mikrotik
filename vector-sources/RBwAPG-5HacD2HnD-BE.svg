@@ -19,14 +19,14 @@
     <rect x="274" y="166" width="34" height="33" fill="#8c8e89" rx="2" stroke="#202122" stroke-width="1.3" />
     <g transform="translate(291 182)">
       <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
-      <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -8.0 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -5.7 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -3.4 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -1.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 1.2 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 3.5 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 5.8 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 8.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
     </g>
     <rect x="278" y="168" width="8" height="4" fill="#788858" rx=".6" />
     <rect x="296" y="168" width="8" height="4" fill="#977e35" rx=".6" />
@@ -34,14 +34,14 @@
     <rect x="319" y="166" width="34" height="33" fill="#8c8e89" rx="2" stroke="#202122" stroke-width="1.3" />
     <g transform="translate(336 182)">
       <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
-      <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-      <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -8.0 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -5.7 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -3.4 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M -1.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 1.2 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 3.5 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 5.8 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+      <path d="M 8.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
     </g>
     <rect x="323" y="168" width="8" height="4" fill="#788858" rx=".6" />
     <rect x="341" y="168" width="8" height="4" fill="#977e35" rx=".6" />

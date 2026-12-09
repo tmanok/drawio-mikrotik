@@ -3893,18 +3893,18 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN; RJ45_CONTACT_ALIGNMENT_RENDERED",
           "svg_path": "vector-sources/RB4011iGS+5HacQ2HnD-IN.svg",
           "xml_path": "vector-sources/RB4011iGS+5HacQ2HnD-IN.xml",
           "artwork_fingerprints": {
-            "vector-sources/RB4011iGS+5HacQ2HnD-IN.svg": "27e3a2f61dca144069d11bc1ef5ae64b9021d597",
-            "vector-sources/RB4011iGS+5HacQ2HnD-IN.xml": "322b6ca73da88e2f5de7ef2c9e2f674aee9da93b"
+            "vector-sources/RB4011iGS+5HacQ2HnD-IN.svg": "bbfc4dc89a5977683fb8b9e1a9e43e854c664016",
+            "vector-sources/RB4011iGS+5HacQ2HnD-IN.xml": "db167740e5504d1375d31e9357bba649f18fb18e"
           },
           "library_title": "RB4011iGS+5HacQ2HnD-IN",
           "checkpoint_commit": null,
           "blockers": [],
           "alias_target": null,
-          "checkpoint_expected_parent": "a30448169cb3e3f46e0b439aadc00242ee737f41"
+          "checkpoint_expected_parent": "8173bb0413339dd4ef552f597da3b508b4b64be8"
         },
         {
           "id": "mt-0123",
@@ -3938,18 +3938,18 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN; RJ45_CONTACT_ALIGNMENT_RENDERED",
           "svg_path": "vector-sources/RBwAPG-5HacD2HnD-BE.svg",
           "xml_path": "vector-sources/RBwAPG-5HacD2HnD-BE.xml",
           "artwork_fingerprints": {
-            "vector-sources/RBwAPG-5HacD2HnD-BE.svg": "6acf96181b2b3de1ebb1f78a44734053490e8db5",
-            "vector-sources/RBwAPG-5HacD2HnD-BE.xml": "ce6672621362a52b8db7978a86e16543b86c6899"
+            "vector-sources/RBwAPG-5HacD2HnD-BE.svg": "8cbc360e758d54da1844cd33b17189a82fbe7a4d",
+            "vector-sources/RBwAPG-5HacD2HnD-BE.xml": "af9029c7b247e1a894614bd14da317714398710a"
           },
           "library_title": "RBwAPG-5HacD2HnD-BE",
           "checkpoint_commit": null,
           "blockers": [],
           "alias_target": null,
-          "checkpoint_expected_parent": "6bce23a9b6f90ba43287ef5f32bffed4fcd82f62"
+          "checkpoint_expected_parent": "8173bb0413339dd4ef552f597da3b508b4b64be8"
         },
         {
           "id": "mt-0153",
@@ -3976,18 +3976,18 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN; RJ45_CONTACT_ALIGNMENT_RENDERED",
           "svg_path": "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.svg",
           "xml_path": "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.xml",
           "artwork_fingerprints": {
-            "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.svg": "91872e27ca159b56b254977b91a51a9e97e4b0c8",
-            "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.xml": "3369f4ca8fe9d26c03fb3062f9771aa84cc91643"
+            "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.svg": "a153d73831cf6a6e71796c410318485634523167",
+            "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.xml": "f6c3b2a063a62c5cf7844489721e53406711f069"
           },
           "library_title": "S53UG+5HaxD2HaxD-TC&R11e-LTE7",
           "checkpoint_commit": null,
           "blockers": [],
           "alias_target": null,
-          "checkpoint_expected_parent": "2966a6a00fbeedde0d6231249ae7e1fec1bab2da"
+          "checkpoint_expected_parent": "8173bb0413339dd4ef552f597da3b508b4b64be8"
         },
         {
           "id": "mt-0158",
@@ -4070,18 +4070,18 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN; RJ45_CONTACT_ALIGNMENT_RENDERED",
           "svg_path": "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.svg",
           "xml_path": "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.xml",
           "artwork_fingerprints": {
-            "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.svg": "1f9b776e3cf8397d294f9db9a8107291412c3c76",
-            "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.xml": "a0291c0d0b936ca528fe08ef0eed1a30fc7e6e44"
+            "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.svg": "e08ae5662d93c3b0353b17956302e1a56cb30863",
+            "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.xml": "0c6fc2f080c44d9eb265f259317668423fe24c3e"
           },
           "library_title": "RBLtAP-2HnD&R11e-LTE&LR8",
           "checkpoint_commit": null,
           "blockers": [],
           "alias_target": null,
-          "checkpoint_expected_parent": "3c3807bdc906504fb6cc25fcd94a33fdb36f3d98"
+          "checkpoint_expected_parent": "8173bb0413339dd4ef552f597da3b508b4b64be8"
         },
         {
           "id": "mt-0169",
@@ -4115,19 +4115,19 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN; RJ45_CONTACT_ALIGNMENT_RENDERED",
           "svg_path": "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.svg",
           "xml_path": "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.xml",
           "artwork_fingerprints": {
-            "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.svg": "50860a0e51246e4fb57a2e6747e59c91c2dc2b2d",
-            "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.xml": "9919f3cdd0d381fc046923fe908e049252e51889"
+            "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.svg": "7a080ec8696982ca1fac2c4e6b340828aaefe818",
+            "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.xml": "3d8cd6212867c2fbbfeef670a2d79576633b994a"
           },
           "library_title": "LtAP-5HaxT2HaxD&EG120K-EA",
           "checkpoint_commit": null,
           "blockers": [],
           "alias_target": null,
           "verified_product_code": "LtAP-5HaxT2HaxD&EG120K-EA",
-          "checkpoint_expected_parent": "8ec2275c28bd89f343aec58282bf8af96c61ddb0"
+          "checkpoint_expected_parent": "8173bb0413339dd4ef552f597da3b508b4b64be8"
         },
         {
           "id": "mt-0206",
@@ -4147,18 +4147,18 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN; RJ45_CONTACT_ALIGNMENT_RENDERED",
           "svg_path": "vector-sources/RB411AR.svg",
           "xml_path": "vector-sources/RB411AR.xml",
           "artwork_fingerprints": {
-            "vector-sources/RB411AR.svg": "d219b8f3f0d536b2533cd8af91816040d6e62dd4",
-            "vector-sources/RB411AR.xml": "14948e59d1ea00f275a59223673599ad9ea9c7e7"
+            "vector-sources/RB411AR.svg": "fc3771b05837f571cbc9b4ca735ea11f63010560",
+            "vector-sources/RB411AR.xml": "a29d7175dce0c0d4e14b98c4933804cb37a5cbf7"
           },
           "library_title": "RB411AR",
           "checkpoint_commit": null,
           "blockers": [],
           "alias_target": null,
-          "checkpoint_expected_parent": "2863a758e73e371b17e6edcdd86194b51dfcd251"
+          "checkpoint_expected_parent": "8173bb0413339dd4ef552f597da3b508b4b64be8"
         },
         {
           "id": "mt-0241",
@@ -4178,18 +4178,18 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN; RJ45_CONTACT_ALIGNMENT_RENDERED",
           "svg_path": "vector-sources/RB922UAGS-5HPacD.svg",
           "xml_path": "vector-sources/RB922UAGS-5HPacD.xml",
           "artwork_fingerprints": {
-            "vector-sources/RB922UAGS-5HPacD.svg": "4b67b0ee29691699258aa427bd5a01ee30d75d50",
-            "vector-sources/RB922UAGS-5HPacD.xml": "46d65132e6c3f1b400e03695901b90523a3e95dd"
+            "vector-sources/RB922UAGS-5HPacD.svg": "577cbf5ae2a9e3199e907ed1d0cff785d63a211f",
+            "vector-sources/RB922UAGS-5HPacD.xml": "0ef3c6b2cb435ce295746b94419b3a1fbeda3ef3"
           },
           "library_title": "RB922UAGS-5HPacD",
           "checkpoint_commit": null,
           "blockers": [],
           "alias_target": null,
-          "checkpoint_expected_parent": "461583d6f0fe7229483af40dc262e55729fef5ae"
+          "checkpoint_expected_parent": "8173bb0413339dd4ef552f597da3b508b4b64be8"
         },
         {
           "id": "mt-0348",

@@ -87,70 +87,70 @@
     <g transform="translate(213 398) scale(.85 .72)">
       <g transform="translate(0 0)">
         <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
-        <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -8.0 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -5.7 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -3.4 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -1.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 1.2 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 3.5 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 5.8 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 8.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
       </g>
     </g>
     <text x="213" y="422" font-family="DejaVu Sans,sans-serif" font-size="5.7" fill="#dbdbdb" text-anchor="middle">1</text>
     <g transform="translate(240 398) scale(.85 .72)">
       <g transform="translate(0 0)">
         <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
-        <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -8.0 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -5.7 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -3.4 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -1.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 1.2 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 3.5 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 5.8 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 8.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
       </g>
     </g>
     <text x="240" y="422" font-family="DejaVu Sans,sans-serif" font-size="5.7" fill="#dbdbdb" text-anchor="middle">2</text>
     <g transform="translate(266.5 398) scale(.85 .72)">
       <g transform="translate(0 0)">
         <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
-        <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -8.0 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -5.7 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -3.4 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -1.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 1.2 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 3.5 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 5.8 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 8.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
       </g>
     </g>
     <text x="266.5" y="422" font-family="DejaVu Sans,sans-serif" font-size="5.7" fill="#dbdbdb" text-anchor="middle">3</text>
     <g transform="translate(293 398) scale(.85 .72)">
       <g transform="translate(0 0)">
         <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
-        <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -8.0 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -5.7 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -3.4 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -1.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 1.2 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 3.5 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 5.8 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 8.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
       </g>
     </g>
     <text x="293" y="422" font-family="DejaVu Sans,sans-serif" font-size="5.7" fill="#dbdbdb" text-anchor="middle">4</text>
     <g transform="translate(319.5 398) scale(.85 .72)">
       <g transform="translate(0 0)">
         <path d="M -14 12 V -8 H -9 V -12 H -5 V -15 H 5 V -12 H 9 V -8 H 14 V 12 Z" fill="#121313" stroke="#454645" stroke-width=".7" />
-        <path d="M -8.0 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -5.7 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -3.4 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M -1.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 1.2 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 3.5 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 5.8 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
-        <path d="M 8.1 9 l 2 -15" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -8.0 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -5.7 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -3.4 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M -1.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 1.2 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 3.5 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 5.8 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
+        <path d="M 8.1 9 V -6" fill="none" stroke="#9a7840" stroke-width=".7" />
       </g>
     </g>
     <text x="319.5" y="422" font-family="DejaVu Sans,sans-serif" font-size="5.7" fill="#dbdbdb" text-anchor="middle">2.5G</text>
