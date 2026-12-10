@@ -4237,7 +4237,7 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL_AND_FCC_OPEN_BAY",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; PASS_LIVE_DRAWIO_INDIVIDUAL_AND_COMBINED_IMPORT_AND_INSERTION",
           "svg_path": "vector-sources/RBSXTG-5HPacD-HG.svg",
           "xml_path": "vector-sources/RBSXTG-5HPacD-HG.xml",
           "artwork_fingerprints": {
@@ -4245,7 +4245,7 @@
             "vector-sources/RBSXTG-5HPacD-HG.xml": "5404ea094869d21d47ae73a8bdf354e1b699fcd7"
           },
           "library_title": "RBSXTG-5HPacD-HG",
-          "checkpoint_commit": null,
+          "checkpoint_commit": "cdfa083ff0ba7a19787e53c2c6647c951fbfef0d",
           "blockers": [],
           "alias_target": null,
           "checkpoint_expected_parent": "06e23602ea7b6fb1f61bf9f7aeb679845bcdc977"
