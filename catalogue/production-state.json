@@ -44,7 +44,7 @@
     ],
     "requires_fresh_check_each_run": true
   },
-  "next_batch": "02",
+  "next_batch": "03",
   "batches": {
     "10": {
       "batch_id": "10",
@@ -3852,7 +3852,7 @@
     },
     "02": {
       "batch_id": "02",
-      "status": "IN_PROGRESS",
+      "status": "COMPLETE_AWAITING_OPTIONAL_REVIEW",
       "devices": [
         {
           "id": "mt-0116",
@@ -4196,9 +4196,9 @@
           "product_name": "SXT HG5 ac",
           "product_code": "RBSXTG-5HPacD-HG",
           "initial_csv_status": "queued",
-          "status": "BLOCKED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RBSXTG-5HPacD-HGr2",
-          "research_notes": "The manufacturer lists RBSXTG-5HPacD-HG even though its product URL ends HGr2. Manufacturer specification identifies the international SKU, 140 × 140 × 105 mm housing, one 1GbE PoE-in jack and one USB Type-A receptacle. Official MUM slide 33 shows the HG5 ac radome and the closed rear cover on a pole. The manufacturer overvoltage guide covers the SXT ac family, but does not identify an open HG5 ac bay photo. The HG-specific setup guide puts Ethernet and reset behind a sliding door without a connector illustration. An RF exposure exhibit for FCC test 170511 explicitly identifies RB SXT HG5 ac (17.4 dBi) and has the same test number and serial pair as external photo exhibit 3433287, whose cover labels the equipment RBSXTG-5HPacD. This makes the external exhibit a specific HG lead; the paperwork alone does not establish the mounted connector layout.",
+          "research_notes": "MikroTik lists the international RBSXTG-5HPacD-HG with a 140 × 140 × 105 mm enclosure, one Gigabit Ethernet PoE-in jack and one USB Type-A receptacle. The manufacturer gallery confirms the deep HG enclosure. FCC external photo exhibit 3433287 shows its front and rear on page 1 and the two ports mounted in the open bay on page 2. The RF exposure exhibit names RB SXT HG5 ac and matches the external exhibit test number (170511) and serial pair. The open-bay view preserves the photo orientation, with USB above Ethernet and eight parallel contact strokes on the rotated RJ45 jack. Small markings are simplified.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/1043_xl.webp",
@@ -4220,27 +4220,40 @@
               "orientation": "SXT ac family disassembly and PCB, pages 185–187",
               "inspected": true,
               "evidence_notes": "The manufacturer's repair photos show the side seam, the radome removed and the connector components on a removed PCB. They do not identify the photographed housing as the HG ac revision or show the ports seated in its open bay."
+            },
+            {
+              "url": "https://device.report/m/51a8542491ac7a71d3669264075228fe6b719d05d10be93210795e852e2a386e.pdf#page=1",
+              "native_resolution": null,
+              "orientation": "front and closed rear (FCC external photographs)",
+              "inspected": true,
+              "evidence_notes": "Plain round radome, faceted rear, bracket rail, covered bay, fastener, nameplate and indicator apertures."
+            },
+            {
+              "url": "https://device.report/m/51a8542491ac7a71d3669264075228fe6b719d05d10be93210795e852e2a386e.pdf#page=2",
+              "native_resolution": null,
+              "orientation": "open connector bay (FCC external photograph)",
+              "inspected": true,
+              "evidence_notes": "Both connector faces are visible through the open hatch at useful resolution. The picture fixes USB Type-A above the rotated RJ45 socket, supported by the exact-SKU manufacturer specifications. Native embedded photo resolution was not measured."
             }
           ],
-          "photo_inspection": "VERIFIED_OFFICIAL_XL_CLOSED_ENCLOSURE_ONLY",
-          "visual_qa": "NOT_RUN_CONNECTOR_BAY_UNVERIFIED",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_AND_FCC_OPEN_BAY",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/RBSXTG-5HPacD-HG.svg",
+          "xml_path": "vector-sources/RBSXTG-5HPacD-HG.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RBSXTG-5HPacD-HG.svg": "7eebff65ed945d20c711cd4d1d27c1f9204e2947",
+            "vector-sources/RBSXTG-5HPacD-HG.xml": "5404ea094869d21d47ae73a8bdf354e1b699fcd7"
+          },
+          "library_title": "RBSXTG-5HPacD-HG",
           "checkpoint_commit": null,
-          "blockers": [
-            "No visually verified exact-revision view or dimensioned drawing shows both the 1GbE PoE-in RJ45 and USB Type-A installed in the open HG bay. MikroTik's SXT ac repair manual shows a removed family PCB, and the HG setup guide specifies the Ethernet/reset door without showing port positions. The FCC 170511 RF exposure exhibit specifically names the HG5 ac; direct PDF downloads of the associated external photos 3433287 returned HTTP 403, and accessible exhibit text does not identify connector placement. The open-door TechnoTrade photograph depicts the shallower base model."
-          ],
+          "blockers": [],
           "alias_target": null,
-          "checkpoint_expected_parent": "caa2918b782f7dc261155d9b5445c8255a2547cf"
+          "checkpoint_expected_parent": "06e23602ea7b6fb1f61bf9f7aeb679845bcdc977"
         }
       ],
       "consumed_review_labels": [],
       "review_history": [],
-      "blockers": [
-        "mt-0348: Exact RBSXTG-5HPacD-HG open connector-bay layout remains unverified."
-      ]
+      "blockers": []
     },
     "03": {
       "batch_id": "03",

@@ -53,7 +53,7 @@ The official product pages and available `_lg.webp` gallery images were inspecte
 | E50UG | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/2409_xl.webp) | [SVG](E50UG.svg) | 5 |
 | CSS106-5G-1S | [XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1329_xl.webp) / [Rear XL photo](https://cdn.mikrotik.com/web-assets/rb_images/1328_xl.webp) | [SVG](CSS106-5G-1S.svg) | 6 |
 
-## Expansion — batch 02 (in progress)
+## Expansion — batch 02
 
 | Model | Manufacturer photo | SVG | Connection points |
 |---|---|---|---:|
@@ -64,3 +64,4 @@ The official product pages and available `_lg.webp` gallery images were inspecte
 | LtAP-5HaxT2HaxD&EG120K-EA | [Product page](https://mikrotik.com/product/ltap_lte12) / [Front oblique XL](https://cdn.mikrotik.com/web-assets/rb_images/2861_xl.webp) / [Open connector bay XL](https://cdn.mikrotik.com/web-assets/rb_images/2860_xl.webp) / [Rear oblique XL](https://cdn.mikrotik.com/web-assets/rb_images/2862_xl.webp) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/mikrotik-catalogue-expansion/vector-sources/LtAP-5HaxT2HaxD%26EG120K-EA.svg) | 10 |
 | RB411AR | [Product page](https://mikrotik.com/product/RB411AR) / [Board top XL](https://cdn.mikrotik.com/web-assets/rb_images/675_xl.webp) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/mikrotik-catalogue-expansion/vector-sources/RB411AR.svg) | 5 |
 | RB922UAGS-5HPacD | [Product page](https://mikrotik.com/product/RB922UAGS-5HPacD) / [Board top XL](https://cdn.mikrotik.com/web-assets/rb_images/984_xl.webp) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/mikrotik-catalogue-expansion/vector-sources/RB922UAGS-5HPacD.svg) | 7 |
+| RBSXTG-5HPacD-HG | [Product page](https://mikrotik.com/product/RBSXTG-5HPacD-HGr2) / [Official front oblique XL](https://cdn.mikrotik.com/web-assets/rb_images/1043_xl.webp) / [FCC front and rear](https://device.report/m/51a8542491ac7a71d3669264075228fe6b719d05d10be93210795e852e2a386e.pdf#page=1) / [FCC open bay](https://device.report/m/51a8542491ac7a71d3669264075228fe6b719d05d10be93210795e852e2a386e.pdf#page=2) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/mikrotik-catalogue-expansion/vector-sources/RBSXTG-5HPacD-HG.svg) | 2 |

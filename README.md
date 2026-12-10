@@ -19,8 +19,8 @@ The [releases page](https://github.com/HugoFiermein/drawio-mikrotik/releases) co
 
 | Location | Contents |
 | --- | --- |
-| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 46 devices. |
-| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 40 contributed devices. |
+| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 47 devices. |
+| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 41 contributed devices. |
 | [Photo references](vector-sources/PHOTO-REFERENCES.md) | Manufacturer image links, connection-point counts and review notes. |
 
 The [device catalogue and review queue](catalogue/mikrotik-network-devices.csv) records known devices, drawing status and scheduled review batches. See [catalogue notes](catalogue/README.md).
@@ -85,7 +85,7 @@ Rackmount drawings use a consistent 1U scale where applicable. Connection points
 | `RB5009UG+S+IN` | [SVG](vector-sources/RB5009UG%2BS%2BIN.svg) | [XML](vector-sources/RB5009UG%2BS%2BIN.xml) |
 | `RB5009UPr+S+IN` | [SVG](vector-sources/RB5009UPr%2BS%2BIN.svg) | [XML](vector-sources/RB5009UPr%2BS%2BIN.xml) |
 
-### Catalogue expansion — batch 02 (in progress)
+### Catalogue expansion — batch 02
 
 | Model | Vector artwork | Individual library |
 | --- | --- | --- |
@@ -96,6 +96,7 @@ Rackmount drawings use a consistent 1U scale where applicable. Connection points
 | `LtAP-5HaxT2HaxD&EG120K-EA` | [SVG](vector-sources/LtAP-5HaxT2HaxD%26EG120K-EA.svg) | [XML](vector-sources/LtAP-5HaxT2HaxD%26EG120K-EA.xml) |
 | `RB411AR` | [SVG](vector-sources/RB411AR.svg) | [XML](vector-sources/RB411AR.xml) |
 | `RB922UAGS-5HPacD` | [SVG](vector-sources/RB922UAGS-5HPacD.svg) | [XML](vector-sources/RB922UAGS-5HPacD.xml) |
+| `RBSXTG-5HPacD-HG` | [SVG](vector-sources/RBSXTG-5HPacD-HG.svg) | [XML](vector-sources/RBSXTG-5HPacD-HG.xml) |
 
 ## Roadmap
 

@@ -305,7 +305,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 
 Verified exclusion: [LHG LTE kit](https://mikrotik.com/product/lhg_lte_kit) uses the same illustrated chassis and external interface as [LHG R](https://mikrotik.com/product/rblhgr), queued in Batch 07. Batch 02 has nine assigned candidates and at most eight unique drawings.
 
-Pending: [SXT HG5 ac](https://mikrotik.com/product/RBSXTG-5HPacD-HGr2). Exact enclosure photos were inspected. An exact-model view of the open connector bay is still needed before drawing the ports. The [manufacturer's family repair photos](https://www.i4wifi.cz/img/i4wifi/overvoltage_instructions_01_2016.pdf#page=185) show a removed PCB. The [HG5 ac RF exposure exhibit](https://device.report/m/e8196a554af81afe4ab549daa4388cd1580e2ac128b9043fff27ea46eb507ac4) ties test 170511 to the [external photo exhibit 3433287](https://device.report/m/51a8542491ac7a71d3669264075228fe6b719d05d10be93210795e852e2a386e), which has the same test number and serial pair. The port positions remain unverified.
+Completed with eight drawings and one verified duplicate exclusion. The [SXT HG5 ac open-bay exhibit](https://device.report/m/51a8542491ac7a71d3669264075228fe6b719d05d10be93210795e852e2a386e.pdf#page=2) shows the installed USB Type-A receptacle and Gigabit Ethernet jack. The [RF exposure exhibit](https://device.report/m/e8196a554af81afe4ab549daa4388cd1580e2ac128b9043fff27ea46eb507ac4) identifies the HG5 ac and ties the photos to FCC test 170511. Batch 03 is next.
 
 ## Batch 03
 

@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="322" viewBox="0 0 912 322">
+  <title>MikroTik SXT HG5 ac — front, rear and open connector bay</title>
+  <desc>Orthographic views of the 140 × 140 × 105 mm RBSXTG-5HPacD-HG. The third view shows the USB Type-A and Gigabit Ethernet PoE-in receptacles through the open access door.</desc>
+  <defs>
+    <linearGradient id="radome" x2="0" y2="1">
+      <stop stop-color="#fcfcf8"/>
+      <stop offset="1" stop-color="#e9e9e1"/>
+    </linearGradient>
+    <linearGradient id="moulding" x2="0" y2="1">
+      <stop stop-color="#f4f3ec"/>
+      <stop offset=".48" stop-color="#deddd5"/>
+      <stop offset="1" stop-color="#c9c8bf"/>
+    </linearGradient>
+  </defs>
+  <g id="front" transform="translate(148 149)">
+    <path d="M-53-129Q0-151 53-129L90-111Q122-89 131-51L140-13Q144 19 130 52L113 88Q90 120 51 132L14 140Q-22 145-54 130L-89 112Q-120 90-132 52L-141 14Q-145-20-130-52L-112-87Q-92-120-53-129Z"
+      fill="#d4d3cb" stroke="#a7a79d" stroke-width="1.3"/>
+    <circle r="136" fill="url(#radome)" stroke="#bfbfb3" stroke-width="1.6"/>
+    <circle r="126" fill="none" stroke="#f9f9f2" stroke-width="1.7"/>
+  </g>
+  <g id="rear" transform="translate(450 149)">
+    <path d="M-58-135H57Q61-135 66-130L129-66Q136-60 136-54V56Q136 62 131 67L64 133Q59 139 53 139H-55Q-61 139-66 134L-131 66Q-137 60-137 54V-54Q-137-61-132-65L-66-131Q-62-135-58-135Z"
+      fill="url(#moulding)" stroke="#a7a79d" stroke-width="1.5"/>
+    <path d="M-53-124H54L123-56V55L53 127H-53L-125 55V-55Z" fill="#e8e7df" stroke="#d3d2ca"/>
+    <path d="M-67-22q1-4 6-4H59q8 0 10 8v9H-61v18H68v10q-2 7-10 7H-62q-5 0-5-6Z" fill="#c4c3b8" stroke="#a9aa9e"/>
+    <path d="M-64-21H61V-10H-64ZM-64 10H61V21H-64Z" fill="#f4f3ec" stroke="#bdbdb1"/>
+    <path d="M-58-9H53v18H-58Z" fill="#abaea2" stroke="#96998f"/>
+    <g id="rear-indicators" transform="translate(-106 -69)">
+      <rect width="35" height="46" rx="3" fill="#cfcec4" stroke="#b5b5aa"/>
+      <path d="M7 7H13V18H7ZM16 7H22V18H16ZM25 7H29V18H25ZM7 22H13V38H7ZM16 27H22V38H16ZM25 32H29V38H25Z" fill="#454742"/>
+    </g>
+    <g id="nameplate" transform="translate(3 -97)">
+      <rect width="70" height="31" rx="2" fill="#f6f5ed" stroke="#cdcdc1"/>
+      <text x="5" y="12" font-family="DejaVu Sans,sans-serif" font-weight="700" font-style="italic" font-size="8.1" fill="#45463f">MikroTik</text>
+      <path d="M5 18h38m-38 4h31m-31 4h37" stroke="#88897f" stroke-width="1.1"/>
+      <text x="54" y="13" font-family="DejaVu Sans,sans-serif" font-size="8" fill="#45463f">CE</text>
+    </g>
+    <circle cx="50" cy="87" r="9" fill="#d0cfc4" stroke="#a7a89b"/>
+    <circle cx="50" cy="87" r="4.1" fill="#b1b1a7" stroke="#939489"/>
+    <path d="M48 87h4m-2-2v4" stroke="#787a70" stroke-width="1.2"/>
+    <path d="M-54 135l-5-25 9-7 14 1 7-12 29 1 8 11 10 1 2 11 16 8-1 12Z" fill="#e0dfd5" stroke="#9fa194" stroke-width="1.35"/>
+    <path d="M-34 116h38v12h-38Z" fill="#d2d0c5" stroke="#aaa99d"/>
+    <path d="M-30 119H0m-30 3H0m-30 3H0" stroke="#aeada0" stroke-width=".8"/>
+  </g>
+  <g id="open-connector-bay">
+    <path d="M689 10Q677 11 674 24V269Q677 287 689 289H858Q871 289 876 280Q895 250 895 149Q895 47 876 20Q871 10 858 10Z"
+      fill="url(#moulding)" stroke="#a4a69b" stroke-width="1.5"/>
+    <path d="M683 31H867Q887 52 890 134H682ZM682 149H890Q887 241 867 270H683Z" fill="#e9e8df"/>
+    <path d="M685 135H893L890 150H683Z" fill="#c5c5ba"/>
+    <path d="M749 15V284M867 22Q891 53 891 149Q890 246 867 277" fill="none" stroke="#bcbdb1" stroke-width="1.15"/>
+    <path d="M684 26H866M683 269H866" stroke="#f8f7ef" stroke-width="1.5"/>
+    <path d="M750 76h3v18h-3ZM739 229h5v29h-5Z" fill="#797c70" stroke="#c2c3b8"/>
+    <path d="M677 71H712V192Q712 202 705 202Q698 202 698 192V178H677Z" fill="#30332f" stroke="#aaa99f" stroke-width="1.5"/>
+    <path d="M682 76H708V177H682Z" fill="#4c5147"/>
+    <path d="M688 79h20v12h-20Z" fill="#333b30"/>
+    <path d="M701 81h5v6h-5Z" fill="#74786a"/>
+    <g id="usb-a">
+      <rect x="684" y="94" width="27" height="15" rx="2" fill="#9b9b8f" stroke="#cbcabd" stroke-width="1.3"/>
+      <rect x="686.5" y="96.5" width="22" height="10" rx="1.2" fill="#222421"/>
+      <path d="M688 102h19v2.8h-19Z" fill="#cec9b4"/>
+      <path d="M691 102v2m4-2v2m4-2v2m4-2v2" stroke="#857a62" stroke-width=".75"/>
+    </g>
+    <g id="ethernet">
+      <rect x="683.5" y="116" width="28" height="32" rx="1.1" fill="#999a8e" stroke="#bcbdb0" stroke-width="1.2"/>
+      <path d="M686 120h19v5h4v5h2v5h-2v5h-4v4h-19Z" fill="#242622"/>
+      <path d="M687.8 121.7h4m-4 2.9h4m-4 2.9h4m-4 2.9h4m-4 2.9h4m-4 2.9h4m-4 2.9h4m-4 2.9h4" stroke="#b79c60" stroke-width=".8" stroke-linecap="round"/>
+    </g>
+    <path d="M703 161h4v19h-4Z" fill="#6f726a"/>
+    <path d="M631 75L681 83V88L629 83ZM631 167H678V172L626 177Z" fill="#d2d2c5" stroke="#acada1"/>
+    <path d="M620 63l15-1-3 21 7 7v19h-5v30h5v16l-9 9 1 17-14-1-12-15 4-75Z" fill="url(#moulding)" stroke="#acae9f" stroke-width="1.4"/>
+    <path d="M631 86l17 4h7l3 10h11v19l-6 7v14l4 6-5 9h-11l-4 7h-18l3-24v-29Z" fill="#b5baac" stroke="#9c9f91" stroke-width="1.1"/>
+    <path d="M613 111h17v25h-17Z" fill="#c9c9bb" stroke="#a9a99a"/>
+    <path d="M617 114v19m4-19v19m4-19v19" stroke="#a8a999" stroke-width=".9"/>
+  </g>
+  <g fill="#555955" font-family="DejaVu Sans,sans-serif" font-size="10.5" letter-spacing="1" text-anchor="middle">
+    <text x="148" y="313">FRONT</text>
+    <text x="450" y="313">REAR</text>
+    <text x="751" y="313">OPEN CONNECTOR BAY</text>
+  </g>
+</svg>
