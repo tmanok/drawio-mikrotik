@@ -1,0 +1,402 @@
+{
+  "schema_version": 1,
+  "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+  "upstream_dev_commit": "df8d04958829812a4c8b1b801ae7a77244f65336",
+  "artwork_branch": "stencil-production",
+  "state_branch": "automation-state",
+  "note": "Historical completion is not production migration. Exact filename matches are candidates, not proof of hardware equivalence. Review aliases and revisions before exclusion. Never merge this branch into an artwork branch.",
+  "assets": [
+    {
+      "path": "vector-sources/CCR1009-7G-1C-1S+PC.svg",
+      "sha": "6d9a587559f2c829c7bcca528982edc342f8d682",
+      "model": "CCR1009-7G-1C-1S+PC",
+      "upstream_candidates": [
+        "svg/cloud-core-routers/CCR1009-7G-1C-1S+PC.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/CCR1009-8G-1S-1S+PC.svg",
+      "sha": "d4d01921b024f7237a85dc976eda7ae4753af65c",
+      "model": "CCR1009-8G-1S-1S+PC",
+      "upstream_candidates": [
+        "svg/cloud-core-routers/CCR1009-8G-1S-1S+PC.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/CCR1016-12G.svg",
+      "sha": "d4e71e86ee37f55b7284d5fa99f912ec577e6b0e",
+      "model": "CCR1016-12G",
+      "upstream_candidates": [
+        "svg/cloud-core-routers/CCR1016-12G.svg",
+        "svg/cloud-core-routers/CCR1016-12G_old.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/CCR1016-12S-1S+.svg",
+      "sha": "fa3ee1191c2e134c1d77c54bda5c21bb462e9e30",
+      "model": "CCR1016-12S-1S+",
+      "upstream_candidates": [
+        "svg/cloud-core-routers/CCR1016-12S-1S+.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/CCR1036-12G-4S-EM.svg",
+      "sha": "13eda620b53ee74c34282114ad5d2fb09326c203",
+      "model": "CCR1036-12G-4S-EM",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CCR1036-12G-4S.svg",
+      "sha": "1481950f62d9673350f0b1d95af952c263ac34f3",
+      "model": "CCR1036-12G-4S",
+      "upstream_candidates": [
+        "svg/cloud-core-routers/CCR1036-12G-4S.svg",
+        "svg/cloud-core-routers/CCR1036-12G-4S_old.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/CCR1036-8G-2S+.svg",
+      "sha": "1a02614b6b5205792efdfd2f0c9cec8354206011",
+      "model": "CCR1036-8G-2S+",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CCR1036-8G-2S+EM.svg",
+      "sha": "c3122f044971bc13cfa22d605f30a87ad59ed57d",
+      "model": "CCR1036-8G-2S+EM",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CCR1072-1G-8S+.svg",
+      "sha": "f6f8240a3f6e1970a0551fcc521b6f813390e3f5",
+      "model": "CCR1072-1G-8S+",
+      "upstream_candidates": [
+        "svg/cloud-core-routers/CCR1072-1G-8S+.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/CCR2004-16G-2S+.svg",
+      "sha": "261ef0fd4ab96785b6843f43a0bc4f0acc4c39b8",
+      "model": "CCR2004-16G-2S+",
+      "upstream_candidates": [
+        "svg/cloud-core-routers/CCR2004-16G-2S+.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/CRS109-8G-1S-2HnD-IN.svg",
+      "sha": "17dae367be2e7437e95cbf4ca117d7605191a173",
+      "model": "CRS109-8G-1S-2HnD-IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS112-8G-4S-IN.svg",
+      "sha": "5048ad78bcdae1997b53d2d815ec9e88e2bdb450",
+      "model": "CRS112-8G-4S-IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS125-24G-1S-2HnD-IN.svg",
+      "sha": "cdd305cb67e9f0ecca3512d454c87b6de38dfb88",
+      "model": "CRS125-24G-1S-2HnD-IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS125-24G-1S-IN.svg",
+      "sha": "cb26260ed53e6930ce5c48e4fac79e52f342bfcc",
+      "model": "CRS125-24G-1S-IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS125-24G-1S-RM.svg",
+      "sha": "2a8980ff4ffcdc810916bf304fb0fbccccc4e548",
+      "model": "CRS125-24G-1S-RM",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS210-8G-2S+IN.svg",
+      "sha": "3285f89f4c234182b4d70ccf4f40b890b5770522",
+      "model": "CRS210-8G-2S+IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS212-1G-10S-1S+IN.svg",
+      "sha": "f0f142cda0953662b91c3bbd22328e6bfc22b154",
+      "model": "CRS212-1G-10S-1S+IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS226-24G-2S+IN.svg",
+      "sha": "f6a7f52909567a3bac6a882698c7a0b2082d4a66",
+      "model": "CRS226-24G-2S+IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS226-24G-2S+RM.svg",
+      "sha": "42277411178e2c10a578741be048bf48d3812e9d",
+      "model": "CRS226-24G-2S+RM",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS305-1G-4S+IN.svg",
+      "sha": "9293dbb3c5755b5c568ff5ee18d4b8c335854826",
+      "model": "CRS305-1G-4S+IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS309-1G-8S+IN.svg",
+      "sha": "0279b5ef59fc73cf77539525877d3186744fe6a6",
+      "model": "CRS309-1G-8S+IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CRS310-8G+2S+IN.svg",
+      "sha": "8a0127c6015341e03199251e7680922a27c0188b",
+      "model": "CRS310-8G+2S+IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CSS106-5G-1S.svg",
+      "sha": "f485f669f473dd5f10cab95de745eed5797b05b8",
+      "model": "CSS106-5G-1S",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/CSS610-8G-2S+IN.svg",
+      "sha": "426ab79c9f254609761e950c2ec1dd3959daeba3",
+      "model": "CSS610-8G-2S+IN",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/E50UG.svg",
+      "sha": "30a94fc9b37c584e7abe50c418586e06dac68868",
+      "model": "E50UG",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/FTC11XG.svg",
+      "sha": "99938579d309e1b8268c5f514c60fdeaf4bdfc42",
+      "model": "FTC11XG",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/FTC21-ups.svg",
+      "sha": "ffe8f726202d02ef46984b588d23b35ffc43e141",
+      "model": "FTC21-ups",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/L009UiGS-RM.svg",
+      "sha": "5614a2196e8fdd980d552503ea72bde3329a47ed",
+      "model": "L009UiGS-RM",
+      "upstream_candidates": [
+        "svg/routers/L009UiGS-RM.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/L22UGS-5HaxD2HaxD-15S.svg",
+      "sha": "47c4db3a323b96ccf8cfad33eb0e63ba734d8527",
+      "model": "L22UGS-5HaxD2HaxD-15S",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/LtAP-5HaxT2HaxD&EG120K-EA.svg",
+      "sha": "7a080ec8696982ca1fac2c4e6b340828aaefe818",
+      "model": "LtAP-5HaxT2HaxD&EG120K-EA",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/PL7510Gi.svg",
+      "sha": "8d172f160a393143f5344991f05909c0c1a8d935",
+      "model": "PL7510Gi",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB1000.svg",
+      "sha": "d45e0a3cadda2b6ed10b26a39e3243090c71538b",
+      "model": "RB1000",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB1000U.svg",
+      "sha": "93349a13c74533fa2138b6601e208612d736c308",
+      "model": "RB1000U",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB1100Hx2.svg",
+      "sha": "53110a9398c4d7be750e612af15ecf7a24896106",
+      "model": "RB1100Hx2",
+      "upstream_candidates": [
+        "svg/routers/RB1100Hx2.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/RB250GS.svg",
+      "sha": "1a77d4a41755e3c73c55bb2726ae6288ebd174df",
+      "model": "RB250GS",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB4011iGS+5HacQ2HnD-IN.svg",
+      "sha": "bbfc4dc89a5977683fb8b9e1a9e43e854c664016",
+      "model": "RB4011iGS+5HacQ2HnD-IN",
+      "upstream_candidates": [
+        "svg/indoor-wireless/RB4011iGS+5HacQ2HnD-IN.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/RB4011iGS+RM.svg",
+      "sha": "62cdc554da8927a55e0f5f3eef0093de9c1c280d",
+      "model": "RB4011iGS+RM",
+      "upstream_candidates": [
+        "svg/routers/RB4011iGS+RM.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/RB411AR.svg",
+      "sha": "fc3771b05837f571cbc9b4ca735ea11f63010560",
+      "model": "RB411AR",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB5009UG+S+IN.svg",
+      "sha": "f32e18ab587d10c6856c70b3203d7828af92ecd7",
+      "model": "RB5009UG+S+IN",
+      "upstream_candidates": [
+        "svg/routers/RB5009UG+S+IN.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/RB5009UPr+S+IN.svg",
+      "sha": "03fb4af28388c3d280b431b21bce74e1b04d52c2",
+      "model": "RB5009UPr+S+IN",
+      "upstream_candidates": [
+        "svg/routers/RB5009UPr+S+IN.svg"
+      ],
+      "migration_status": "UPSTREAM_MATCH_VERIFY_REVISION"
+    },
+    {
+      "path": "vector-sources/RB711-2Hn.svg",
+      "sha": "e5b0cc6ee7d032605f425391cca4a5709d87972b",
+      "model": "RB711-2Hn",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB750GL.svg",
+      "sha": "536fb69fa52c01f0311f940b7ffc74d39c78f111",
+      "model": "RB750GL",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB751U-2HnD.svg",
+      "sha": "ea219fe47bd32e56b4db1ad9b4f2519f383ded50",
+      "model": "RB751U-2HnD",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB911-5HnD.svg",
+      "sha": "e0125667f718cc1be74982954b237b7c288b5b8d",
+      "model": "RB911-5HnD",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB911G-5HPnD-QRT.svg",
+      "sha": "2c64c6791b2adec8b1dd8a44ed971961c8085b34",
+      "model": "RB911G-5HPnD-QRT",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RB922UAGS-5HPacD.svg",
+      "sha": "577cbf5ae2a9e3199e907ed1d0cff785d63a211f",
+      "model": "RB922UAGS-5HPacD",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RBLtAP-2HnD&R11e-LTE&LR8.svg",
+      "sha": "e08ae5662d93c3b0353b17956302e1a56cb30863",
+      "model": "RBLtAP-2HnD&R11e-LTE&LR8",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RBSXT2nDr2.svg",
+      "sha": "24277e8cd2b79d7bb9daeafa6e52d0e6d6373cd2",
+      "model": "RBSXT2nDr2",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RBSXTG-5HPacD-HG.svg",
+      "sha": "7eebff65ed945d20c711cd4d1d27c1f9204e2947",
+      "model": "RBSXTG-5HPacD-HG",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RBSXTR.svg",
+      "sha": "c2839e79725f8dd235d15e2beb846f5c4ee7b026",
+      "model": "RBSXTR",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/RBwAPG-5HacD2HnD-BE.svg",
+      "sha": "8cbc360e758d54da1844cd33b17189a82fbe7a4d",
+      "model": "RBwAPG-5HacD2HnD-BE",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    },
+    {
+      "path": "vector-sources/S53UG+5HaxD2HaxD-TC&R11e-LTE7.svg",
+      "sha": "a153d73831cf6a6e71796c410318485634523167",
+      "model": "S53UG+5HaxD2HaxD-TC&R11e-LTE7",
+      "upstream_candidates": [],
+      "migration_status": "LEGACY_REVIEW_REQUIRED"
+    }
+  ]
+}
