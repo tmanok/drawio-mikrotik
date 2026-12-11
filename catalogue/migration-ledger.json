@@ -65,7 +65,18 @@
       "sha": "1a02614b6b5205792efdfd2f0c9cec8354206011",
       "model": "CCR1036-8G-2S+",
       "upstream_candidates": [],
-      "migration_status": "LEGACY_REVIEW_REQUIRED"
+      "migration_status": "LEGACY_REVIEW_REQUIRED",
+      "pilot_review": {
+        "date": "2026-12-11",
+        "upstream_dev_commit": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "report": "catalogue/migration-pilot-2026-12-11.md",
+        "production_commit": null,
+        "status": "PHOTO_REVIEWED_REWORK_REQUIRED",
+        "roadmap": "listed",
+        "reference": "https://cdn.mikrotik.com/web-assets/product_files/CCR1036-8G-2S-r2_210536.pdf",
+        "visual": "manufacturer brochure p1 front/rear",
+        "revision": "R2; no migrated render"
+      }
     },
     {
       "path": "vector-sources/CCR1036-8G-2S+EM.svg",
@@ -97,7 +108,25 @@
       "sha": "17dae367be2e7437e95cbf4ca117d7605191a173",
       "model": "CRS109-8G-1S-2HnD-IN",
       "upstream_candidates": [],
-      "migration_status": "LEGACY_REVIEW_REQUIRED"
+      "migration_status": "LEGACY_REVIEW_REQUIRED",
+      "pilot_review": {
+        "date": "2026-12-11",
+        "upstream_dev_commit": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "report": "catalogue/migration-pilot-2026-12-11.md",
+        "production_commit": null,
+        "status": "RENDERED_DRAFT_QA_INCOMPLETE",
+        "roadmap": "listed",
+        "reference": "https://cdn.mikrotik.com/web-assets/product_files/CRS109-8G-1S-2HnD-IN4_220340.pdf",
+        "visual": "manufacturer brochure p1; local 1400px render",
+        "draft_sha256": "429bdc544abe35882c0c903309a858e5cc5c5235d9779e1fb0069cfac08a02d3",
+        "draft_git_blob": "fb7e5225b5ff299d3878015092ab4df7818fefc4",
+        "anchor_count": 12,
+        "blockers": [
+          "antenna projection estimated",
+          "panel detail and logo refinements",
+          "live category and draw.io import not tested"
+        ]
+      }
     },
     {
       "path": "vector-sources/CRS112-8G-4S-IN.svg",
@@ -294,7 +323,23 @@
       "sha": "fc3771b05837f571cbc9b4ca735ea11f63010560",
       "model": "RB411AR",
       "upstream_candidates": [],
-      "migration_status": "LEGACY_REVIEW_REQUIRED"
+      "migration_status": "LEGACY_REVIEW_REQUIRED",
+      "pilot_review": {
+        "date": "2026-12-11",
+        "upstream_dev_commit": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "report": "catalogue/migration-pilot-2026-12-11.md",
+        "production_commit": null,
+        "status": "PHOTO_REVIEWED_SPLIT_VIEW_REQUIRED",
+        "roadmap": "not listed; active claims not independently verified",
+        "reference": "https://cdn.mikrotik.com/web-assets/rb_images/675_hi_res.png",
+        "visual": "official image result 512x512 crop",
+        "blockers": [
+          "full top photograph",
+          "connector overhang geometry",
+          "split board and edge",
+          "no migrated render"
+        ]
+      }
     },
     {
       "path": "vector-sources/RB5009UG+S+IN.svg",

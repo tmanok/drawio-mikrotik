@@ -81,3 +81,15 @@ The official product pages and available `_lg.webp` gallery images were inspecte
 | RBSXTR | [Product page](https://mikrotik.com/product/sxt_r) / [Front oblique XL](https://cdn.mikrotik.com/web-assets/rb_images/1878_xl.webp) / [Rear oblique XL](https://cdn.mikrotik.com/web-assets/rb_images/1879_xl.webp) / [NTema open bay of RBSXTR kit base](https://ntema.com.ua/uploads/wysiwyg/obzor-sxt-lte-kit-ntema7.jpg) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/mikrotik-catalogue-expansion/vector-sources/RBSXTR.svg) | 4 |
 | RB911G-5HPnD-QRT | [Product page](https://mikrotik.com/product/RB911G-5HPnD-QRT) / [Rear oblique XL](https://cdn.mikrotik.com/web-assets/rb_images/919_xl.webp) / [Wirmax open connector bay](https://wirmax.net/1393-large_default/mikrotik-routerboard-rb911g-5hpnd-qrt-qrt5-ptp-cpe-5ghz-wireless-systems.jpg) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/mikrotik-catalogue-expansion/vector-sources/RB911G-5HPnD-QRT.svg) | 1 |
 | RBSXT2nDr2 | [Product page](https://mikrotik.com/product/RBSXT2nDr3) / [Closed front oblique XL](https://cdn.mikrotik.com/web-assets/rb_images/758_xl.webp) / [Proline side photo](https://proline.biz.ua/images/sxt-lite-2-top-1024x683.jpg) / [Proline open connector bay](https://proline.biz.ua/images/sxt-lite-2-reset-button-1024x683.jpg) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/mikrotik-catalogue-expansion/vector-sources/RBSXT2nDr2.svg) | 1 |
+
+## v1.5 migration pilot — December 11, 2026
+
+Research and draft only; no production SVGs or publication. Preserve the historical rows above.
+
+| Model | Inspected evidence | Legacy SVG | Status |
+|---|---|---|---|
+| CCR1036-8G-2S+ | [Official R2 brochure, p1](https://cdn.mikrotik.com/web-assets/product_files/CCR1036-8G-2S-r2_210536.pdf) front/rear | [Archive](https://github.com/tmanok/drawio-mikrotik/blob/33911f8998fab7357edaf31eb231c58148f81f9d/vector-sources/CCR1036-8G-2S%2B.svg) | Roadmap; needs rework |
+| CRS109-8G-1S-2HnD-IN | [Official brochure, p1](https://cdn.mikrotik.com/web-assets/product_files/CRS109-8G-1S-2HnD-IN4_220340.pdf) front/rear | [Archive](https://github.com/tmanok/drawio-mikrotik/blob/33911f8998fab7357edaf31eb231c58148f81f9d/vector-sources/CRS109-8G-1S-2HnD-IN.svg) | Roadmap; 12-anchor rendered draft, final QA incomplete |
+| RB411AR | [Manufacturer photo](https://cdn.mikrotik.com/web-assets/rb_images/675_hi_res.png), 512px cropped top-view image result | [Archive](https://github.com/tmanok/drawio-mikrotik/blob/33911f8998fab7357edaf31eb231c58148f81f9d/vector-sources/RB411AR.svg) | Not listed on roadmap; full-photo and split-view QA required |
+
+XL direct render attempts failed. See [pilot report](../catalogue/migration-pilot-2026-12-11.md) for specifics.
