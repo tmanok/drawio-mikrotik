@@ -4266,7 +4266,7 @@
           "initial_csv_status": "queued",
           "status": "BLOCKED",
           "product_page": "https://mikrotik.com/product/wap_60gx3_ap",
-          "research_notes": "Exact RBwAPG-60ad-SA product page and declaration list the 185 × 85 × 30 mm enclosure with one Gigabit Ethernet PoE-in port and a DC jack. The gallery shows the closed lower latch and opened antenna area. The family guide locates Ethernet behind the lower latch, but does not fix the position and orientation of both connectors on this revision.",
+          "research_notes": "Exact RBwAPG-60ad-SA product page and declaration list the 185 × 85 × 30 mm enclosure with one Gigabit Ethernet PoE-in port and a DC jack. The gallery shows the closed lower latch and opened antenna area. The family guide locates Ethernet behind the lower latch, but does not fix the position and orientation of both connectors on this revision. The published wAP 60G series latch-removal illustration was inspected; it depicts a two-RJ45 panel, which conflicts with the single RJ45 on this SKU. The lookalike RBwAPG-60ad-A is a different SKU. MikroTik’s Quick Guide G8-b ties RBwAPG-60ad-SA to FCC ID TV7WAPG60ADM. FCC exhibits 4416184 (external) and 4416186 (internal) were identified, but their photographs could not be retrieved for inspection. The product’s Ethernet test table calls the test unit RBwAPG-60ad-SAr2, so an open view must also be checked against the photographed revision.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/1735_xl.webp",
@@ -4288,6 +4288,14 @@
               "orientation": "top cover opened",
               "inspected": true,
               "evidence_notes": "Shows the antenna assembly from above. The lower connector bay is not exposed."
+            },
+            {
+              "url": "https://manual.mikrotik.com/assets/images/worddav87ed2c7da078f68a3e635bdf96ad1bf5-e0c75f9136fc87fe3fdfe1600435354f.webp",
+              "native_resolution": "562 × 407",
+              "orientation": "official family illustration, rejected for this SKU",
+              "inspected": true,
+              "evidence_notes": "Inspected official family diagram visibly shows two RJ45 ports. It cannot establish the one-RJ45 RBwAPG-60ad-SA bay.",
+              "source_type": "secondary"
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL_CLOSED_CONNECTOR_BAY",
@@ -4298,9 +4306,16 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [
-            "No inspected exact-model photo or dimensioned view exposes the lower RJ45 and DC connector bay."
+            "No inspected photograph or drawing confirms the single RJ45 and DC jack positions on the exact RBwAPG-60ad-SA revision. The family illustration depicts two RJ45s. Direct FCC attachment/mirror downloads did not yield viewable PDF photographs."
           ],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://manual.mikrotik.com/hardware/wap-60g-series/",
+            "https://help.mikrotik.com/docs/spaces/QG/pages/15302949/Quick%20Guide%20G8-b%20-%20wAP%2060G%20series",
+            "https://fccid.io/TV7WAPG60ADM/External-Photos/External-Photos-4416184",
+            "https://fccid.io/TV7WAPG60ADM/Internal-Photos/Internal-Photos-4416186",
+            "https://device.report/m/0a1d238b6fe7ac602ee97e646905e27d479f238758f7dac39fbb7d9673dcbefb.pdf"
+          ]
         },
         {
           "id": "mt-0016",
@@ -4608,19 +4623,46 @@
           "product_name": "SXT R",
           "product_code": "RBSXTR",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/sxt_r",
+          "research_notes": "The exact SXT R product gallery records the enclosure and the SXT R manual confirms two 10/100 jacks, dual SIM sockets and an unpopulated internal miniPCIe modem position. The SXT LTE kit documentation identifies the same RBSXTR base plus a modem and measures its case at 140 × 140 × 103 mm. NTema’s photograph of that same base with the modem fitted confirms external bay positions: two RJ45 side by side (ETH1 PoE-in left, ETH2 PoE-out right), two SIM sockets, reset and earth stud. No internal modem is depicted.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1878_xl.webp",
+              "native_resolution": "1443 × 1200",
+              "orientation": "front oblique",
+              "inspected": true,
+              "evidence_notes": "Deep round radome and attachment bracket."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1879_xl.webp",
+              "native_resolution": "1419 × 1200",
+              "orientation": "rear oblique",
+              "inspected": true,
+              "evidence_notes": "Rear facets, mounting rail, LED row and contoured latch."
+            },
+            {
+              "url": "https://ntema.com.ua/uploads/wysiwyg/obzor-sxt-lte-kit-ntema7.jpg",
+              "native_resolution": "800 × 510",
+              "orientation": "NTema open bay of RBSXTR kit base",
+              "inspected": true,
+              "evidence_notes": "Shared RBSXTR enclosure and exposed connector assembly with matching ETH1/ETH2 and SIM arrangement.",
+              "source_type": "secondary"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_AND_SECONDARY_BAY",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/RBSXTR.svg",
+          "xml_path": "vector-sources/RBSXTR.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RBSXTR.svg": "c2839e79725f8dd235d15e2beb846f5c4ee7b026",
+            "vector-sources/RBSXTR.xml": "d2ea6226c8f8f14624e27344303bd9b77dbeac7a"
+          },
+          "library_title": "RBSXTR",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "8d1e34c1610469a15ee81b3ca43a15d2d7b8e411"
         },
         {
           "id": "mt-0189",
@@ -4806,44 +4848,92 @@
           "product_name": "QRT 5",
           "product_code": "RB911G-5HPnD-QRT",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB911G-5HPnD-QRT",
+          "research_notes": "The official archived page specifies the 309 × 320 × 50 mm QRT 5. The exact manufacturer rear photo and quick guide show the fins, mount, captive latch and eight indicator windows. Wirmax’s exact-model gallery shows its open bay: left Gigabit RJ45, 24 V PoE-in marking and reset aperture to the right.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/919_xl.webp",
+              "native_resolution": "1073 × 1200",
+              "orientation": "rear oblique",
+              "inspected": true,
+              "evidence_notes": "White back plate, ribs, two clamp mounts, lower LED panel and rectangular sliding door."
+            },
+            {
+              "url": "https://wirmax.net/1393-large_default/mikrotik-routerboard-rb911g-5hpnd-qrt-qrt5-ptp-cpe-5ghz-wireless-systems.jpg",
+              "native_resolution": "800 × 800",
+              "orientation": "Wirmax open connector bay",
+              "inspected": true,
+              "evidence_notes": "Shows ETHER 1 / 24V POE IN, reset to its right, LED strip, and door hinges and ribs.",
+              "source_type": "secondary"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_AND_SECONDARY_BAY",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/RB911G-5HPnD-QRT.svg",
+          "xml_path": "vector-sources/RB911G-5HPnD-QRT.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RB911G-5HPnD-QRT.svg": "2c64c6791b2adec8b1dd8a44ed971961c8085b34",
+            "vector-sources/RB911G-5HPnD-QRT.xml": "44f4bb7bdd35c19ed25ae2f91908032323fdf05e"
+          },
+          "library_title": "RB911G-5HPnD-QRT",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "8d1e34c1610469a15ee81b3ca43a15d2d7b8e411"
         },
         {
           "id": "mt-0349",
           "product_name": "SXT Lite2",
           "product_code": "RBSXT2nDr2",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RBSXT2nDr3",
+          "research_notes": "MikroTik lists RBSXT2nDr2 on the archived page whose URL ends in RBSXT2nDr3. The published dimensions are 140 × 140 × 56 mm. Proline’s product-specific teardown shows the SXT 2nD r2 board sticker, the shallower side profile, and the one 10/100 PoE-in RJ45, earth screw, reset and indicator placement behind the cover. The printed 10–30 V bay marking is reproduced as photographed.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/758_xl.webp",
+              "native_resolution": "1176 × 1200",
+              "orientation": "closed front oblique",
+              "inspected": true,
+              "evidence_notes": "Round unmarked radome and shallow faceted housing."
+            },
+            {
+              "url": "https://proline.biz.ua/images/sxt-lite-2-top-1024x683.jpg",
+              "native_resolution": "1024 × 683",
+              "orientation": "Proline side photo",
+              "inspected": true,
+              "evidence_notes": "Model-specific side view of the case seam, shallow shell and bracket.",
+              "source_type": "secondary"
+            },
+            {
+              "url": "https://proline.biz.ua/images/sxt-lite-2-reset-button-1024x683.jpg",
+              "native_resolution": "1024 × 683",
+              "orientation": "Proline open connector bay",
+              "inspected": true,
+              "evidence_notes": "Shows RJ45 contacts, reset, earth screw and 10–30 V marking. The associated board image labels this unit SXT 2nD r2.",
+              "source_type": "secondary"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_AND_SECONDARY_BAY",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/RBSXT2nDr2.svg",
+          "xml_path": "vector-sources/RBSXT2nDr2.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RBSXT2nDr2.svg": "24277e8cd2b79d7bb9daeafa6e52d0e6d6373cd2",
+            "vector-sources/RBSXT2nDr2.xml": "b7d399d79d5a84bc3663b9c521fe425273967154"
+          },
+          "library_title": "RBSXT2nDr2",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "8d1e34c1610469a15ee81b3ca43a15d2d7b8e411"
         }
       ],
       "consumed_review_labels": [],
       "review_history": [],
       "blockers": [
-        "mt-0010: No inspected exact-model photo or dimensioned view exposes the lower RJ45 and DC connector bay."
+        "mt-0010: No inspected photograph or drawing confirms the single RJ45 and DC jack positions on the exact RBwAPG-60ad-SA revision. The family illustration depicts two RJ45s. Direct FCC attachment/mirror downloads did not yield viewable PDF photographs."
       ]
     },
     "04": {

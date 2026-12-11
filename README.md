@@ -19,8 +19,8 @@ The [releases page](https://github.com/HugoFiermein/drawio-mikrotik/releases) co
 
 | Location | Contents |
 | --- | --- |
-| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 55 devices. |
-| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 49 contributed devices. |
+| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 58 devices. |
+| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 52 contributed devices. |
 | [Photo references](vector-sources/PHOTO-REFERENCES.md) | Manufacturer image links, connection-point counts and review notes. |
 
 The [device catalogue and review queue](catalogue/mikrotik-network-devices.csv) records known devices, drawing status and scheduled review batches. See [catalogue notes](catalogue/README.md).
@@ -110,6 +110,9 @@ Rackmount drawings use a consistent 1U scale where applicable. Connection points
 | `RB911-5HnD` | [SVG](vector-sources/RB911-5HnD.svg) | [XML](vector-sources/RB911-5HnD.xml) |
 | `RB711-2Hn` | [SVG](vector-sources/RB711-2Hn.svg) | [XML](vector-sources/RB711-2Hn.xml) |
 | `L22UGS-5HaxD2HaxD-15S` | [SVG](vector-sources/L22UGS-5HaxD2HaxD-15S.svg) | [XML](vector-sources/L22UGS-5HaxD2HaxD-15S.xml) |
+| `RBSXTR` | [SVG](vector-sources/RBSXTR.svg) | [XML](vector-sources/RBSXTR.xml) |
+| `RB911G-5HPnD-QRT` | [SVG](vector-sources/RB911G-5HPnD-QRT.svg) | [XML](vector-sources/RB911G-5HPnD-QRT.xml) |
+| `RBSXT2nDr2` | [SVG](vector-sources/RBSXT2nDr2.svg) | [XML](vector-sources/RBSXT2nDr2.xml) |
 
 ## Roadmap
 

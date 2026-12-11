@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1118" height="681" viewBox="0 0 1118 681">
+  <title>RB911G-5HPnD-QRT</title>
+  <rect x="13" y="13" width="618" height="640" rx="16" fill="#eeefe7" stroke="#a1aa9e"/>
+  <rect x="114" y="36" width="418" height="603" rx="13" fill="#e1e4da" stroke="#b1b8ab"/>
+  <rect x="149" y="56" width="337" height="580" rx="12" fill="#e9ebe1" stroke="#bfc5b9"/>
+  <path d="M149 92h-35l35 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M149 164h-35l35 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M149 236h-35l35 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M149 308h-35l35 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M149 380h-35l35 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M149 452h-35l35 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M149 524h-35l35 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M149 596h-35l35 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M486 92h46l-46 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M486 164h46l-46 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M486 236h46l-46 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M486 308h46l-46 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M486 380h46l-46 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M486 452h46l-46 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M486 524h46l-46 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <path d="M486 596h46l-46 -17Z" stroke="#b1b9ad" fill="#d9ded3" stroke-width="1"/>
+  <circle cx="32" cy="32" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="32" cy="32" r="2" fill="#68766b" stroke="none"/>
+  <circle cx="32" cy="233" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="32" cy="233" r="2" fill="#68766b" stroke="none"/>
+  <circle cx="32" cy="425" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="32" cy="425" r="2" fill="#68766b" stroke="none"/>
+  <circle cx="32" cy="628" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="32" cy="628" r="2" fill="#68766b" stroke="none"/>
+  <circle cx="612" cy="32" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="612" cy="32" r="2" fill="#68766b" stroke="none"/>
+  <circle cx="612" cy="233" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="612" cy="233" r="2" fill="#68766b" stroke="none"/>
+  <circle cx="612" cy="425" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="612" cy="425" r="2" fill="#68766b" stroke="none"/>
+  <circle cx="612" cy="628" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="612" cy="628" r="2" fill="#68766b" stroke="none"/>
+  <circle cx="182" cy="32" r="6" fill="#98a194" stroke="#758275"/>
+  <circle cx="462" cy="32" r="6" fill="#98a194" stroke="#758275"/>
+  <rect x="206" y="253" width="227" height="143" rx="5" fill="#c1c6b9" stroke="#929e91"/>
+  <rect x="230" y="276" width="161" height="93" rx="3" fill="#aeb7aa" stroke="#879587"/>
+  <path d="M218 286H400l16 9-16 9H218l-15-9Z" stroke="#87968a" fill="#cbd2c5" stroke-width="1.5"/>
+  <circle cx="222" cy="295" r="7" fill="#d3d9ce" stroke="#7a887e"/>
+  <circle cx="403" cy="295" r="7" fill="#d3d9ce" stroke="#7a887e"/>
+  <path d="M218 348H400l16 9-16 9H218l-15-9Z" stroke="#87968a" fill="#cbd2c5" stroke-width="1.5"/>
+  <circle cx="222" cy="357" r="7" fill="#d3d9ce" stroke="#7a887e"/>
+  <circle cx="403" cy="357" r="7" fill="#d3d9ce" stroke="#7a887e"/>
+  <rect x="192" y="466" width="87" height="45" rx="2" fill="#e1e3db" stroke="#c4c9bf"/>
+  <text x="236" y="480" font-family="Arial, sans-serif" font-size="8" font-weight="normal" text-anchor="middle" fill="#6b786d">RouterBOARD</text>
+  <text x="236" y="496" font-family="Arial, sans-serif" font-size="9" font-weight="normal" text-anchor="middle" fill="#6b786d">QRT 5</text>
+  <rect x="335" y="511" width="111" height="27" rx="2" fill="#b9c1b7" stroke="#a5b1a5"/>
+  <text x="345" y="522" font-family="Arial, sans-serif" font-size="5" font-weight="normal" text-anchor="middle" fill="#4b584e">PWR</text>
+  <text x="358" y="522" font-family="Arial, sans-serif" font-size="5" font-weight="normal" text-anchor="middle" fill="#4b584e">ETH</text>
+  <text x="371" y="522" font-family="Arial, sans-serif" font-size="5" font-weight="normal" text-anchor="middle" fill="#4b584e">USR</text>
+  <text x="384" y="522" font-family="Arial, sans-serif" font-size="5" font-weight="normal" text-anchor="middle" fill="#4b584e"></text>
+  <rect x="341" y="526" width="8" height="6" rx="0" fill="#6d796e" stroke="none"/>
+  <rect x="354" y="526" width="8" height="6" rx="0" fill="#6d796e" stroke="none"/>
+  <rect x="367" y="526" width="8" height="6" rx="0" fill="#6d796e" stroke="none"/>
+  <rect x="380" y="526" width="8" height="6" rx="0" fill="#6d796e" stroke="none"/>
+  <rect x="380" y="523.2" width="8" height="1.8" rx="0" fill="#4a574d" stroke="none"/>
+  <rect x="393" y="526" width="8" height="6" rx="0" fill="#6d796e" stroke="none"/>
+  <rect x="393" y="521.4" width="8" height="3.6" rx="0" fill="#4a574d" stroke="none"/>
+  <rect x="406" y="526" width="8" height="6" rx="0" fill="#6d796e" stroke="none"/>
+  <rect x="406" y="519.6" width="8" height="5.4" rx="0" fill="#4a574d" stroke="none"/>
+  <rect x="419" y="526" width="8" height="6" rx="0" fill="#6d796e" stroke="none"/>
+  <rect x="419" y="517.8" width="8" height="7.2" rx="0" fill="#4a574d" stroke="none"/>
+  <rect x="432" y="526" width="8" height="6" rx="0" fill="#6d796e" stroke="none"/>
+  <rect x="432" y="516.0" width="8" height="9.0" rx="0" fill="#4a574d" stroke="none"/>
+  <rect x="217" y="549" width="227" height="88" rx="5" fill="#d9dfd3" stroke="#a4afa3"/>
+  <path d="M285 578H377" stroke="#a7b6a8" fill="none" stroke-width="1"/>
+  <path d="M285 585H377" stroke="#a7b6a8" fill="none" stroke-width="1"/>
+  <path d="M285 592H377" stroke="#a7b6a8" fill="none" stroke-width="1"/>
+  <path d="M285 599H377" stroke="#a7b6a8" fill="none" stroke-width="1"/>
+  <path d="M285 606H377" stroke="#a7b6a8" fill="none" stroke-width="1"/>
+  <circle cx="525" cy="624" r="7" fill="#a3a995" stroke="#798775"/>
+  <text x="322" y="674" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#30383d">REAR</text>
+  <rect x="661" y="15" width="433" height="266" rx="12" fill="#e0e4db" stroke="#9eab9d"/>
+  <rect x="681" y="32" width="393" height="137" rx="5" fill="#d6dbd0" stroke="#929f91"/>
+  <rect x="690" y="48" width="375" height="71" rx="2" fill="#b8c2b4" stroke="#93a294"/>
+  <rect x="731" y="57" width="64" height="45" rx="1" fill="#b4babd" stroke="#45494c"/>
+  <path d="M735 60H756.0V56H770.0V60H791V99H735Z" stroke="#15181a" fill="#202426" stroke-width="1"/>
+  <path d="M745.08 89V98" stroke="#aa8845" fill="none" stroke-width="1.2"/>
+  <path d="M750.2 89V98" stroke="#aa8845" fill="none" stroke-width="1.2"/>
+  <path d="M755.32 89V98" stroke="#aa8845" fill="none" stroke-width="1.2"/>
+  <path d="M760.44 89V98" stroke="#aa8845" fill="none" stroke-width="1.2"/>
+  <path d="M765.56 89V98" stroke="#aa8845" fill="none" stroke-width="1.2"/>
+  <path d="M770.68 89V98" stroke="#aa8845" fill="none" stroke-width="1.2"/>
+  <path d="M775.8 89V98" stroke="#aa8845" fill="none" stroke-width="1.2"/>
+  <path d="M780.92 89V98" stroke="#aa8845" fill="none" stroke-width="1.2"/>
+  <circle cx="851" cy="89" r="5" fill="#2b332d" stroke="none"/>
+  <text x="763" y="133" font-family="Arial, sans-serif" font-size="10" font-weight="bold" text-anchor="middle" fill="#30383d">ETHER 1</text>
+  <text x="763" y="147" font-family="Arial, sans-serif" font-size="9" font-weight="normal" text-anchor="middle" fill="#30383d">24V POE IN</text>
+  <text x="851" y="138" font-family="Arial, sans-serif" font-size="9" font-weight="normal" text-anchor="middle" fill="#30383d">RESET</text>
+  <circle cx="727" cy="154" r="5" fill="#9ca799" stroke="#859485"/>
+  <circle cx="1018" cy="154" r="5" fill="#9ca799" stroke="#859485"/>
+  <rect x="684" y="160" width="390" height="15" rx="2" fill="#c6cfc2" stroke="#a1afa0"/>
+  <rect x="673" y="172" width="410" height="142" rx="8" fill="#dfe4da" stroke="#a0ad9f"/>
+  <path d="M805 222H948" stroke="#a8b4a6" fill="none" stroke-width="1"/>
+  <path d="M805 231H948" stroke="#a8b4a6" fill="none" stroke-width="1"/>
+  <path d="M805 240H948" stroke="#a8b4a6" fill="none" stroke-width="1"/>
+  <path d="M805 249H948" stroke="#a8b4a6" fill="none" stroke-width="1"/>
+  <path d="M805 258H948" stroke="#a8b4a6" fill="none" stroke-width="1"/>
+  <path d="M805 267H948" stroke="#a8b4a6" fill="none" stroke-width="1"/>
+  <text x="878" y="337" font-family="Arial, sans-serif" font-size="11" font-weight="normal" text-anchor="middle" fill="#30383d">OPEN CONNECTOR BAY</text>
+</svg>
