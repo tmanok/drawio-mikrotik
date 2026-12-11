@@ -4661,38 +4661,62 @@
           "product_name": "911 Lite5 dual",
           "product_code": "RB911-5HnD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB911-5HnD",
+          "research_notes": "The exact archived MikroTik page identifies the 105 × 105 mm dual-chain RouterBOARD. The board top includes two RF sockets along the upper edge, one 10/100 PoE-in RJ45 on the lower edge, the diagonal central heatsink, shielding plate, an LED row and four main mounting holes. Component and trace detail is simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/922_xl.webp",
+              "native_resolution": "1132 × 1200",
+              "orientation": "board top",
+              "inspected": true,
+              "evidence_notes": "Exact PCB, lower Ethernet shield and two top-edge RF sockets."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/RB911-5HnD.svg",
+          "xml_path": "vector-sources/RB911-5HnD.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RB911-5HnD.svg": "e0125667f718cc1be74982954b237b7c288b5b8d",
+            "vector-sources/RB911-5HnD.xml": "25d468396ea50b468646c03472de54887d37117c"
+          },
+          "library_title": "RB911-5HnD",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "61c55abc782c21b93f0776712c0f978b028c5e4d"
         },
         {
           "id": "mt-0228",
           "product_name": "RB711-2Hn",
           "product_code": "RB711-2Hn",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB711-2Hn",
+          "research_notes": "The exact archived manufacturer page identifies the 105 × 105 mm board and one MMCX antenna connector. The top view records the populated left socket and right unpopulated RF footprint, one lower Ethernet jack, perforated RF shield, major chips, four mounting holes and the lower indicator row. Component and trace detail is simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/893_xl.webp",
+              "native_resolution": "1150 × 1200",
+              "orientation": "board top",
+              "inspected": true,
+              "evidence_notes": "Exact PCB with the rectangular RF shield, one populated MMCX socket, an unpopulated RF footprint, lower Ethernet jack and LINK/ACT plus LED5 through LED1 markings."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/RB711-2Hn.svg",
+          "xml_path": "vector-sources/RB711-2Hn.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RB711-2Hn.svg": "e5b0cc6ee7d032605f425391cca4a5709d87972b",
+            "vector-sources/RB711-2Hn.xml": "9fb004370f3c3359892ec8c17405ae6d310521a4"
+          },
+          "library_title": "RB711-2Hn",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "61c55abc782c21b93f0776712c0f978b028c5e4d"
         },
         {
           "id": "mt-0287",
@@ -4737,19 +4761,45 @@
           "product_name": "mANTBox ax 15s",
           "product_code": "L22UGS-5HaxD2HaxD-15S",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/mantbox_ax_15s",
+          "research_notes": "The exact product and manufacturer dimension sheet identify a 349 × 140 mm radome and 68 mm housing profile without mount. Front and rear elevations omit the installation pole. The open connector end confirms DC barrel, SFP, one Gigabit Ethernet PoE-in, status lights and a vertical USB Type-A at the far right. Small molding details are simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2309_xl.webp",
+              "native_resolution": "773 × 1200",
+              "orientation": "front oblique installed",
+              "inspected": true,
+              "evidence_notes": "Plain tall radome and enclosure curvature. Installation pole excluded."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2310_xl.webp",
+              "native_resolution": "794 × 1200",
+              "orientation": "rear oblique installed",
+              "inspected": true,
+              "evidence_notes": "Rear relief, mounting point, rear panel fasteners and lower bay seam."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2311_xl.webp",
+              "native_resolution": "1200 × 1200",
+              "orientation": "open connector end",
+              "inspected": true,
+              "evidence_notes": "12–28 V DC, SFP, ETH/PoE in, status row and vertical USB Type-A."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/L22UGS-5HaxD2HaxD-15S.svg",
+          "xml_path": "vector-sources/L22UGS-5HaxD2HaxD-15S.xml",
+          "artwork_fingerprints": {
+            "vector-sources/L22UGS-5HaxD2HaxD-15S.svg": "47c4db3a323b96ccf8cfad33eb0e63ba734d8527",
+            "vector-sources/L22UGS-5HaxD2HaxD-15S.xml": "3d7c3de697490fe6e3b72d208dffb0d3c895a176"
+          },
+          "library_title": "L22UGS-5HaxD2HaxD-15S",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "61c55abc782c21b93f0776712c0f978b028c5e4d"
         },
         {
           "id": "mt-0338",
