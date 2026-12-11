@@ -1,6 +1,6 @@
 # Batch queue: Existing assignments
 
-Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c056b8978c8. No assignments changed. The CSV remains authoritative; this summary is a readable index. Batch 01 contains committed artwork awaiting optional review, not newly certified visual QA. Batch 02 is next. Pending candidates may be aliases; verify before drawing.
+Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c056b8978c8. No assignments changed. The CSV remains authoritative; this summary is a readable index. Batch 01 contains committed artwork awaiting optional review, not newly certified visual QA. Batch 03 is in progress. Pending candidates may be aliases; verify before drawing.
 
 | Batch | Assigned | Committed | State |
 |---|---:|---:|---|
@@ -18,8 +18,8 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 21 | 17 | 0 | PENDING |
 | 22 | 11 | 0 | PENDING |
 | 01 | 10 | 10 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
-| 02 | 9 | 7 | IN_PROGRESS |
-| 03 | 19 | 0 | PENDING |
+| 02 | 9 | 8 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
+| 03 | 19 | 2 | IN_PROGRESS |
 | 04 | 15 | 0 | PENDING |
 | 05 | 14 | 0 | PENDING |
 | 06 | 13 | 0 | PENDING |
@@ -308,6 +308,8 @@ Verified exclusion: [LHG LTE kit](https://mikrotik.com/product/lhg_lte_kit) uses
 Completed with eight drawings and one verified duplicate exclusion. The [SXT HG5 ac open-bay exhibit](https://device.report/m/51a8542491ac7a71d3669264075228fe6b719d05d10be93210795e852e2a386e.pdf#page=2) shows the installed USB Type-A receptacle and Gigabit Ethernet jack. The [RF exposure exhibit](https://device.report/m/e8196a554af81afe4ab549daa4388cd1580e2ac128b9043fff27ea46eb507ac4) identifies the HG5 ac and ties the photos to FCC test 170511. Batch 03 is next.
 
 ## Batch 03
+
+Batch 03 has 6 verified upstream exclusions. See the [production state](production-state.json) for the exact models and evidence.
 
 | ID | Product | Code |
 |---|---|---|

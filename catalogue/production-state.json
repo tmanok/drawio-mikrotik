@@ -4257,25 +4257,49 @@
     },
     "03": {
       "batch_id": "03",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0010",
           "product_name": "wAP 60Gx3 AP",
           "product_code": "RBwAPG-60ad-SA",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/wap_60gx3_ap",
+          "research_notes": "Exact RBwAPG-60ad-SA product page and declaration list the 185 × 85 × 30 mm enclosure with one Gigabit Ethernet PoE-in port and a DC jack. The gallery shows the closed lower latch and opened antenna area. The family guide locates Ethernet behind the lower latch, but does not fix the position and orientation of both connectors on this revision.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1735_xl.webp",
+              "native_resolution": "545 × 1200",
+              "orientation": "closed front oblique",
+              "inspected": true,
+              "evidence_notes": "Rounded white enclosure, vertical routerboard mark and lower cover seam."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1736_xl.webp",
+              "native_resolution": "1672 × 1200",
+              "orientation": "front, side and mounted rear",
+              "inspected": true,
+              "evidence_notes": "Confirms section proportions and mounting rail. The bottom latch is closed."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1737_xl.webp",
+              "native_resolution": "626 × 1200",
+              "orientation": "top cover opened",
+              "inspected": true,
+              "evidence_notes": "Shows the antenna assembly from above. The lower connector bay is not exposed."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_CLOSED_CONNECTOR_BAY",
+          "visual_qa": "NOT_RUN_CONNECTOR_BAY_UNVERIFIED",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
+          "blockers": [
+            "No inspected exact-model photo or dimensioned view exposes the lower RJ45 and DC connector bay."
+          ],
           "alias_target": null
         },
         {
@@ -4283,38 +4307,97 @@
           "product_name": "FTC11XG",
           "product_code": "FTC11XG",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/ftc11xg",
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "MikroTik brochure: 254 × 97 × 35 mm. The exact-model open connector end shows the 18–57 V barrel jack, discrete 1G PoE-in and 10G RJ45, 10G SFP+ cage and reset tab in that order. Closed housing and mount are separate elevations. Small molded and cable-tray details are simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2329_xl.webp",
+              "native_resolution": "614 × 1200",
+              "orientation": "closed front oblique",
+              "inspected": true,
+              "evidence_notes": "Light rectangular shell, cover seam, small lower-left branding and protruding tab."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2330_xl.webp",
+              "native_resolution": "592 × 1200",
+              "orientation": "rear oblique",
+              "inspected": true,
+              "evidence_notes": "Recessed mounting field with rectangular openings, lower panel and mounting holes."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2328_xl.webp",
+              "native_resolution": "619 × 1200",
+              "orientation": "open bay oblique",
+              "inspected": true,
+              "evidence_notes": "Cable tray with circular fiber organizer and separate molded retention clips."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2331_xl.webp",
+              "native_resolution": "1172 × 1200",
+              "orientation": "open connector close-up",
+              "inspected": true,
+              "evidence_notes": "Two separate RJ45 mouths with eight straight contacts each; DC, SFP+ cage and recessed reset tab."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/FTC11XG.svg",
+          "xml_path": "vector-sources/FTC11XG.xml",
+          "artwork_fingerprints": {
+            "vector-sources/FTC11XG.svg": "99938579d309e1b8268c5f514c60fdeaf4bdfc42",
+            "vector-sources/FTC11XG.xml": "d4773d29761000347372e5aaa79fdb1a3430e60c"
+          },
+          "library_title": "FTC11XG",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "d09c99ef9a2b03a29f1bb7a02f2f331936a5f50b"
         },
         {
           "id": "mt-0018",
           "product_name": "FTC21-ups",
           "product_code": "FTC21-ups",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/ftc21_ups",
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "research_notes": "MikroTik brochure: 268 × 113 × 44 mm. Exact-model open bay shows the PoE-out voltage selector, barrel DC input, two numbered RJ45 jacks, 2.5G SFP cage and reset from left to right. Rear heat-sink fins and mounting sections are separate from the front elevation. Small molded details are simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2601_xl.webp",
+              "native_resolution": "615 × 1200",
+              "orientation": "closed front oblique",
+              "inspected": true,
+              "evidence_notes": "Curved shell, shallow cover seam and lower cube mark."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2615_xl.webp",
+              "native_resolution": "610 × 1200",
+              "orientation": "rear oblique",
+              "inspected": true,
+              "evidence_notes": "Exposed dark rear fins, mount tabs and perimeter screws."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2597_xl.webp",
+              "native_resolution": "1500 × 1200",
+              "orientation": "open connector end",
+              "inspected": true,
+              "evidence_notes": "PoE-out voltage selector, 24–57 V barrel input, two numbered RJ45, 2.5G SFP and reset with cable tray below."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "svg_path": "vector-sources/FTC21-ups.svg",
+          "xml_path": "vector-sources/FTC21-ups.xml",
+          "artwork_fingerprints": {
+            "vector-sources/FTC21-ups.svg": "ffe8f726202d02ef46984b588d23b35ffc43e141",
+            "vector-sources/FTC21-ups.xml": "9e6f2ae0a1958bd16982faef1c7aa739bdad69d1"
+          },
+          "library_title": "FTC21-ups",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "d09c99ef9a2b03a29f1bb7a02f2f331936a5f50b"
         },
         {
           "id": "mt-0024",
@@ -4340,19 +4423,19 @@
           "product_name": "RB1100AHx4 Dude Edition",
           "product_code": "RB1100Dx4",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/RB1100Dx4",
+          "research_notes": "Exact model is listed under Planned on the maintainer’s live dev roadmap. https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_APPLICABLE_UPSTREAM",
+          "visual_qa": "NOT_APPLICABLE_UPSTREAM",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RB1100AHx4 Dude Edition"
         },
         {
           "id": "mt-0081",
@@ -4397,57 +4480,57 @@
           "product_name": "RBwAPG-5HacD2HnD",
           "product_code": "RBwAPG-5HacD2HnD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/wap_ac",
+          "research_notes": "Exact device is already present in the upstream dev library. https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/indoor-wireless/RBwAPG-5HacD2HnD.svg",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_APPLICABLE_UPSTREAM",
+          "visual_qa": "NOT_APPLICABLE_UPSTREAM",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBwAPG-5HacD2HnD"
         },
         {
           "id": "mt-0133",
           "product_name": "KNOT Embedded LTE4",
           "product_code": null,
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Exact model is listed under Planned on the maintainer’s live dev roadmap. https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_APPLICABLE_UPSTREAM",
+          "visual_qa": "NOT_APPLICABLE_UPSTREAM",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "KNOT Embedded LTE4"
         },
         {
           "id": "mt-0151",
           "product_name": "Chateau LTE6-US",
           "product_code": "D53G-5HacD2HnD-TC&EG06-A",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Exact model is listed under Planned on the maintainer’s live dev roadmap. https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_APPLICABLE_UPSTREAM",
+          "visual_qa": "NOT_APPLICABLE_UPSTREAM",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "Chateau LTE6-US"
         },
         {
           "id": "mt-0184",
@@ -4530,38 +4613,38 @@
           "product_name": "GPERx6",
           "product_code": "GPERx6",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Exact model is listed under Planned on the maintainer’s live dev roadmap. https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_APPLICABLE_UPSTREAM",
+          "visual_qa": "NOT_APPLICABLE_UPSTREAM",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "GPERx6"
         },
         {
           "id": "mt-0288",
           "product_name": "netFiber 9",
           "product_code": "CRS310-1G-5S-4S+OUT",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Exact model is listed under Planned on the maintainer’s live dev roadmap. https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_APPLICABLE_UPSTREAM",
+          "visual_qa": "NOT_APPLICABLE_UPSTREAM",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "netFiber 9"
         },
         {
           "id": "mt-0321",
@@ -4623,7 +4706,9 @@
       ],
       "consumed_review_labels": [],
       "review_history": [],
-      "blockers": []
+      "blockers": [
+        "mt-0010: No inspected exact-model photo or dimensioned view exposes the lower RJ45 and DC connector bay."
+      ]
     },
     "04": {
       "batch_id": "04",

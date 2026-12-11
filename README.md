@@ -19,8 +19,8 @@ The [releases page](https://github.com/HugoFiermein/drawio-mikrotik/releases) co
 
 | Location | Contents |
 | --- | --- |
-| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 47 devices. |
-| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 41 contributed devices. |
+| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 49 devices. |
+| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 43 contributed devices. |
 | [Photo references](vector-sources/PHOTO-REFERENCES.md) | Manufacturer image links, connection-point counts and review notes. |
 
 The [device catalogue and review queue](catalogue/mikrotik-network-devices.csv) records known devices, drawing status and scheduled review batches. See [catalogue notes](catalogue/README.md).
@@ -98,6 +98,13 @@ Rackmount drawings use a consistent 1U scale where applicable. Connection points
 | `RB922UAGS-5HPacD` | [SVG](vector-sources/RB922UAGS-5HPacD.svg) | [XML](vector-sources/RB922UAGS-5HPacD.xml) |
 | `RBSXTG-5HPacD-HG` | [SVG](vector-sources/RBSXTG-5HPacD-HG.svg) | [XML](vector-sources/RBSXTG-5HPacD-HG.xml) |
 
+### Catalogue expansion — batch 03
+
+| Model | Vector artwork | Individual library |
+| --- | --- | --- |
+| `FTC11XG` | [SVG](vector-sources/FTC11XG.svg) | [XML](vector-sources/FTC11XG.xml) |
+| `FTC21-ups` | [SVG](vector-sources/FTC21-ups.svg) | [XML](vector-sources/FTC21-ups.xml) |
+
 ## Roadmap
 
 The project is transitioning to a vector-only library; raster models are no longer the focus.
@@ -151,4 +158,4 @@ Original project by [HugoFiermein](https://github.com/HugoFiermein), with commun
 
 ## Catalogue automation: Checkpoint and resume
 
-The existing queue is preserved. See [batch summary](catalogue/BATCHES.md), [device-level production state](catalogue/production-state.json) and [checkpoint workflow](catalogue/WORKFLOW.md). Batch 01 remains committed and awaiting optional review; Batch 02 is next. [Research handoff](catalogue/research/batch-02.md) supplies official product-page starting points. Fully verified individual devices may be committed as atomic checkpoints within an incomplete batch; no partial batch is treated as complete. Existing artwork and upstream roadmap are unchanged.
+The existing queue is preserved. See [batch summary](catalogue/BATCHES.md), [device-level production state](catalogue/production-state.json) and [checkpoint workflow](catalogue/WORKFLOW.md). Batches 01 and 02 are committed and available for optional review. Batch 03 is in progress. [Research handoff](catalogue/research/batch-02.md) supplies official product-page starting points. Fully verified individual devices may be committed as atomic checkpoints within an incomplete batch; no partial batch is treated as complete. Existing artwork and upstream roadmap are unchanged.
