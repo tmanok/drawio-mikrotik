@@ -19,7 +19,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 22 | 11 | 0 | PENDING |
 | 01 | 10 | 10 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
 | 02 | 9 | 8 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
-| 03 | 19 | 2 | IN_PROGRESS |
+| 03 | 19 | 5 | IN_PROGRESS |
 | 04 | 15 | 0 | PENDING |
 | 05 | 14 | 0 | PENDING |
 | 06 | 13 | 0 | PENDING |
@@ -309,7 +309,7 @@ Completed with eight drawings and one verified duplicate exclusion. The [SXT HG5
 
 ## Batch 03
 
-Batch 03 has 6 verified upstream exclusions. See the [production state](production-state.json) for the exact models and evidence.
+Batch 03 has 7 verified exclusions. See the [production state](production-state.json) for the exact models and evidence.
 
 | ID | Product | Code |
 |---|---|---|

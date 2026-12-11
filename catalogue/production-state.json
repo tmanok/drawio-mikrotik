@@ -4341,7 +4341,7 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
           "svg_path": "vector-sources/FTC11XG.svg",
           "xml_path": "vector-sources/FTC11XG.xml",
           "artwork_fingerprints": {
@@ -4386,7 +4386,7 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "PASS_INKSCAPE_RENDER_AND_PHOTO_COMPARISON; LIVE_DRAWIO_IMPORT_NOT_RUN",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
           "svg_path": "vector-sources/FTC21-ups.svg",
           "xml_path": "vector-sources/FTC21-ups.xml",
           "artwork_fingerprints": {
@@ -4404,19 +4404,45 @@
           "product_name": "PWR-LINE PRO",
           "product_code": "PL7510Gi",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/pl7510gi",
+          "research_notes": "The official brochure specifies 94 × 105 × 32 mm and one Gigabit PoE-out Ethernet port. This active powerline network bridge has an IEC C6 inlet, with the supplied C5 cord, and a recessed control between the inlet and Ethernet. A separate side view shows the PoE switch and four status indicators.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1826_xl.webp",
+              "native_resolution": "1200 × 1200",
+              "orientation": "top and control side oblique",
+              "inspected": true,
+              "evidence_notes": "White case, embossed upper face and recessed side switch with four indicators."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1827_xl.webp",
+              "native_resolution": "1200 × 1200",
+              "orientation": "connector end",
+              "inspected": true,
+              "evidence_notes": "Three-pin IEC C6 inlet, central recessed button and single PoE-out RJ45."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1828_xl.webp",
+              "native_resolution": "1200 × 1200",
+              "orientation": "connector and control side oblique",
+              "inspected": true,
+              "evidence_notes": "Confirms the ports and switch panel sit on different sides."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/PL7510Gi.svg",
+          "xml_path": "vector-sources/PL7510Gi.xml",
+          "artwork_fingerprints": {
+            "vector-sources/PL7510Gi.svg": "8d172f160a393143f5344991f05909c0c1a8d935",
+            "vector-sources/PL7510Gi.xml": "9a933f0805491eb010fa3f73c8f8334dc6908d96"
+          },
+          "library_title": "PL7510Gi",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "ed57cbe1e6c7fb82f567718e244c8a7f8c7bdd0f"
         },
         {
           "id": "mt-0063",
@@ -4442,38 +4468,83 @@
           "product_name": "RB750GL",
           "product_code": "RB750GL",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB750GL",
+          "research_notes": "The official archived page lists the 113 × 89 × 28 mm RB750GL. The exact gallery photo confirms the five front Gigabit RJ45 jacks, PoE-in on port 1, left DC barrel inlet, reset and separate power/activity windows. The top has five numbered indicators and perimeter vents.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/673_xl.webp",
+              "native_resolution": "1354 × 1200",
+              "orientation": "front and top oblique",
+              "inspected": true,
+              "evidence_notes": "Numbered ports, DC input, PoE marking, five upper status LEDs and recessed perimeter vent slots."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/RB750GL.svg",
+          "xml_path": "vector-sources/RB750GL.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RB750GL.svg": "536fb69fa52c01f0311f940b7ffc74d39c78f111",
+            "vector-sources/RB750GL.xml": "fcf66979986502af4dad11cbc9693213b4ad209f"
+          },
+          "library_title": "RB750GL",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "ed57cbe1e6c7fb82f567718e244c8a7f8c7bdd0f"
         },
         {
           "id": "mt-0118",
           "product_name": "RB751U-2HnD",
           "product_code": "RB751U-2HnD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB751U-2HnD",
+          "research_notes": "The manufacturer specifies 113 × 138 × 29 mm, five 10/100 RJ45, vertical USB Type-A on the right side and an external MMCX antenna connection at the lower left of the rear face. The rear antenna access plug is drawn closed as photographed; its center is the antenna anchor. The top includes Wi-Fi and five Ethernet indicators.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/898_xl.webp",
+              "native_resolution": "1298 × 1200",
+              "orientation": "front and right side oblique",
+              "inspected": true,
+              "evidence_notes": "Five front Ethernet jacks, power, reset and light windows with the USB on the vented side."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/899_xl.webp",
+              "native_resolution": "1017 × 1200",
+              "orientation": "top",
+              "inspected": true,
+              "evidence_notes": "Separate Wi-Fi and Ethernet indicators, two vent banks and embossed branding."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/900_xl.webp",
+              "native_resolution": "1920 × 673",
+              "orientation": "right side",
+              "inspected": true,
+              "evidence_notes": "Vertical USB Type-A in the side vent row."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/901_xl.webp",
+              "native_resolution": "1920 × 820",
+              "orientation": "rear",
+              "inspected": true,
+              "evidence_notes": "Covered ANT access at the lower left of the rear."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_PHOTO_COMPARISON_AND_DRAWIO_LIBRARY_IMPORT",
+          "svg_path": "vector-sources/RB751U-2HnD.svg",
+          "xml_path": "vector-sources/RB751U-2HnD.xml",
+          "artwork_fingerprints": {
+            "vector-sources/RB751U-2HnD.svg": "ea219fe47bd32e56b4db1ad9b4f2519f383ded50",
+            "vector-sources/RB751U-2HnD.xml": "8994a5dcf6407d17aa695b3539b634430f0149d0"
+          },
+          "library_title": "RB751U-2HnD",
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "checkpoint_expected_parent": "ed57cbe1e6c7fb82f567718e244c8a7f8c7bdd0f"
         },
         {
           "id": "mt-0122",
@@ -4556,19 +4627,34 @@
           "product_name": "wAP ac LTE kit",
           "product_code": "RBwAPGR-5HacD2HnD&R11e-LTE",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/wap_ac_lte_kit",
+          "research_notes": "MikroTik’s common wAP ac LTE brochure identifies the kit as the standalone wAP R ac chassis plus the internal R11e-LTE modem, with the same exterior ports and dimensions. The canonical standalone SKU is queued in Batch 20. Brochure: https://cdn.mikrotik.com/web-assets/product_files/wAPacLTE_230248.pdf",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1794_xl.webp",
+              "native_resolution": "782 × 1200",
+              "orientation": "front on stand",
+              "inspected": true,
+              "evidence_notes": "White shell and lower cover seam."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1795_xl.webp",
+              "native_resolution": "1300 × 1200",
+              "orientation": "open connector bay",
+              "inspected": true,
+              "evidence_notes": "Two Ethernet, DC and reset/indicator panel; the bundled modem does not add an external port."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "NOT_APPLICABLE_KIT_ALIAS",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBwAPGR-5HacD2HnD"
         },
         {
           "id": "mt-0199",

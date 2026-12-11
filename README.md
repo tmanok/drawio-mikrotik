@@ -19,8 +19,8 @@ The [releases page](https://github.com/HugoFiermein/drawio-mikrotik/releases) co
 
 | Location | Contents |
 | --- | --- |
-| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 49 devices. |
-| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 43 contributed devices. |
+| [`vector-hq/`](vector-hq/) | Combined draw.io vector library containing 52 devices. |
+| [`vector-sources/`](vector-sources/) | Individual SVG drawings and single-device XML libraries for the 46 contributed devices. |
 | [Photo references](vector-sources/PHOTO-REFERENCES.md) | Manufacturer image links, connection-point counts and review notes. |
 
 The [device catalogue and review queue](catalogue/mikrotik-network-devices.csv) records known devices, drawing status and scheduled review batches. See [catalogue notes](catalogue/README.md).
@@ -104,6 +104,9 @@ Rackmount drawings use a consistent 1U scale where applicable. Connection points
 | --- | --- | --- |
 | `FTC11XG` | [SVG](vector-sources/FTC11XG.svg) | [XML](vector-sources/FTC11XG.xml) |
 | `FTC21-ups` | [SVG](vector-sources/FTC21-ups.svg) | [XML](vector-sources/FTC21-ups.xml) |
+| `PL7510Gi` | [SVG](vector-sources/PL7510Gi.svg) | [XML](vector-sources/PL7510Gi.xml) |
+| `RB750GL` | [SVG](vector-sources/RB750GL.svg) | [XML](vector-sources/RB750GL.xml) |
+| `RB751U-2HnD` | [SVG](vector-sources/RB751U-2HnD.svg) | [XML](vector-sources/RB751U-2HnD.xml) |
 
 ## Roadmap
 
