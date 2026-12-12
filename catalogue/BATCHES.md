@@ -20,7 +20,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 01 | 10 | 10 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
 | 02 | 9 | 8 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
 | 03 | 19 | 11 | IN_PROGRESS |
-| 04 | 15 | 0 | PENDING |
+| 04 | 15 | 2 | IN_PROGRESS |
 | 05 | 14 | 0 | PENDING |
 | 06 | 13 | 0 | PENDING |
 | 07 | 12 | 0 | PENDING |
@@ -334,6 +334,8 @@ Batch 03 has 7 verified exclusions. See the [production state](production-state.
 | mt-0349 | SXT Lite2 | RBSXT2nDr2 |
 
 ## Batch 04
+
+December 12 checkpoint: [two new Indoor Wireless stencils](https://github.com/tmanok/drawio-mikrotik/commit/7001694493c802360301604c3f7002eed7abbd11) (RB951-2n and wAP). Six candidates still need work, including two regional kit identity checks. Seven roadmap-only matches remain deferred with no active claim verified. There were no archive migrations or upstream-completed matches in this batch. Batch 03 retains its open wAP 60Gx3 AP connector-bay blocker and historical artwork statuses.
 
 | ID | Product | Code |
 |---|---|---|

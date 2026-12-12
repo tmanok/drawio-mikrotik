@@ -93,3 +93,12 @@ Research and draft only; no production SVGs or publication. Preserve the histori
 | RB411AR | [Manufacturer photo](https://cdn.mikrotik.com/web-assets/rb_images/675_hi_res.png), 512px cropped top-view image result | [Archive](https://github.com/tmanok/drawio-mikrotik/blob/33911f8998fab7357edaf31eb231c58148f81f9d/vector-sources/RB411AR.svg) | Not listed on roadmap; full-photo and split-view QA required |
 
 XL direct render attempts failed. See [pilot report](../catalogue/migration-pilot-2026-12-11.md) for specifics.
+
+## Batch 04 — December 12, 2026
+
+| Model | Official product page | Inspected manufacturer photos | SVG | Connection points | Provenance |
+|---|---|---|---|---:|---|
+| RB951-2n | [MikroTik](https://mikrotik.com/product/RB951-2n) | [Oblique port side and top, 1328 × 1200](https://cdn.mikrotik.com/web-assets/rb_images/897_xl.webp) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/7001694493c802360301604c3f7002eed7abbd11/svg/indoor-wireless/RB951-2n.svg) | 6 | New drawing, Triston Line, CC BY-SA 4.0 |
+| wAP (RBwAP2nD) | [MikroTik](https://mikrotik.com/product/RBwAP2nD) | [Oblique opened connector bay, 1807 × 1200](https://cdn.mikrotik.com/web-assets/rb_images/1071_xl.webp); [Oblique closed white enclosure., 1477 × 1200](https://cdn.mikrotik.com/web-assets/rb_images/1070_xl.webp); [Oblique rear, showing white enclosure and mounting bracket., 1807 × 1200](https://cdn.mikrotik.com/web-assets/rb_images/1072_xl.webp) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/7001694493c802360301604c3f7002eed7abbd11/svg/indoor-wireless/RBwAP2nD.svg) | 2 | New drawing, Triston Line, CC BY-SA 4.0 |
+
+Rendered and compared against exact-product photos at the reported resolutions. Category dimensions use 40/7 px/mm. The earlier rows describe legacy work and keep their original links. [Artwork commit](https://github.com/tmanok/drawio-mikrotik/commit/7001694493c802360301604c3f7002eed7abbd11).

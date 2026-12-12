@@ -13,7 +13,7 @@
     "requires_fresh_check_each_run": true,
     "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
   },
-  "next_batch": "03",
+  "next_batch": "04",
   "batches": {
     "10": {
       "batch_id": "10",
@@ -4907,7 +4907,7 @@
     },
     "04": {
       "batch_id": "04",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0055",
@@ -4926,7 +4926,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "PowerBox Pro",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0110",
@@ -4945,7 +4953,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "hAP lite TC",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0113",
@@ -4964,45 +4980,123 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "mAP",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0119",
           "product_name": "RB951-2n",
           "product_code": "RB951-2n",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB951-2n",
+          "research_notes": "113 × 28 mm front face from MikroTik's 113 × 89 × 28 mm enclosure. Front sticker markings and dark RJ45 openings checked against the rectified exact-model photograph and official brochure, with a path-outlined RouterBOARD legend. Only the front Power window is active.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/897_xl.webp",
+              "native_resolution": "1328 × 1200",
+              "orientation": "Oblique port side and top",
+              "inspected": true,
+              "evidence_notes": "Oblique port side and top; rectified port face for comparison. Five RJ45 jacks, reset, DC jack and separate PWR/ACT windows. Numbered Ethernet LEDs are on the top and outside this elevation.",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/indoor-wireless/RB951-2n.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "af8089eb7e327f552de92bc2f9eb959db7c9aa6e",
+            "svg_sha256": "c34445b27a748b331bddf11218bb4bed333f816cfe993265e1f4975332c109ac",
+            "category_library_blob": "e502cc992c36374eb4b71ae9fe48c418f0e2c22a"
+          },
+          "library_title": "RB951-2n",
+          "checkpoint_commit": "7001694493c802360301604c3f7002eed7abbd11",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/rb951-2n_130506.pdf"
+          ],
+          "library_path": "library/MikroTik-indoor-wireless.xml",
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 6,
+            "dimensions_mm": [
+              113,
+              28
+            ],
+            "live_drawio_import": "UNAVAILABLE_CHROMIUM_BINARY_MISSING_INSTALL_RETURNED_HTTP_403",
+            "intent_commit": "5570a75d3a3e09b02ba9bc9800e4ddd3e289a40f"
+          }
         },
         {
           "id": "mt-0126",
           "product_name": "wAP",
           "product_code": "RBwAP2nD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RBwAP2nD",
+          "research_notes": "85 × 30 mm connector-bay end elevation from the official 185 × 85 × 30 mm enclosure specifications. Photo shows the white original one-port 2.4 GHz revision. The connector panel is drawn without the open cover flap extending into the viewer; recessed contacts rendered straight and parallel.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1071_xl.webp",
+              "native_resolution": "1807 × 1200",
+              "orientation": "Oblique opened connector bay",
+              "inspected": true,
+              "evidence_notes": "Oblique opened connector bay; rectified for review. One RJ45 with upward latch and lower contacts, one DC barrel input, four indicators and the Reset/Mode button.",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1070_xl.webp",
+              "native_resolution": "1477 × 1200",
+              "orientation": "Oblique closed white enclosure.",
+              "inspected": true,
+              "evidence_notes": "Oblique closed white enclosure.",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1072_xl.webp",
+              "native_resolution": "1807 × 1200",
+              "orientation": "Oblique rear, showing white enclosure and mounting bracket.",
+              "inspected": true,
+              "evidence_notes": "Oblique rear, showing white enclosure and mounting bracket.",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/indoor-wireless/RBwAP2nD.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "ea9cff3a550fe19c2e2a718cf8d205cb27969e65",
+            "svg_sha256": "41ea7b247ecc2e1f9098ed91eaeeadadbca0e231cbaae2881b45a12dae8c160c",
+            "category_library_blob": "e502cc992c36374eb4b71ae9fe48c418f0e2c22a"
+          },
+          "library_title": "wAP (RBwAP2nD)",
+          "checkpoint_commit": "7001694493c802360301604c3f7002eed7abbd11",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/wAP_regular_220258.pdf"
+          ],
+          "library_path": "library/MikroTik-indoor-wireless.xml",
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 2,
+            "dimensions_mm": [
+              85,
+              30
+            ],
+            "live_drawio_import": "UNAVAILABLE_CHROMIUM_BINARY_MISSING_INSTALL_RETURNED_HTTP_403",
+            "intent_commit": "5570a75d3a3e09b02ba9bc9800e4ddd3e289a40f"
+          }
         },
         {
           "id": "mt-0145",
@@ -5021,7 +5115,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "cAP LTE12 ax",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0155",
@@ -5040,16 +5142,24 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "LAMP 5G R16",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0159",
           "product_name": "LHG LTE kit US",
           "product_code": "RBLHGR&R11e-LTE-US",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "SOURCE_LOCATED",
+          "product_page": "https://mikrotik.com/product/lhg_lte_kit_us",
+          "research_notes": "Regional modem kit. Compare with RBLHGR and the historical Batch 02 LHG LTE kit alias before drawing.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -5078,16 +5188,24 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "LHGG LTE7 kit",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0192",
           "product_name": "wAP LTE kit US",
           "product_code": "RBwAPR-2nD&R11e-LTE-US",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "SOURCE_LOCATED",
+          "product_page": "https://mikrotik.com/product/wap_lte_kit_us",
+          "research_notes": "Regional modem kit. Compare exact chassis and connector layout with wAP R and wAP LTE kit; retain the regional row until verified.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -5104,31 +5222,57 @@
           "product_name": "RB433",
           "product_code": "RB433",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "RESEARCHED",
+          "product_page": "https://mikrotik.com/product/RB433",
+          "research_notes": "Top photograph and dimension drawing inspected. 105 × 150 mm bare PCB, three Ethernet, DB9 and DC along the connector edge. Match the exact board, connector overhang and independent views before drawing.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/654_xl.webp",
+              "native_resolution": "744 × 1200",
+              "orientation": "bare-board top",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "NOT_RUN_ARTWORK_PENDING",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/RB433dim_130550.pdf"
+          ]
         },
         {
           "id": "mt-0220",
           "product_name": "RB435G",
           "product_code": "RB435G",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "RESEARCHED",
+          "product_page": "https://mikrotik.com/product/RB435G",
+          "research_notes": "Top and underside XL views inspected (887 and 886). Manufacturer gives 105 × 154 mm. Three network ports, power, serial and USB geometry await annotation and scaled artwork.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/887_xl.webp",
+              "native_resolution": "739 × 1200",
+              "orientation": "bare-board top",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/886_xl.webp",
+              "native_resolution": "1920 × 1187",
+              "orientation": "bare-board underside",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "NOT_RUN_ARTWORK_PENDING",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
@@ -5142,12 +5286,20 @@
           "product_name": "RB911G-5HPacD",
           "product_code": "RB911G-5HPacD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "RESEARCHED",
+          "product_page": "https://mikrotik.com/product/RB911G-5HPacD",
+          "research_notes": "Top XL view inspected; 105 × 105 mm, one Gigabit Ethernet and one barrel input with two aerial connectors on the board. Distinguish the exact ac product from adjacent roadmap 911 models.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/980_xl.webp",
+              "native_resolution": "1141 × 1200",
+              "orientation": "bare-board top",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "NOT_RUN_ARTWORK_PENDING",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
@@ -5173,16 +5325,24 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "CRS504-4XQ-OUT",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0353",
           "product_name": "SXT SA5 ac",
           "product_code": "RBSXTG-5HPacD-SAr2",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "SOURCE_LOCATED",
+          "product_page": "https://mikrotik.com/product/RBSXTG-5HPacD-SAr2",
+          "research_notes": "Official exact model page located. Inspect connector-bay view and confirm physical differences from other SXT variants before artwork.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -5197,7 +5357,17 @@
       ],
       "consumed_review_labels": [],
       "review_history": [],
-      "blockers": []
+      "blockers": [],
+      "production_summary": {
+        "new": 2,
+        "migrated": 0,
+        "upstream_covered": 0,
+        "roadmap_only": 7,
+        "active_claims": 0,
+        "blocked": 0,
+        "pending_actionable": 6,
+        "checkpoint": "7001694493c802360301604c3f7002eed7abbd11"
+      }
     },
     "05": {
       "batch_id": "05",
@@ -6502,7 +6672,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "df8d04958829812a4c8b1b801ae7a77244f65336",
+    "last_verified_artwork_head": "7001694493c802360301604c3f7002eed7abbd11",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -6558,7 +6728,7 @@
       {
         "id": "2026-12-12-b04-rb951-2n-wap",
         "date": "2026-12-12",
-        "status": "INTENT",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "04",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "df8d04958829812a4c8b1b801ae7a77244f65336",
@@ -6651,8 +6821,36 @@
           "visual": "PASS_RENDERED_EXACT_MODEL_PHOTO_COMPARISON",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_13_PRIOR_ENTRIES_UNCHANGED",
           "live_drawio_import": "UNAVAILABLE_CHROMIUM_BINARY_MISSING_INSTALL_RETURNED_HTTP_403"
+        },
+        "intent_commit": "5570a75d3a3e09b02ba9bc9800e4ddd3e289a40f",
+        "artwork_commit": "7001694493c802360301604c3f7002eed7abbd11",
+        "verified_path_blobs": {
+          "svg/indoor-wireless/RB951-2n.svg": "af8089eb7e327f552de92bc2f9eb959db7c9aa6e",
+          "svg/indoor-wireless/RBwAP2nD.svg": "ea9cff3a550fe19c2e2a718cf8d205cb27969e65",
+          "library/MikroTik-indoor-wireless.xml": "e502cc992c36374eb4b71ae9fe48c418f0e2c22a",
+          "README.md": "2b6e47848f26d362facfd3cde25e95744813c659",
+          "CHANGELOG.md": "8c4a8d27d5647fdcee80f97e054ece633b7a25d5"
         }
       }
-    ]
+    ],
+    "production_inventory": {
+      "unique_models": 62,
+      "category_libraries": 8,
+      "source_svgs": 68,
+      "indoor_wireless_unique_models": 14
+    },
+    "batch_selection": {
+      "batch": "04",
+      "earlier_legacy_batches": [
+        "01",
+        "02"
+      ],
+      "batch_03": {
+        "status": "UNRESOLVED_CONNECTOR_BAY",
+        "candidate": "RBwAPG-60ad-SA",
+        "recheck": "Manufacturer exact model page and declaration available. FCC exhibits 4416184 and 4416186 and mirror links returned HTTP 403; the official closed and antenna-side views still do not establish the port positions."
+      },
+      "review_requests": 0
+    }
   }
 }

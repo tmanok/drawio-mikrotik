@@ -443,5 +443,19 @@
       "upstream_candidates": [],
       "migration_status": "LEGACY_REVIEW_REQUIRED"
     }
-  ]
+  ],
+  "last_production_reconciliation": {
+    "date": "2026-12-12",
+    "batch": "04",
+    "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+    "production_commit": "7001694493c802360301604c3f7002eed7abbd11",
+    "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+    "migrated_paths": [],
+    "new_paths": [
+      "svg/indoor-wireless/RB951-2n.svg",
+      "svg/indoor-wireless/RBwAP2nD.svg"
+    ],
+    "upstream_covered_in_selected_batch": [],
+    "history_note": "Catalogue-wide archive entries retain their prior dispositions. The two new Batch 04 product codes were absent from the upstream, prior production and archive SVG inventories."
+  }
 }
