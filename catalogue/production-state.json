@@ -2,47 +2,16 @@
   "schema_version": 1,
   "maintainer": "Triston Line",
   "initialized_date": "2026-12-09",
-  "authorized_branch": "mikrotik-catalogue-expansion",
+  "authorized_branch": "stencil-production",
   "bootstrap_parent": "4b6ff90ddbde12e876df7cd96b622c056b8978c8",
   "source_catalogue": "catalogue/mikrotik-network-devices.csv",
   "initial_catalogue_blob": "750050e585427892fd31047d4dd311862ce87e36",
   "initial_library_blob": "6cb3d22371d7a9befd464d61f69e413526f870b0",
   "initial_library_count": 39,
   "upstream_snapshot": {
-    "revision": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
-    "library_titles": [
-      "RB2011UiAS-2HnD-IN",
-      "RB951Ui-2HnD",
-      "CSS326-24G-2S+RM",
-      "CCR1009-8G-1S",
-      "CCR1009-8G-1S-PC",
-      "CCR1009-8G-1S-1S+"
-    ],
-    "reserved_roadmap": [
-      "RB3011UiAS-RM",
-      "RB952Ui-5ac2nD (hAP ac lite)",
-      "RBcAPGi-5acD2nD (cAP ac)",
-      "RB962UiGS-5HacT2HnT (hAP ac)",
-      "RBD52G-5HacD2HnD-TC (hAP ac²)",
-      "RB2011iL-IN",
-      "RB1100",
-      "RB1100AH",
-      "CRS326-24G-2S+RM",
-      "RB750Gr3 (hEX)",
-      "RB941-2nD (hAP lite)",
-      "RB760iGS (hEX S)",
-      "CCR1009-7G-1C-1S+",
-      "FiberBox",
-      "RB2011iL-RM",
-      "RB2011iLS-IN",
-      "CCR1009-7G-1C-PC",
-      "RB2011UiAS-IN",
-      "RB2011UiAS-RM",
-      "RB1100AHx2-LM",
-      "RB1200",
-      "RB1100AHx2"
-    ],
-    "requires_fresh_check_each_run": true
+    "revision": "df8d04958829812a4c8b1b801ae7a77244f65336",
+    "requires_fresh_check_each_run": true,
+    "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
   },
   "next_batch": "03",
   "batches": {
@@ -6529,5 +6498,161 @@
       "review_history": [],
       "blockers": []
     }
+  },
+  "canonical_production": {
+    "artwork_branch": "stencil-production",
+    "state_branch": "automation-state",
+    "last_verified_artwork_head": "df8d04958829812a4c8b1b801ae7a77244f65336",
+    "upstream_snapshot": {
+      "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
+      "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+      "open_issue_numbers": [
+        2
+      ],
+      "legacy_reserved_roadmap_superseded": true
+    },
+    "historical_state": {
+      "authorized_branch": "mikrotik-catalogue-expansion",
+      "upstream_snapshot": {
+        "revision": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
+        "library_titles": [
+          "RB2011UiAS-2HnD-IN",
+          "RB951Ui-2HnD",
+          "CSS326-24G-2S+RM",
+          "CCR1009-8G-1S",
+          "CCR1009-8G-1S-PC",
+          "CCR1009-8G-1S-1S+"
+        ],
+        "reserved_roadmap": [
+          "RB3011UiAS-RM",
+          "RB952Ui-5ac2nD (hAP ac lite)",
+          "RBcAPGi-5acD2nD (cAP ac)",
+          "RB962UiGS-5HacT2HnT (hAP ac)",
+          "RBD52G-5HacD2HnD-TC (hAP ac²)",
+          "RB2011iL-IN",
+          "RB1100",
+          "RB1100AH",
+          "CRS326-24G-2S+RM",
+          "RB750Gr3 (hEX)",
+          "RB941-2nD (hAP lite)",
+          "RB760iGS (hEX S)",
+          "CCR1009-7G-1C-1S+",
+          "FiberBox",
+          "RB2011iL-RM",
+          "RB2011iLS-IN",
+          "CCR1009-7G-1C-PC",
+          "RB2011UiAS-IN",
+          "RB2011UiAS-RM",
+          "RB1100AHx2-LM",
+          "RB1200",
+          "RB1100AHx2"
+        ],
+        "requires_fresh_check_each_run": true
+      },
+      "archive_sha": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "legacy_path_prefix": "vector-sources/",
+      "note": "Historical COMMITTED and COMMITTED_LEGACY fields and paths are preserved. Canonical artwork exists only when verified in stencil-production; see each production record and migration ledger."
+    },
+    "checkpoints": [
+      {
+        "id": "2026-12-12-b04-rb951-2n-wap",
+        "date": "2026-12-12",
+        "status": "INTENT",
+        "batch": "04",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "expected_state_parent": "7c75ca18099d1fd8572df1aa3c9757d349c12764",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "svg/indoor-wireless/RB951-2n.svg": "af8089eb7e327f552de92bc2f9eb959db7c9aa6e",
+          "svg/indoor-wireless/RBwAP2nD.svg": "ea9cff3a550fe19c2e2a718cf8d205cb27969e65",
+          "library/MikroTik-indoor-wireless.xml": "e502cc992c36374eb4b71ae9fe48c418f0e2c22a",
+          "README.md": "2b6e47848f26d362facfd3cde25e95744813c659",
+          "CHANGELOG.md": "8c4a8d27d5647fdcee80f97e054ece633b7a25d5"
+        },
+        "models": [
+          {
+            "id": "mt-0119",
+            "model": "RB951-2n",
+            "official_product_page": "https://mikrotik.com/product/RB951-2n",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/897_xl.webp",
+                "native_resolution": "1328 × 1200",
+                "orientation": "Oblique port side and top",
+                "inspected": true,
+                "evidence_notes": "Oblique port side and top; rectified port face for comparison. Five RJ45 jacks, reset, DC jack and separate PWR/ACT windows. Numbered Ethernet LEDs are on the top and outside this elevation.",
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb951-2n_130506.pdf"
+            ],
+            "port_count": 6,
+            "ports": [
+              "DC in",
+              "Ethernet 1",
+              "Ethernet 2",
+              "Ethernet 3",
+              "Ethernet 4",
+              "Ethernet 5"
+            ],
+            "width_mm": 113,
+            "height_mm": 28,
+            "svg_sha256": "c34445b27a748b331bddf11218bb4bed333f816cfe993265e1f4975332c109ac",
+            "qa": "113 × 28 mm front face from MikroTik's 113 × 89 × 28 mm enclosure. Front sticker markings and dark RJ45 openings checked against the rectified exact-model photograph and official brochure, with a path-outlined RouterBOARD legend. Only the front Power window is active."
+          },
+          {
+            "id": "mt-0126",
+            "model": "RBwAP2nD",
+            "official_product_page": "https://mikrotik.com/product/RBwAP2nD",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1071_xl.webp",
+                "native_resolution": "1807 × 1200",
+                "orientation": "Oblique opened connector bay",
+                "inspected": true,
+                "evidence_notes": "Oblique opened connector bay; rectified for review. One RJ45 with upward latch and lower contacts, one DC barrel input, four indicators and the Reset/Mode button.",
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1070_xl.webp",
+                "native_resolution": "1477 × 1200",
+                "orientation": "Oblique closed white enclosure.",
+                "inspected": true,
+                "evidence_notes": "Oblique closed white enclosure.",
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1072_xl.webp",
+                "native_resolution": "1807 × 1200",
+                "orientation": "Oblique rear, showing white enclosure and mounting bracket.",
+                "inspected": true,
+                "evidence_notes": "Oblique rear, showing white enclosure and mounting bracket.",
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/wAP_regular_220258.pdf"
+            ],
+            "port_count": 2,
+            "ports": [
+              "DC in",
+              "Ethernet / PoE in"
+            ],
+            "width_mm": 85,
+            "height_mm": 30,
+            "svg_sha256": "41ea7b247ecc2e1f9098ed91eaeeadadbca0e231cbaae2881b45a12dae8c160c",
+            "qa": "85 × 30 mm connector-bay end elevation from the official 185 × 85 × 30 mm enclosure specifications. Photo shows the white original one-port 2.4 GHz revision. The connector panel is drawn without the open cover flap extending into the viewer; recessed contacts rendered straight and parallel."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MODEL_PHOTO_COMPARISON",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_13_PRIOR_ENTRIES_UNCHANGED",
+          "live_drawio_import": "UNAVAILABLE_CHROMIUM_BINARY_MISSING_INSTALL_RETURNED_HTTP_403"
+        }
+      }
+    ]
   }
 }
