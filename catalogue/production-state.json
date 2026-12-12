@@ -5032,7 +5032,7 @@
               113,
               28
             ],
-            "live_drawio_import": "UNAVAILABLE_CHROMIUM_BINARY_MISSING_INSTALL_RETURNED_HTTP_403",
+            "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER",
             "intent_commit": "5570a75d3a3e09b02ba9bc9800e4ddd3e289a40f"
           }
         },
@@ -5094,7 +5094,7 @@
               85,
               30
             ],
-            "live_drawio_import": "UNAVAILABLE_CHROMIUM_BINARY_MISSING_INSTALL_RETURNED_HTTP_403",
+            "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER",
             "intent_commit": "5570a75d3a3e09b02ba9bc9800e4ddd3e289a40f"
           }
         },
@@ -6820,7 +6820,9 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MODEL_PHOTO_COMPARISON",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_13_PRIOR_ENTRIES_UNCHANGED",
-          "live_drawio_import": "UNAVAILABLE_CHROMIUM_BINARY_MISSING_INSTALL_RETURNED_HTTP_403"
+          "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER",
+          "live_drawio_initial_local_attempt": "UNAVAILABLE_CHROMIUM_BINARY_MISSING_INSTALL_RETURNED_HTTP_403",
+          "live_drawio_evidence": "Opened the palette from the exact verified Git blob via the draw.io clibs URL, observed 15 entries including the two new titles, inserted both in an unsaved diagram and visually verified both rendered on canvas. Connector coordinates separately verified by exact XML roundtrip."
         },
         "intent_commit": "5570a75d3a3e09b02ba9bc9800e4ddd3e289a40f",
         "artwork_commit": "7001694493c802360301604c3f7002eed7abbd11",
