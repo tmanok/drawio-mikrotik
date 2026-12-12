@@ -7,7 +7,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- badges:start -->
 <p align="center">
-<img alt="models: 60 done, 119 planned" src="https://img.shields.io/badge/models-60%20done%20%C2%B7%20119%20planned-2b6cb0">
+<img alt="models: 62 done, 119 planned" src="https://img.shields.io/badge/models-62%20done%20%C2%B7%20119%20planned-2b6cb0">
 <a href="LICENSE"><img alt="license: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-4a5568"></a>
 <a href="#support-the-project"><img alt="Support the project" src="https://img.shields.io/badge/support%20the%20project-c2185b?logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -15,7 +15,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- note:start -->
 > [!NOTE]
-> This is the `dev` branch: a preview of the next release. Links on this page point to the files of this branch.
+> This branch previews the upstream development library with additional contributed models.
 <!-- note:end -->
 
 <!-- tiles:start -->
@@ -25,7 +25,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 <a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-switches.xml"><img src="docs/tiles/switches.svg" width="32%" alt="Switches: download MikroTik-switches.xml"></a>
 </p>
 <p align="center">
-<a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-indoor-wireless.xml"><img src="docs/tiles/indoor-wireless.svg" width="32%" alt="Indoor Wireless: download MikroTik-indoor-wireless.xml"></a>
+<a href="library/MikroTik-indoor-wireless.xml"><img src="docs/tiles/indoor-wireless.svg" width="32%" alt="Indoor Wireless: download MikroTik-indoor-wireless.xml"></a>
 <a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-lte-5g.xml"><img src="docs/tiles/lte-5g.svg" width="32%" alt="LTE/5G: download MikroTik-lte-5g.xml"></a>
 <a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-iot.xml"><img src="docs/tiles/iot.svg" width="32%" alt="IoT: download MikroTik-iot.xml"></a>
 </p>
@@ -47,7 +47,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 ### draw.io in the browser
 
-**[Open draw.io with the MikroTik libraries](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-60ghz.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-cloud-core-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-indoor-wireless.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-iot.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-lte-5g.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-routerboard.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-switches.xml)**: one click, all categories. draw.io keeps them in the sidebar on the next visit (until browser data is cleared).
+**[Open draw.io with the MikroTik libraries](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-60ghz.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-cloud-core-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-indoor-wireless.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-iot.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-lte-5g.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-routerboard.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-switches.xml)**: one click, all categories. draw.io keeps them in the sidebar on the next visit (until browser data is cleared).
 
 ### draw.io desktop
 
@@ -64,7 +64,7 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 ## Devices
 
 <!-- devices:start -->
-**60 models** in 8 categories, 119 more planned. Click a category to open its list.
+**62 models** in 8 categories, 119 more planned. Click a category to open its list.
 
 <details>
 <summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 17</summary>
@@ -125,7 +125,7 @@ Planned (9): RB1000, RB1000U, RB1100AHx4, RB1100AHx4 Dude Edition, hEX lite, hEX
 </details>
 
 <details>
-<summary><b>Indoor Wireless</b> &nbsp;·&nbsp; 12</summary>
+<summary><b>Indoor Wireless</b> &nbsp;·&nbsp; 14</summary>
 
 | Model | Added |
 |---|---|
@@ -135,11 +135,13 @@ Planned (9): RB1000, RB1000U, RB1100AHx4, RB1100AHx4 Dude Edition, hEX lite, hEX
 | RB2011UiAS-2HnD-IN | v1.4.1 or earlier |
 | RB4011iGS+5HacQ2HnD-IN | v1.5 |
 | hAP lite (RB941-2nD, plus old revision) | v1.5 |
+| RB951-2n | Unreleased |
 | RB951Ui-2HnD | v1.4.1 or earlier |
 | hAP ac lite (RB952Ui-5ac2nD) | v1.5 |
 | hAP ac (RB962UiGS-5HacT2HnT) | v1.5 |
 | cAP ac (RBcAPGi-5acD2nD) | v1.5 |
 | hAP ac2 (RBD52G-5HacD2HnD-TC) | v1.5 |
+| wAP (RBwAP2nD, connector bay) | Unreleased |
 | wAP ac (RBwAPG-5HacD2HnD) | v1.5 |
 
 Planned (15): hAP, hAP lite TC, hAP ac lite TC, hAP ac3, hAP ax lite, hAP ax S, hAP be lite, hAP be3 Media, cAP, cAP lite, cAP XL ac, cAP ax, mAP, mAP lite, wAP ax
@@ -246,7 +248,7 @@ docs/tiles/       category tiles for this README
 
 ## License
 
-Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE).
+Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The RB951-2n and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence.
 
 - **Using the shapes in your diagrams, documentation and presentations** (commercial work included) is free: no credit is needed on the diagram, and you may recolour or resize the shapes there.
 - **Redistributing the library or the shapes**, changed or not: credit the author with a link to this repository, say what you changed, and keep the same licence.

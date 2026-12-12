@@ -14,6 +14,8 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **RB951-2n:** orthographic port-side view with five 10/100 Ethernet jacks, the PoE input legend and a DC jack.
+- **wAP (RBwAP2nD):** open connector-bay elevation with the 10/100 Ethernet PoE input, DC jack and status legends.
 - **CCR1072-1G-8S+:** orthographic front panel with eight neutral-metal SFP+ cages, centred ACT/10G LED pairs, Ethernet and console ports, two USB ports, microSD, a blank LCD, Smart Card slot and a black RESET opening.
 - **CCR2004-1G-2XS-PCIe:** horizontal front bracket with two vertically centred SFP28 ports, management Ethernet, circular mounting holes and a continuous upper folded edge.
 - **CCR2004-1G-12S+2XS:** orthographic front panel with 12 SFP+ ports, two SFP28 ports, management Ethernet and console; centred SFP28 reliefs, balanced RJ45 frame clearances and vertically aligned status LEDs.
