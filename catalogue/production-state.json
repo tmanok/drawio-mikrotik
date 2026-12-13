@@ -5341,43 +5341,68 @@
           "product_name": "RB435G",
           "product_code": "RB435G",
           "initial_csv_status": "queued",
-          "status": "RESEARCHED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RB435G",
-          "research_notes": "Top and underside XL views inspected (887 and 886). Manufacturer gives 105 × 154 mm. Three network ports, power, serial and USB geometry await annotation and scaled artwork.",
+          "research_notes": "The RB435G product sticker confirms the exact populated model. Used the 105 × 155 mm PCB dimensions shared by MikroTik’s dimension drawing and hardware guide. The product page gives 105 × 154 mm. The 107.4 × 175 mm artwork bounds include connector overhangs, latch clips and a small margin at 40/7 px/mm. The rendered SVG was compared with both XL photos and the dimension drawing. RJ45 contact faces and two underside MiniPCI sockets are outside the component-side elevation. Small PCB traces and passives are schematic detail.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/887_xl.webp",
               "native_resolution": "739 × 1200",
-              "orientation": "bare-board top",
+              "orientation": "Orthographic component-side photograph",
               "inspected": true,
-              "source_type": "manufacturer_gallery"
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Shared PCB silk reads RouterBOARD 435G/UAH. Placement of the six holes, three visible MiniPCI slots, RJ45 banks, dual USB, microSD, DC and DB9 agrees with the dimension drawing."
             },
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/886_xl.webp",
               "native_resolution": "1920 × 1187",
-              "orientation": "bare-board underside",
+              "orientation": "Orthographic underside photograph",
               "inspected": true,
-              "source_type": "manufacturer_gallery"
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Product sticker identifies RouterBOARD 435G. The two additional underside MiniPCI slots are outside the component-side projection."
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "NOT_RUN_ARTWORK_PENDING",
-          "svg_path": null,
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routerboard/RB435G.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "567b8dda723610de42c172ad1eedf765ce225707",
+            "svg_sha256": "63eba4c14927d931718a647d2eacb5d56a2dda4deef91af8decb40df3d90e046",
+            "category_library_blob": "e5bfbf42e90775509110baee5bf1fea8ebeca94c"
+          },
+          "library_title": "RB435G",
+          "checkpoint_commit": "ebfd4ea89317bed98a27a609d183af01bebb786c",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "library_path": "library/MikroTik-routerboard.xml",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/RB435G_dim_130508.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/rb435g-ug_130504.pdf"
+          ],
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 8,
+            "dimensions_mm": [
+              107.4,
+              175
+            ],
+            "pcb_dimensions_mm": [
+              105,
+              155
+            ],
+            "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER",
+            "intent_commit": "f145c311bae3bec73c0799d1ae2b040223c3c729"
+          }
         },
         {
           "id": "mt-0237",
           "product_name": "RB911G-5HPacD",
           "product_code": "RB911G-5HPacD",
           "initial_csv_status": "queued",
-          "status": "BLOCKED",
+          "status": "RESEARCHED",
           "product_page": "https://mikrotik.com/product/RB911G-5HPacD",
-          "research_notes": "Top XL view inspected; 105 × 105 mm, one Gigabit Ethernet and one barrel input with two aerial connectors on the board. Distinguish the exact ac product from adjacent roadmap 911 models.",
+          "research_notes": "MikroTik’s product brochure and model-specific repair guide independently identify the one-Ethernet, two-MMCX populated layout as RB911G-5HPacD despite the shared PCB silkscreen. The repair guide distinguishes it from the differently populated RB922UAGS-5HPacD on the previous page.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/980_xl.webp",
@@ -5385,22 +5410,21 @@
               "orientation": "bare-board top",
               "inspected": true,
               "source_type": "manufacturer_gallery",
-              "evidence_notes": "Official XL photo inspected again. It is silk-screened RB922GS 5HPac, and the RB911G brochure repeats the same image. The exact populated RB911G-5HPacD revision remains unverified."
+              "evidence_notes": "MikroTik’s product brochure and model-specific repair guide independently identify the one-Ethernet, two-MMCX populated layout as RB911G-5HPacD despite the shared PCB silkscreen. The repair guide distinguishes it from the differently populated RB922UAGS-5HPacD on the previous page."
             }
           ],
-          "photo_inspection": "OFFICIAL_XL_WRONG_OR_SHARED_BOARD_MARKING",
-          "visual_qa": "NOT_RUN",
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_CORROBORATED_SHARED_PCB",
+          "visual_qa": "NOT_RUN_ARTWORK_PENDING",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [
-            "Find an exact populated RB911G-5HPacD board image or manufacturer evidence explaining the RB922GS 5HPac silkscreen."
-          ],
+          "blockers": [],
           "alias_target": null,
           "research_source_links": [
-            "https://www.mikrotik-store.eu/media/files_public/a36663627599cd4755127085c6c69fbf/RB911G-5HPacD-Brochure.pdf"
+            "https://cdn.mikrotik.com/web-assets/product_files/rb911_ac-140903135014_140914.pdf",
+            "https://files.wifihw.cz/attachstore/StoItem/_3/3671/overvoltage_august_2015.pdf#page=68"
           ]
         },
         {
@@ -5471,27 +5495,26 @@
       "review_history": [],
       "blockers": [],
       "production_summary": {
-        "new": 3,
+        "new": 4,
         "migrated": 0,
         "upstream_covered": 0,
         "roadmap_only": 7,
         "active_claims": 0,
-        "blocked": 2,
+        "blocked": 1,
         "pending_actionable": 1,
-        "checkpoint": "d087bbde071216ec9a2f54f249c585c5c3ededfd",
+        "checkpoint": "ebfd4ea89317bed98a27a609d183af01bebb786c",
         "verified_duplicate_kit": 2,
         "latest_run": {
           "date": "2026-12-13",
-          "new": 1,
+          "new": 2,
           "migrated": 0,
           "upstream_covered": 0,
           "unresolved_reference_ids": [
-            "mt-0237",
             "mt-0353"
           ],
-          "next_candidate": "RB435G",
           "roadmap_only": 7,
-          "verified_duplicate_kit": 2
+          "verified_duplicate_kit": 2,
+          "next_candidate": "RB911G-5HPacD"
         }
       }
     },
@@ -6798,7 +6821,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "d087bbde071216ec9a2f54f249c585c5c3ededfd",
+    "last_verified_artwork_head": "ebfd4ea89317bed98a27a609d183af01bebb786c",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -7056,7 +7079,7 @@
       {
         "id": "2026-12-13-b04-rb435g",
         "date": "2026-12-13",
-        "status": "INTENT",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "04",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "d087bbde071216ec9a2f54f249c585c5c3ededfd",
@@ -7161,16 +7184,24 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MODEL_PHOTOS_AND_DIMENSION_DRAWING_COMPARISON",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
-          "live_drawio_import": "PENDING"
+          "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER"
+        },
+        "intent_commit": "f145c311bae3bec73c0799d1ae2b040223c3c729",
+        "artwork_commit": "ebfd4ea89317bed98a27a609d183af01bebb786c",
+        "verified_path_blobs": {
+          "svg/routerboard/RB435G.svg": "567b8dda723610de42c172ad1eedf765ce225707",
+          "library/MikroTik-routerboard.xml": "e5bfbf42e90775509110baee5bf1fea8ebeca94c",
+          "README.md": "ad198fe85a714bd594415c6ad15a91ad8c706bd6",
+          "CHANGELOG.md": "2ad13d2564d99dbf3fe76735bcb9878934f7ea3f"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 63,
+      "unique_models": 64,
       "category_libraries": 8,
-      "source_svgs": 69,
+      "source_svgs": 70,
       "indoor_wireless_unique_models": 14,
-      "routerboard_unique_models": 2
+      "routerboard_unique_models": 3
     },
     "batch_selection": {
       "batch": "04",
@@ -7183,7 +7214,9 @@
         "candidate": "RBwAPG-60ad-SA",
         "recheck": "Manufacturer exact model page and declaration available. FCC exhibits 4416184 and 4416186 and mirror links returned HTTP 403; the official closed and antenna-side views still do not establish the port positions."
       },
-      "review_requests": 0
+      "review_requests": 0,
+      "next_eligible_batch": "04",
+      "batch_04_followup": "RB911G-5HPacD is actionable after corroboration of the shared PCB silkscreen. SXT SA5 ac remains blocked, with seven roadmap-only deferrals."
     }
   }
 }
