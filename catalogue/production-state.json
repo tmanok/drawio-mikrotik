@@ -6833,6 +6833,91 @@
           "README.md": "2b6e47848f26d362facfd3cde25e95744813c659",
           "CHANGELOG.md": "8c4a8d27d5647fdcee80f97e054ece633b7a25d5"
         }
+      },
+      {
+        "id": "2026-12-13-b04-rb433",
+        "date": "2026-12-13",
+        "status": "INTENT",
+        "batch": "04",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "7001694493c802360301604c3f7002eed7abbd11",
+        "expected_state_parent": "f36630d0e7b0d8b0c6957a14a4752ffb7ca665de",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "svg/routerboard/RB433.svg": "051bb8a64c2cd6e8a37b26ee064ef3fcf34f1e93",
+          "library/MikroTik-routerboard.xml": "2af0df16f8811e2fb7bd01d79244ea579c83ecd8",
+          "README.md": "590401cdee0e0717900fc952bb9a50b1a6be168a",
+          "CHANGELOG.md": "8e9c436d0725b27ce8c489ee1914938a24499b5d"
+        },
+        "models": [
+          {
+            "id": "mt-0213",
+            "model": "RB433",
+            "official_product_page": "https://mikrotik.com/product/RB433",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/654_xl.webp",
+                "native_resolution": "744 × 1200",
+                "orientation": "Orthographic component-side photograph",
+                "inspected": true,
+                "source_type": "manufacturer_gallery",
+                "evidence_notes": "The board silk reads RouterBOARD 433. Photo establishes six mounting holes, three MiniPCI connectors, three shielded RJ45 shells, one DB9 shell and one DC jack."
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/RB433dim_130550.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/rb433ugA_130534.pdf"
+            ],
+            "port_count": 5,
+            "ports": [
+              "DC in",
+              "Ethernet 1 / PoE in",
+              "RS-232 DB9",
+              "Ethernet 2",
+              "Ethernet 3"
+            ],
+            "width_mm": 106.4,
+            "height_mm": 174,
+            "pcb_dimensions_mm": [
+              105,
+              150
+            ],
+            "anchor_coordinates": [
+              [
+                0.047794,
+                0.930622,
+                0
+              ],
+              [
+                0.247097,
+                0.902241,
+                0
+              ],
+              [
+                0.490905,
+                0.944812,
+                0
+              ],
+              [
+                0.738582,
+                0.902241,
+                0
+              ],
+              [
+                0.903056,
+                0.902241,
+                0
+              ]
+            ],
+            "svg_sha256": "0804061bec86a8b55fdd0b968008e61082001145d9656e08aca84b6ab2b8ff8e",
+            "qa": "Inspected exact-model XL photo and the manufacturer dimensional drawing. A 105 × 150 mm PCB is represented at 40/7 px/mm. The 106.4 × 174 mm view bounds include the overhanging connectors, MiniPCI clips and a small margin. Placement and visible markings were checked on the rendered SVG. The RJ45 contact faces are outside this component-side projection; small PCB traces and passives are schematic detail."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MODEL_PHOTO_AND_DIMENSION_DRAWING_COMPARISON",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRY_UNCHANGED",
+          "live_drawio_import": "PENDING"
+        }
       }
     ],
     "production_inventory": {
