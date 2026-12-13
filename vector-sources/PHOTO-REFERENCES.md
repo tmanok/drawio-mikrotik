@@ -104,3 +104,11 @@ XL direct render attempts failed. See [pilot report](../catalogue/migration-pilo
 Rendered and compared against exact-product photos at the reported resolutions. Category dimensions use 40/7 px/mm. The earlier rows describe legacy work and keep their original links. [Artwork commit](https://github.com/tmanok/drawio-mikrotik/commit/7001694493c802360301604c3f7002eed7abbd11).
 
 Live draw.io QA: loaded the exact remote category library from [the verified commit](https://github.com/tmanok/drawio-mikrotik/commit/7001694493c802360301604c3f7002eed7abbd11) and placed both new stencils on the canvas. Both rendered at their library dimensions.
+
+## Batch 04 — December 13, 2026
+
+| Model | Official product page | Inspected references | Production SVG | Connection points | Provenance |
+|---|---|---|---|---:|---|
+| RB433 | [MikroTik](https://mikrotik.com/product/RB433) | [Component-side XL, 744 × 1200](https://cdn.mikrotik.com/web-assets/rb_images/654_xl.webp), [dimension drawing](https://cdn.mikrotik.com/web-assets/product_files/RB433dim_130550.pdf) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/d087bbde071216ec9a2f54f249c585c5c3ededfd/svg/routerboard/RB433.svg) | 5 | New drawing, Triston Line, CC BY-SA 4.0 |
+
+Inspected exact-model XL photo and the manufacturer dimensional drawing. A 105 × 150 mm PCB is represented at 40/7 px/mm. The 106.4 × 174 mm view bounds include the overhanging connectors, MiniPCI clips and a small margin. Placement and visible markings were checked on the rendered SVG. The RJ45 contact faces are outside this component-side projection; small PCB traces and passives are schematic detail.

@@ -5157,19 +5157,61 @@
           "product_name": "LHG LTE kit US",
           "product_code": "RBLHGR&R11e-LTE-US",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": "https://mikrotik.com/product/lhg_lte_kit_us",
-          "research_notes": "Regional modem kit. Compare with RBLHGR and the historical Batch 02 LHG LTE kit alias before drawing.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "research_notes": "Four official XL gallery views are byte-identical to LHG R. MikroTik lists the same exterior and single Fast Ethernet port; the US variant changes the internal LTE modem.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1666_xl.webp",
+              "native_resolution": "1133 × 1200",
+              "orientation": "Front oblique, untextured",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Byte-identical to LHG R gallery image https://cdn.mikrotik.com/web-assets/rb_images/1874_xl.webp."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1667_xl.webp",
+              "native_resolution": "1071 × 1200",
+              "orientation": "Front oblique",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Byte-identical to LHG R gallery image https://cdn.mikrotik.com/web-assets/rb_images/1875_xl.webp."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1668_xl.webp",
+              "native_resolution": "1600 × 1200",
+              "orientation": "Opposite oblique",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Byte-identical to LHG R gallery image https://cdn.mikrotik.com/web-assets/rb_images/1876_xl.webp."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1669_xl.webp",
+              "native_resolution": "1249 × 1200",
+              "orientation": "Front",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Byte-identical to LHG R gallery image https://cdn.mikrotik.com/web-assets/rb_images/1877_xl.webp."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "NOT_APPLICABLE_DUPLICATE_KIT",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBLHGR",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/LHG_LTE_kit_230209.pdf"
+          ],
+          "production": {
+            "status": "VERIFIED_DUPLICATE_KIT",
+            "canonical_target": "RBLHGR",
+            "canonical_batch": "07",
+            "canonical_device_id": "mt-0162"
+          }
         },
         {
           "id": "mt-0164",
@@ -5203,49 +5245,96 @@
           "product_name": "wAP LTE kit US",
           "product_code": "RBwAPR-2nD&R11e-LTE-US",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": "https://mikrotik.com/product/wap_lte_kit_us",
-          "research_notes": "Regional modem kit. Compare exact chassis and connector layout with wAP R and wAP LTE kit; retain the regional row until verified.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "research_notes": "Both official XL gallery views are byte-identical to wAP R, including the connector bay. MikroTik identifies R11e-LTE-US as the installed internal modem in the shared RBwAPR-2nD chassis.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1319_xl.webp",
+              "native_resolution": "782 × 1200",
+              "orientation": "Closed white enclosure on stand",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Byte-identical to wAP R gallery image https://cdn.mikrotik.com/web-assets/rb_images/1313_xl.webp."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1320_xl.webp",
+              "native_resolution": "1200 × 1200",
+              "orientation": "Open connector bay",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Byte-identical to wAP R gallery image https://cdn.mikrotik.com/web-assets/rb_images/1578_xl.webp."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "NOT_APPLICABLE_DUPLICATE_KIT",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBwAPR-2nD",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/wAP_lte_kit_220149.pdf"
+          ],
+          "production": {
+            "status": "VERIFIED_DUPLICATE_KIT",
+            "canonical_target": "RBwAPR-2nD",
+            "canonical_batch": "16",
+            "canonical_device_id": "mt-0194"
+          }
         },
         {
           "id": "mt-0213",
           "product_name": "RB433",
           "product_code": "RB433",
           "initial_csv_status": "queued",
-          "status": "RESEARCHED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RB433",
-          "research_notes": "Top photograph and dimension drawing inspected. 105 × 150 mm bare PCB, three Ethernet, DB9 and DC along the connector edge. Match the exact board, connector overhang and independent views before drawing.",
+          "research_notes": "Inspected exact-model XL photo and the manufacturer dimensional drawing. A 105 × 150 mm PCB is represented at 40/7 px/mm. The 106.4 × 174 mm view bounds include the overhanging connectors, MiniPCI clips and a small margin. Placement and visible markings were checked on the rendered SVG. The RJ45 contact faces are outside this component-side projection; small PCB traces and passives are schematic detail.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/654_xl.webp",
               "native_resolution": "744 × 1200",
-              "orientation": "bare-board top",
+              "orientation": "Orthographic component-side photograph",
               "inspected": true,
-              "source_type": "manufacturer_gallery"
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "The board silk reads RouterBOARD 433. Photo establishes six mounting holes, three MiniPCI connectors, three shielded RJ45 shells, one DB9 shell and one DC jack."
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "NOT_RUN_ARTWORK_PENDING",
-          "svg_path": null,
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routerboard/RB433.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "051bb8a64c2cd6e8a37b26ee064ef3fcf34f1e93",
+            "svg_sha256": "0804061bec86a8b55fdd0b968008e61082001145d9656e08aca84b6ab2b8ff8e",
+            "category_library_blob": "2af0df16f8811e2fb7bd01d79244ea579c83ecd8"
+          },
+          "library_title": "RB433",
+          "checkpoint_commit": "d087bbde071216ec9a2f54f249c585c5c3ededfd",
           "blockers": [],
           "alias_target": null,
           "research_source_links": [
-            "https://cdn.mikrotik.com/web-assets/product_files/RB433dim_130550.pdf"
-          ]
+            "https://cdn.mikrotik.com/web-assets/product_files/RB433dim_130550.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/rb433ugA_130534.pdf"
+          ],
+          "library_path": "library/MikroTik-routerboard.xml",
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 5,
+            "dimensions_mm": [
+              106.4,
+              174
+            ],
+            "pcb_dimensions_mm": [
+              105,
+              150
+            ],
+            "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER",
+            "intent_commit": "10fb9179da02ae9f7ca1c3e2e6b836146eb06572"
+          }
         },
         {
           "id": "mt-0220",
@@ -5286,7 +5375,7 @@
           "product_name": "RB911G-5HPacD",
           "product_code": "RB911G-5HPacD",
           "initial_csv_status": "queued",
-          "status": "RESEARCHED",
+          "status": "BLOCKED",
           "product_page": "https://mikrotik.com/product/RB911G-5HPacD",
           "research_notes": "Top XL view inspected; 105 × 105 mm, one Gigabit Ethernet and one barrel input with two aerial connectors on the board. Distinguish the exact ac product from adjacent roadmap 911 models.",
           "reference_images": [
@@ -5295,18 +5384,24 @@
               "native_resolution": "1141 × 1200",
               "orientation": "bare-board top",
               "inspected": true,
-              "source_type": "manufacturer_gallery"
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Official XL photo inspected again. It is silk-screened RB922GS 5HPac, and the RB911G brochure repeats the same image. The exact populated RB911G-5HPacD revision remains unverified."
             }
           ],
-          "photo_inspection": "VERIFIED_OFFICIAL_XL",
-          "visual_qa": "NOT_RUN_ARTWORK_PENDING",
+          "photo_inspection": "OFFICIAL_XL_WRONG_OR_SHARED_BOARD_MARKING",
+          "visual_qa": "NOT_RUN",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Find an exact populated RB911G-5HPacD board image or manufacturer evidence explaining the RB922GS 5HPac silkscreen."
+          ],
+          "alias_target": null,
+          "research_source_links": [
+            "https://www.mikrotik-store.eu/media/files_public/a36663627599cd4755127085c6c69fbf/RB911G-5HPacD-Brochure.pdf"
+          ]
         },
         {
           "id": "mt-0275",
@@ -5340,18 +5435,35 @@
           "product_name": "SXT SA5 ac",
           "product_code": "RBSXTG-5HPacD-SAr2",
           "initial_csv_status": "queued",
-          "status": "SOURCE_LOCATED",
+          "status": "BLOCKED",
           "product_page": "https://mikrotik.com/product/RBSXTG-5HPacD-SAr2",
           "research_notes": "Official exact model page located. Inspect connector-bay view and confirm physical differences from other SXT variants before artwork.",
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1012_xl.webp",
+              "native_resolution": "988 × 1200",
+              "orientation": "Installed rear oblique",
+              "inspected": true,
+              "evidence_notes": "Label reads SXT 5HPnD, so this is a family illustration. The connector bay is closed."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1441_xl.webp",
+              "native_resolution": "1176 × 1200",
+              "orientation": "Front oblique",
+              "inspected": true,
+              "evidence_notes": "Front and bracket are visible; the connector bay is closed."
+            }
+          ],
+          "photo_inspection": "OFFICIAL_XL_NO_EXACT_CONNECTOR_BAY",
+          "visual_qa": "NOT_RUN",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
+          "blockers": [
+            "Find an open bay photo that identifies RBSXTG-5HPacD-SAr2 and establishes the connector and controls layout."
+          ],
           "alias_target": null
         }
       ],
@@ -5359,14 +5471,28 @@
       "review_history": [],
       "blockers": [],
       "production_summary": {
-        "new": 2,
+        "new": 3,
         "migrated": 0,
         "upstream_covered": 0,
         "roadmap_only": 7,
         "active_claims": 0,
-        "blocked": 0,
-        "pending_actionable": 6,
-        "checkpoint": "7001694493c802360301604c3f7002eed7abbd11"
+        "blocked": 2,
+        "pending_actionable": 1,
+        "checkpoint": "d087bbde071216ec9a2f54f249c585c5c3ededfd",
+        "verified_duplicate_kit": 2,
+        "latest_run": {
+          "date": "2026-12-13",
+          "new": 1,
+          "migrated": 0,
+          "upstream_covered": 0,
+          "unresolved_reference_ids": [
+            "mt-0237",
+            "mt-0353"
+          ],
+          "next_candidate": "RB435G",
+          "roadmap_only": 7,
+          "verified_duplicate_kit": 2
+        }
       }
     },
     "05": {
@@ -6672,7 +6798,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "7001694493c802360301604c3f7002eed7abbd11",
+    "last_verified_artwork_head": "d087bbde071216ec9a2f54f249c585c5c3ededfd",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -6837,7 +6963,7 @@
       {
         "id": "2026-12-13-b04-rb433",
         "date": "2026-12-13",
-        "status": "INTENT",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "04",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "7001694493c802360301604c3f7002eed7abbd11",
@@ -6916,15 +7042,24 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MODEL_PHOTO_AND_DIMENSION_DRAWING_COMPARISON",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRY_UNCHANGED",
-          "live_drawio_import": "PENDING"
+          "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER"
+        },
+        "intent_commit": "10fb9179da02ae9f7ca1c3e2e6b836146eb06572",
+        "artwork_commit": "d087bbde071216ec9a2f54f249c585c5c3ededfd",
+        "verified_path_blobs": {
+          "svg/routerboard/RB433.svg": "051bb8a64c2cd6e8a37b26ee064ef3fcf34f1e93",
+          "library/MikroTik-routerboard.xml": "2af0df16f8811e2fb7bd01d79244ea579c83ecd8",
+          "README.md": "590401cdee0e0717900fc952bb9a50b1a6be168a",
+          "CHANGELOG.md": "8e9c436d0725b27ce8c489ee1914938a24499b5d"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 62,
+      "unique_models": 63,
       "category_libraries": 8,
-      "source_svgs": 68,
-      "indoor_wireless_unique_models": 14
+      "source_svgs": 69,
+      "indoor_wireless_unique_models": 14,
+      "routerboard_unique_models": 2
     },
     "batch_selection": {
       "batch": "04",
