@@ -14,6 +14,7 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **RB911G-5HPacD:** orthographic component-side board view with Gigabit Ethernet, DC input, dual MMCX connectors and shared PCB markings.
 - **RB435G:** orthographic component-side board view with three Gigabit Ethernet jacks, DB9 serial, DC input, dual USB, microSD and three visible MiniPCI slots.
 - **RB433:** orthographic component-side board view with three Fast Ethernet jacks, DB9 serial, DC input, three MiniPCI slots and six PCB mounting holes.
 - **RB951-2n:** orthographic port-side view with five 10/100 Ethernet jacks, the PoE input legend and a DC jack.
