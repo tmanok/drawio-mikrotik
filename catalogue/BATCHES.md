@@ -20,7 +20,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 01 | 10 | 10 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
 | 02 | 9 | 8 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
 | 03 | 19 | 11 | IN_PROGRESS |
-| 04 | 15 | 4 | IN_PROGRESS |
+| 04 | 15 | 5 | IN_PROGRESS |
 | 05 | 14 | 0 | PENDING |
 | 06 | 13 | 0 | PENDING |
 | 07 | 12 | 0 | PENDING |
@@ -335,7 +335,7 @@ Batch 03 has 7 verified exclusions. See the [production state](production-state.
 
 ## Batch 04
 
-December 13 checkpoint: [RB433](https://github.com/tmanok/drawio-mikrotik/commit/d087bbde071216ec9a2f54f249c585c5c3ededfd) and [RB435G](https://github.com/tmanok/drawio-mikrotik/commit/ebfd4ea89317bed98a27a609d183af01bebb786c) added to RouterBOARD. Seven roadmap-only deferrals remain. The RB911G-5HPacD board marking was corroborated by the official brochure and repair guide. The SXT SA5 ac connector-bay photo remains unresolved. The LHG LTE kit US and wAP LTE kit US are verified regional modem variants of existing catalogue chassis.
+December 13 checkpoint: [RB433](https://github.com/tmanok/drawio-mikrotik/commit/d087bbde071216ec9a2f54f249c585c5c3ededfd), [RB435G](https://github.com/tmanok/drawio-mikrotik/commit/ebfd4ea89317bed98a27a609d183af01bebb786c) and [RB911G-5HPacD](https://github.com/tmanok/drawio-mikrotik/commit/5dec60bf05c88f411d468a4d4c2134f8cdb370e7) added to RouterBOARD. Batch 03 has a new exact-model reference to evaluate before Batch 05. Seven roadmap-only deferrals remain. The RB911G-5HPacD board marking was corroborated by the official brochure and repair guide. The SXT SA5 ac connector-bay photo remains unresolved. The LHG LTE kit US and wAP LTE kit US are verified regional modem variants of existing catalogue chassis.
 
 December 12 checkpoint: [two new Indoor Wireless stencils](https://github.com/tmanok/drawio-mikrotik/commit/7001694493c802360301604c3f7002eed7abbd11) (RB951-2n and wAP). Six candidates still need work, including two regional kit identity checks. Seven roadmap-only matches remain deferred with no active claim verified. There were no archive migrations or upstream-completed matches in this batch. Batch 03 retains its open wAP 60Gx3 AP connector-bay blocker and historical artwork statuses.
 

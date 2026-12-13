@@ -13,7 +13,7 @@
     "requires_fresh_check_each_run": true,
     "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
   },
-  "next_batch": "04",
+  "next_batch": "03",
   "batches": {
     "10": {
       "batch_id": "10",
@@ -5400,9 +5400,9 @@
           "product_name": "RB911G-5HPacD",
           "product_code": "RB911G-5HPacD",
           "initial_csv_status": "queued",
-          "status": "RESEARCHED",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RB911G-5HPacD",
-          "research_notes": "MikroTik’s product brochure and model-specific repair guide independently identify the one-Ethernet, two-MMCX populated layout as RB911G-5HPacD despite the shared PCB silkscreen. The repair guide distinguishes it from the differently populated RB922UAGS-5HPacD on the previous page.",
+          "research_notes": "The official product brochure and repair guide independently identify this populated board as RB911G-5HPacD despite the shared RB922GS 5HPac PCB marking. The four mounting holes, two MMCX connectors, populated Gigabit Ethernet and DC jacks, LEDs, heatsinks and unpopulated connector footprints were checked against the rendered component-side view. The 105 × 105 mm PCB uses 40/7 px/mm. The 106.2 × 110.7 mm view includes connector overhang and clearance. RJ45 contacts are outside this projection. Small PCB traces and passives are schematic detail.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/980_xl.webp",
@@ -5414,18 +5414,37 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL_CORROBORATED_SHARED_PCB",
-          "visual_qa": "NOT_RUN_ARTWORK_PENDING",
-          "svg_path": null,
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routerboard/RB911G-5HPacD.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "60bf4482d3f602bfa8a9e3543b66d0775b912665",
+            "svg_sha256": "d93f6d2a0813e3fab18d59ad1d3ed947d16409526ba22fac643eaa733a75ee21",
+            "category_library_blob": "943fb0e0a3eccfaa70b91861c1b3739046146b59"
+          },
+          "library_title": "RB911G-5HPacD",
+          "checkpoint_commit": "5dec60bf05c88f411d468a4d4c2134f8cdb370e7",
           "blockers": [],
           "alias_target": null,
           "research_source_links": [
             "https://cdn.mikrotik.com/web-assets/product_files/rb911_ac-140903135014_140914.pdf",
             "https://files.wifihw.cz/attachstore/StoItem/_3/3671/overvoltage_august_2015.pdf#page=68"
-          ]
+          ],
+          "library_path": "library/MikroTik-routerboard.xml",
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 4,
+            "dimensions_mm": [
+              106.2,
+              110.7
+            ],
+            "pcb_dimensions_mm": [
+              105,
+              105
+            ],
+            "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER",
+            "intent_commit": "7bc506b934aa290c7b185883d7bcc99f33d9fb6b"
+          }
         },
         {
           "id": "mt-0275",
@@ -5461,7 +5480,7 @@
           "initial_csv_status": "queued",
           "status": "BLOCKED",
           "product_page": "https://mikrotik.com/product/RBSXTG-5HPacD-SAr2",
-          "research_notes": "Official exact model page located. Inspect connector-bay view and confirm physical differences from other SXT variants before artwork.",
+          "research_notes": "The official XL photos show the closed bay. The equipment declaration covers the SA family and the repair guide open-device image is of the 5HPnD family. These sources do not establish the exact ac SAr2 bay geometry.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/1012_xl.webp",
@@ -5488,25 +5507,30 @@
           "blockers": [
             "Find an open bay photo that identifies RBSXTG-5HPacD-SAr2 and establishes the connector and controls layout."
           ],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/sxt_ac_171035.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/ID003.5_RBSXTG-5HPacD-SA_DOC_260340.pdf",
+            "https://download.discomp.cz/MikroTik/Overvoltage/mikrotik-overvoltage-2016.pdf#page=197"
+          ]
         }
       ],
       "consumed_review_labels": [],
       "review_history": [],
       "blockers": [],
       "production_summary": {
-        "new": 4,
+        "new": 5,
         "migrated": 0,
         "upstream_covered": 0,
         "roadmap_only": 7,
         "active_claims": 0,
         "blocked": 1,
-        "pending_actionable": 1,
-        "checkpoint": "ebfd4ea89317bed98a27a609d183af01bebb786c",
+        "pending_actionable": 0,
+        "checkpoint": "5dec60bf05c88f411d468a4d4c2134f8cdb370e7",
         "verified_duplicate_kit": 2,
         "latest_run": {
           "date": "2026-12-13",
-          "new": 2,
+          "new": 3,
           "migrated": 0,
           "upstream_covered": 0,
           "unresolved_reference_ids": [
@@ -5514,7 +5538,7 @@
           ],
           "roadmap_only": 7,
           "verified_duplicate_kit": 2,
-          "next_candidate": "RB911G-5HPacD"
+          "next_eligible_batch": "03"
         }
       }
     },
@@ -6821,7 +6845,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "ebfd4ea89317bed98a27a609d183af01bebb786c",
+    "last_verified_artwork_head": "5dec60bf05c88f411d468a4d4c2134f8cdb370e7",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -7198,7 +7222,7 @@
       {
         "id": "2026-12-13-b04-rb911g",
         "date": "2026-12-13",
-        "status": "INTENT",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "04",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "ebfd4ea89317bed98a27a609d183af01bebb786c",
@@ -7271,16 +7295,24 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MODEL_PHOTO_AND_CORROBORATING_MANUFACTURER_BROCHURE_COMPARISON",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
-          "live_drawio_import": "PENDING"
+          "live_drawio_import": "PASS_REMOTE_LIBRARY_PALETTE_AND_CANVAS_RENDER"
+        },
+        "intent_commit": "7bc506b934aa290c7b185883d7bcc99f33d9fb6b",
+        "artwork_commit": "5dec60bf05c88f411d468a4d4c2134f8cdb370e7",
+        "verified_path_blobs": {
+          "svg/routerboard/RB911G-5HPacD.svg": "60bf4482d3f602bfa8a9e3543b66d0775b912665",
+          "library/MikroTik-routerboard.xml": "943fb0e0a3eccfaa70b91861c1b3739046146b59",
+          "README.md": "4dec96416db8229af4e69bc11a619601c535e0f0",
+          "CHANGELOG.md": "d69019103386134755667cea55eb1aa14f5cfe5f"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 64,
+      "unique_models": 65,
       "category_libraries": 8,
-      "source_svgs": 70,
+      "source_svgs": 71,
       "indoor_wireless_unique_models": 14,
-      "routerboard_unique_models": 3
+      "routerboard_unique_models": 4
     },
     "batch_selection": {
       "batch": "04",
@@ -7291,11 +7323,20 @@
       "batch_03": {
         "status": "UNRESOLVED_CONNECTOR_BAY",
         "candidate": "RBwAPG-60ad-SA",
-        "recheck": "Manufacturer exact model page and declaration available. FCC exhibits 4416184 and 4416186 and mirror links returned HTTP 403; the official closed and antenna-side views still do not establish the port positions."
+        "recheck": "Manufacturer exact model page and declaration available. FCC exhibits 4416184 and 4416186 and mirror links returned HTTP 403; the official closed and antenna-side views still do not establish the port positions.",
+        "reference_recheck": {
+          "date": "2026-12-13",
+          "source": "https://commons.wikimedia.org/wiki/File:2020-10-05_-_Mikrotik_wAP_60Gx3_AP.jpg",
+          "direct_photo": "https://upload.wikimedia.org/wikipedia/commons/4/4d/2020-10-05_-_Mikrotik_wAP_60Gx3_AP.jpg",
+          "author": "Fabian Horst",
+          "licence": "CC BY-SA 4.0",
+          "native_resolution": "4640 × 6960",
+          "inspection": "Exact RBwAPG-60ad-SA sticker, one RJ45 shell and a clearly visible DC barrel jack. Check socket faces and the bay at the next Batch 03 preflight before artwork."
+        }
       },
       "review_requests": 0,
-      "next_eligible_batch": "04",
-      "batch_04_followup": "RB911G-5HPacD is actionable after corroboration of the shared PCB silkscreen. SXT SA5 ac remains blocked, with seven roadmap-only deferrals."
+      "next_eligible_batch": "03",
+      "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run."
     }
   }
 }
