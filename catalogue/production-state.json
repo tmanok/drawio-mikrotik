@@ -7052,6 +7052,117 @@
           "README.md": "590401cdee0e0717900fc952bb9a50b1a6be168a",
           "CHANGELOG.md": "8e9c436d0725b27ce8c489ee1914938a24499b5d"
         }
+      },
+      {
+        "id": "2026-12-13-b04-rb435g",
+        "date": "2026-12-13",
+        "status": "INTENT",
+        "batch": "04",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "d087bbde071216ec9a2f54f249c585c5c3ededfd",
+        "expected_state_parent": "36e48d5bbd1f0187647a293c056d18c921dc03ca",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "svg/routerboard/RB435G.svg": "567b8dda723610de42c172ad1eedf765ce225707",
+          "library/MikroTik-routerboard.xml": "e5bfbf42e90775509110baee5bf1fea8ebeca94c",
+          "README.md": "ad198fe85a714bd594415c6ad15a91ad8c706bd6",
+          "CHANGELOG.md": "2ad13d2564d99dbf3fe76735bcb9878934f7ea3f"
+        },
+        "models": [
+          {
+            "id": "mt-0220",
+            "model": "RB435G",
+            "official_product_page": "https://mikrotik.com/product/RB435G",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/887_xl.webp",
+                "native_resolution": "739 × 1200",
+                "orientation": "Orthographic component-side photograph",
+                "inspected": true,
+                "source_type": "manufacturer_gallery",
+                "evidence_notes": "Shared PCB silk reads RouterBOARD 435G/UAH. Placement of the six holes, three visible MiniPCI slots, RJ45 banks, dual USB, microSD, DC and DB9 agrees with the dimension drawing."
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/886_xl.webp",
+                "native_resolution": "1920 × 1187",
+                "orientation": "Orthographic underside photograph",
+                "inspected": true,
+                "source_type": "manufacturer_gallery",
+                "evidence_notes": "Product sticker identifies RouterBOARD 435G. The two additional underside MiniPCI slots are outside the component-side projection."
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/RB435G_dim_130508.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/rb435g-ug_130504.pdf"
+            ],
+            "port_count": 8,
+            "ports": [
+              "DC in",
+              "Ethernet 1 / PoE in",
+              "RS-232 DB9",
+              "Ethernet 2",
+              "Ethernet 3",
+              "USB 1",
+              "USB 2",
+              "microSD"
+            ],
+            "width_mm": 107.4,
+            "height_mm": 175,
+            "pcb_dimensions_mm": [
+              105,
+              155
+            ],
+            "anchor_coordinates": [
+              [
+                0.056003,
+                0.930948,
+                0
+              ],
+              [
+                0.255367,
+                0.902719,
+                0
+              ],
+              [
+                0.504572,
+                0.93683,
+                0
+              ],
+              [
+                0.749944,
+                0.902719,
+                0
+              ],
+              [
+                0.914803,
+                0.902719,
+                0
+              ],
+              [
+                0.780615,
+                0.080523,
+                0
+              ],
+              [
+                0.882215,
+                0.080523,
+                0
+              ],
+              [
+                0.138432,
+                0.439278,
+                0
+              ]
+            ],
+            "svg_sha256": "63eba4c14927d931718a647d2eacb5d56a2dda4deef91af8decb40df3d90e046",
+            "qa": "The RB435G product sticker confirms the exact populated model. Used the 105 × 155 mm PCB dimensions shared by MikroTik’s dimension drawing and hardware guide. The product page gives 105 × 154 mm. The 107.4 × 175 mm artwork bounds include connector overhangs, latch clips and a small margin at 40/7 px/mm. The rendered SVG was compared with both XL photos and the dimension drawing. RJ45 contact faces and two underside MiniPCI sockets are outside the component-side elevation. Small PCB traces and passives are schematic detail."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MODEL_PHOTOS_AND_DIMENSION_DRAWING_COMPARISON",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
+          "live_drawio_import": "PENDING"
+        }
       }
     ],
     "production_inventory": {
