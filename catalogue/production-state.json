@@ -7194,6 +7194,85 @@
           "README.md": "ad198fe85a714bd594415c6ad15a91ad8c706bd6",
           "CHANGELOG.md": "2ad13d2564d99dbf3fe76735bcb9878934f7ea3f"
         }
+      },
+      {
+        "id": "2026-12-13-b04-rb911g",
+        "date": "2026-12-13",
+        "status": "INTENT",
+        "batch": "04",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "ebfd4ea89317bed98a27a609d183af01bebb786c",
+        "expected_state_parent": "ef30452526b367a129c56d1e673b53863b5f813a",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "svg/routerboard/RB911G-5HPacD.svg": "60bf4482d3f602bfa8a9e3543b66d0775b912665",
+          "library/MikroTik-routerboard.xml": "943fb0e0a3eccfaa70b91861c1b3739046146b59",
+          "README.md": "4dec96416db8229af4e69bc11a619601c535e0f0",
+          "CHANGELOG.md": "d69019103386134755667cea55eb1aa14f5cfe5f"
+        },
+        "models": [
+          {
+            "id": "mt-0237",
+            "model": "RB911G-5HPacD",
+            "official_product_page": "https://mikrotik.com/product/RB911G-5HPacD",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/980_xl.webp",
+                "native_resolution": "1141 × 1200",
+                "orientation": "bare-board top",
+                "inspected": true,
+                "source_type": "manufacturer_gallery",
+                "evidence_notes": "MikroTik’s product brochure and model-specific repair guide independently identify the one-Ethernet, two-MMCX populated layout as RB911G-5HPacD despite the shared PCB silkscreen. The repair guide distinguishes it from the differently populated RB922UAGS-5HPacD on the previous page."
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb911_ac-140903135014_140914.pdf",
+              "https://files.wifihw.cz/attachstore/StoItem/_3/3671/overvoltage_august_2015.pdf#page=68"
+            ],
+            "port_count": 4,
+            "ports": [
+              "DC in",
+              "Ethernet / PoE in",
+              "MMCX CH0",
+              "MMCX CH1"
+            ],
+            "width_mm": 106.2,
+            "height_mm": 110.7,
+            "pcb_dimensions_mm": [
+              105,
+              105
+            ],
+            "anchor_coordinates": [
+              [
+                0.051551,
+                0.92825,
+                0
+              ],
+              [
+                0.431736,
+                0.923566,
+                0
+              ],
+              [
+                0.274972,
+                0.035946,
+                0
+              ],
+              [
+                0.426799,
+                0.035946,
+                0
+              ]
+            ],
+            "svg_sha256": "d93f6d2a0813e3fab18d59ad1d3ed947d16409526ba22fac643eaa733a75ee21",
+            "qa": "The official product brochure and repair guide independently identify this populated board as RB911G-5HPacD despite the shared RB922GS 5HPac PCB marking. The four mounting holes, two MMCX connectors, populated Gigabit Ethernet and DC jacks, LEDs, heatsinks and unpopulated connector footprints were checked against the rendered component-side view. The 105 × 105 mm PCB uses 40/7 px/mm. The 106.2 × 110.7 mm view includes connector overhang and clearance. RJ45 contacts are outside this projection. Small PCB traces and passives are schematic detail."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MODEL_PHOTO_AND_CORROBORATING_MANUFACTURER_BROCHURE_COMPARISON",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
+          "live_drawio_import": "PENDING"
+        }
       }
     ],
     "production_inventory": {
