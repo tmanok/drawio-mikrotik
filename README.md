@@ -7,7 +7,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- badges:start -->
 <p align="center">
-<img alt="models: 65 done, 119 planned" src="https://img.shields.io/badge/models-65%20done%20%C2%B7%20119%20planned-2b6cb0">
+<img alt="models: 67 done, 119 planned" src="https://img.shields.io/badge/models-67%20done%20%C2%B7%20119%20planned-2b6cb0">
 <a href="LICENSE"><img alt="license: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-4a5568"></a>
 <a href="#support-the-project"><img alt="Support the project" src="https://img.shields.io/badge/support%20the%20project-c2185b?logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -21,7 +21,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 <!-- tiles:start -->
 <p align="center">
 <a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-cloud-core-routers.xml"><img src="docs/tiles/cloud-core-routers.svg" width="32%" alt="Cloud Core Routers: download MikroTik-cloud-core-routers.xml"></a>
-<a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-routers.xml"><img src="docs/tiles/routers.svg" width="32%" alt="Routers: download MikroTik-routers.xml"></a>
+<a href="library/MikroTik-routers.xml"><img src="docs/tiles/routers.svg" width="32%" alt="Routers: download MikroTik-routers.xml"></a>
 <a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-switches.xml"><img src="docs/tiles/switches.svg" width="32%" alt="Switches: download MikroTik-switches.xml"></a>
 </p>
 <p align="center">
@@ -47,7 +47,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 ### draw.io in the browser
 
-**[Open draw.io with the MikroTik libraries](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-60ghz.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-cloud-core-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-indoor-wireless.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-iot.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-lte-5g.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routerboard.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-switches.xml)**: one click, all categories. draw.io keeps them in the sidebar on the next visit (until browser data is cleared).
+**[Open draw.io with the MikroTik libraries](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-60ghz.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-cloud-core-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-indoor-wireless.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-iot.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-lte-5g.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routerboard.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-switches.xml)**: one click, all categories. draw.io keeps them in the sidebar on the next visit (until browser data is cleared).
 
 ### draw.io desktop
 
@@ -64,7 +64,7 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 ## Devices
 
 <!-- devices:start -->
-**65 models** in 8 categories, 119 more planned. Click a category to open its list.
+**67 models** in 8 categories, 119 more planned. Click a category to open its list.
 
 <details>
 <summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 17</summary>
@@ -94,7 +94,7 @@ Planned (3): CCR1036-8G-2S+, CCR1036-12G-4S-EM, CCR1036-8G-2S+EM
 </details>
 
 <details>
-<summary><b>Routers</b> &nbsp;·&nbsp; 21</summary>
+<summary><b>Routers</b> &nbsp;·&nbsp; 22</summary>
 
 | Model | Added |
 |---|---|
@@ -116,6 +116,7 @@ Planned (3): CCR1036-8G-2S+, CCR1036-12G-4S-EM, CCR1036-8G-2S+EM
 | RB5009UG+S+IN | v1.5 |
 | RB5009UPr+S+IN | v1.5 |
 | RB5009UPr+S+OUT (front and inner panel) | v1.5 |
+| RB750G | Unreleased |
 | hEX (RB750Gr3) | v1.5 |
 | hEX S (RB760iGS) | v1.5 |
 | ROSE Data server (RDS2216-2XG-4S+4XS-2XQ, front and rear) | v1.5 |
@@ -125,7 +126,7 @@ Planned (9): RB1000, RB1000U, RB1100AHx4, RB1100AHx4 Dude Edition, hEX lite, hEX
 </details>
 
 <details>
-<summary><b>Indoor Wireless</b> &nbsp;·&nbsp; 14</summary>
+<summary><b>Indoor Wireless</b> &nbsp;·&nbsp; 15</summary>
 
 | Model | Added |
 |---|---|
@@ -136,6 +137,7 @@ Planned (9): RB1000, RB1000U, RB1100AHx4, RB1100AHx4 Dude Edition, hEX lite, hEX
 | RB4011iGS+5HacQ2HnD-IN | v1.5 |
 | hAP lite (RB941-2nD, plus old revision) | v1.5 |
 | RB951-2n | Unreleased |
+| RB951G-2HnD | Unreleased |
 | RB951Ui-2HnD | v1.4.1 or earlier |
 | hAP ac lite (RB952Ui-5ac2nD) | v1.5 |
 | hAP ac (RB962UiGS-5HacT2HnT) | v1.5 |
@@ -251,7 +253,7 @@ docs/tiles/       category tiles for this README
 
 ## License
 
-Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The RB433, RB435G, RB911G-5HPacD, RB951-2n and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence.
+Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence.
 
 - **Using the shapes in your diagrams, documentation and presentations** (commercial work included) is free: no credit is needed on the diagram, and you may recolour or resize the shapes there.
 - **Redistributing the library or the shapes**, changed or not: credit the author with a link to this repository, say what you changed, and keep the same licence.
