@@ -118,3 +118,16 @@ Inspected exact-model XL photo and the manufacturer dimensional drawing. A 105 �
 The RB435G product sticker confirms the exact populated model. Used the 105 × 155 mm PCB dimensions shared by MikroTik’s dimension drawing and hardware guide. The product page gives 105 × 154 mm. The 107.4 × 175 mm artwork bounds include connector overhangs, latch clips and a small margin at 40/7 px/mm. The rendered SVG was compared with both XL photos and the dimension drawing. RJ45 contact faces and two underside MiniPCI sockets are outside the component-side elevation. Small PCB traces and passives are schematic detail.
 
 The official product brochure and repair guide independently identify this populated board as RB911G-5HPacD despite the shared RB922GS 5HPac PCB marking. The four mounting holes, two MMCX connectors, populated Gigabit Ethernet and DC jacks, LEDs, heatsinks and unpopulated connector footprints were checked against the rendered component-side view. The 105 × 105 mm PCB uses 40/7 px/mm. The 106.2 × 110.7 mm view includes connector overhang and clearance. RJ45 contacts are outside this projection. Small PCB traces and passives are schematic detail.
+
+## Batch 05 — December 14, 2026
+
+| Model | Official product page | Inspected manufacturer photo | Production SVG | Connection points | Provenance |
+|---|---|---|---|---:|---|
+| RB750G | [MikroTik](https://mikrotik.com/product/RB750G) | [Oblique port face, 1373 × 1200](https://cdn.mikrotik.com/web-assets/rb_images/1678_xl.webp) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/271cf190d129feefe8f707e48f636f94ab38cc74/svg/routers/RB750G.svg) | 6 | New drawing, Triston Line, CC BY-SA 4.0 |
+| RB951G-2HnD | [MikroTik](https://mikrotik.com/product/RB951G-2HnD) | [Oblique port face, 1271 × 1200](https://cdn.mikrotik.com/web-assets/rb_images/903_xl.webp) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/271cf190d129feefe8f707e48f636f94ab38cc74/svg/indoor-wireless/RB951G-2HnD.svg) | 6 | New drawing, Triston Line, CC BY-SA 4.0 |
+
+Both views were rendered and compared with the exact model XL photos. The six anchors per model are DC in and five Ethernet jacks. [Artwork commit](https://github.com/tmanok/drawio-mikrotik/commit/271cf190d129feefe8f707e48f636f94ab38cc74).
+
+Upstream overlap: [CRS317-1G-16S+RM](https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/switches/CRS317-1G-16S%2BRM.svg), verified in the current upstream SVG tree and [switches category library](https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/library/MikroTik-switches.xml).
+
+Batch 03 reference recheck: [Fabian Horst’s 4640 × 6960 teardown](https://commons.wikimedia.org/wiki/File:2020-10-05_-_Mikrotik_wAP_60Gx3_AP.jpg) (CC BY-SA 4.0) confirms the exact model sticker and the placement of the RJ45 and DC connector bodies. The socket faces and assembled opening are outside the view. The three official XL views again showed the closed bay. This model remains blocked.

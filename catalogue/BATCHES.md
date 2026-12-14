@@ -21,7 +21,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 02 | 9 | 8 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
 | 03 | 19 | 11 | IN_PROGRESS |
 | 04 | 15 | 5 | IN_PROGRESS |
-| 05 | 14 | 0 | PENDING |
+| 05 | 14 | 2 | IN_PROGRESS |
 | 06 | 13 | 0 | PENDING |
 | 07 | 12 | 0 | PENDING |
 | 08 | 14 | 0 | PENDING |
@@ -358,6 +358,8 @@ December 12 checkpoint: [two new Indoor Wireless stencils](https://github.com/tm
 | mt-0353 | SXT SA5 ac | RBSXTG-5HPacD-SAr2 |
 
 ## Batch 05
+
+December 14 checkpoint: [RB750G and RB951G-2HnD](https://github.com/tmanok/drawio-mikrotik/commit/271cf190d129feefe8f707e48f636f94ab38cc74) added in their existing categories. [CRS317-1G-16S+RM](https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/switches/CRS317-1G-16S%2BRM.svg) is upstream-covered. Seven roadmap-only deferrals and four pending models remain in Batch 05. Batch 03 remains unresolved on the wAP 60Gx3 AP port-face evidence. Batch 04 retains its SXT SA5 ac connector-bay blocker.
 
 | ID | Product | Code |
 |---|---|---|

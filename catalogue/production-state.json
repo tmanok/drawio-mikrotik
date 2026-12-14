@@ -13,7 +13,7 @@
     "requires_fresh_check_each_run": true,
     "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
   },
-  "next_batch": "03",
+  "next_batch": "05",
   "batches": {
     "10": {
       "batch_id": "10",
@@ -5544,26 +5544,54 @@
     },
     "05": {
       "batch_id": "05",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0080",
           "product_name": "RB750G",
           "product_code": "RB750G",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB750G",
+          "research_notes": "The orthographic 113 × 28 mm port face was compared to the official XL image and its rectified crop. Checked the blue and gray legend, reset and status indicators, DC jack, five dark RJ45 openings and the latch/contact orientation. The top indicators, lid logo and lid vents are outside the front elevation. Ether1 accepts passive PoE per the official guide.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1678_xl.webp",
+              "native_resolution": "1373 × 1200",
+              "orientation": "Oblique view of port face and lid",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "The orthographic 113 × 28 mm port face was compared to the official XL image and its rectified crop. Checked the blue and gray legend, reset and status indicators, DC jack, five dark RJ45 openings and the latch/contact orientation. The top indicators, lid logo and lid vents are outside the front elevation. Ether1 accepts passive PoE per the official guide."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routers/RB750G.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "af7c798a5eabc1a1818a676b95500ff4dc85ddae",
+            "svg_sha256": "5a8bfc583e38847a6f26a0755d7a8ed096d0963928df2b591f9fe0718101b6c1",
+            "category_library_blob": "ccd7fba80749c3d1bc95c5e6291b8bf74550e0d2"
+          },
+          "library_title": "RB750G",
+          "checkpoint_commit": "271cf190d129feefe8f707e48f636f94ab38cc74",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "library_path": "library/MikroTik-routers.xml",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/rb750GmA_130506.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/rb750g_130555.pdf"
+          ],
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 6,
+            "dimensions_mm": [
+              113,
+              28
+            ],
+            "live_drawio_import": "PASS_REMOTE_LIBRARIES_IMPORTED_AND_BOTH_STENCILS_RENDERED_ON_CANVAS",
+            "intent_commit": "77274ea6d4c70fbddd30d6458164f38701720d54"
+          }
         },
         {
           "id": "mt-0101",
@@ -5582,7 +5610,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "hAP ac3",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0105",
@@ -5601,26 +5637,62 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "hAP ax S",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0120",
           "product_name": "RB951G-2HnD",
           "product_code": "RB951G-2HnD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB951G-2HnD",
+          "research_notes": "The orthographic 113 × 29 mm port face was compared to the official XL image and its rectified crop. Checked the five shielded RJ45 openings, straight contacts, stepped latches, Ether1 PoE legend, front indicators, reset and DC jack. The top indicators and the right-side grille and USB port are outside the front elevation.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/903_xl.webp",
+              "native_resolution": "1271 × 1200",
+              "orientation": "Oblique view of port face and lid",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "The orthographic 113 × 29 mm port face was compared to the official XL image and its rectified crop. Checked the five shielded RJ45 openings, straight contacts, stepped latches, Ether1 PoE legend, front indicators, reset and DC jack. The top indicators and the right-side grille and USB port are outside the front elevation."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/indoor-wireless/RB951G-2HnD.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "cacd5237ee3a1ef02f1b8d6888bdb73aa21f0e61",
+            "svg_sha256": "b7c0e34c8ab77613b656397ac2a371aa4282361acba916ac8e38bcd40cb6573a",
+            "category_library_blob": "cf0640279da625e47443f566ef22d12ce28aa5b8"
+          },
+          "library_title": "RB951G-2HnD",
+          "checkpoint_commit": "271cf190d129feefe8f707e48f636f94ab38cc74",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "library_path": "library/MikroTik-indoor-wireless.xml",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/RB951G-2HnD_171017.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/ID002.2_RB951G_2HnD_DOC_220703.pdf"
+          ],
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 6,
+            "dimensions_mm": [
+              113,
+              29
+            ],
+            "live_drawio_import": "PASS_REMOTE_LIBRARIES_IMPORTED_AND_BOTH_STENCILS_RENDERED_ON_CANVAS",
+            "intent_commit": "77274ea6d4c70fbddd30d6458164f38701720d54"
+          }
         },
         {
           "id": "mt-0140",
@@ -5639,7 +5711,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "wAP LR2 kit",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0180",
@@ -5677,7 +5757,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "L11UG-5HaxD",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0205",
@@ -5715,26 +5803,41 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "CRS310-1G-5S-4S+IN",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0262",
           "product_name": "CRS317-1G-16S+RM",
           "product_code": "CRS317-1G-16S+RM",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/crs317_1g_16s_rm",
+          "research_notes": "Exact service code is present in the live upstream dev SVG tree and decoded switches category library.",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_APPLICABLE_UPSTREAM",
+          "visual_qa": "NOT_APPLICABLE_UPSTREAM",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "CRS317-1G-16S+RM",
+          "production": {
+            "status": "UPSTREAM_COVERED",
+            "model": "CRS317-1G-16S+RM",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "svg": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/switches/CRS317-1G-16S%2BRM.svg",
+            "library": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/library/MikroTik-switches.xml"
+          }
         },
         {
           "id": "mt-0271",
@@ -5753,7 +5856,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "CRS354-48P-4S+2Q+RM",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0281",
@@ -5772,7 +5883,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "CSS318-16G-2S+IN",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0342",
@@ -5815,7 +5934,25 @@
       ],
       "consumed_review_labels": [],
       "review_history": [],
-      "blockers": []
+      "blockers": [],
+      "production_summary": {
+        "new": 2,
+        "migrated": 0,
+        "upstream_covered": 1,
+        "roadmap_only": 7,
+        "active_claims": 0,
+        "blocked": 0,
+        "pending_actionable": 4,
+        "checkpoint": "271cf190d129feefe8f707e48f636f94ab38cc74",
+        "latest_run": {
+          "date": "2026-12-14",
+          "new": 2,
+          "migrated": 0,
+          "upstream_covered": 1,
+          "roadmap_only": 7,
+          "next_eligible_batch": "05"
+        }
+      }
     },
     "06": {
       "batch_id": "06",
@@ -6845,7 +6982,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "5dec60bf05c88f411d468a4d4c2134f8cdb370e7",
+    "last_verified_artwork_head": "271cf190d129feefe8f707e48f636f94ab38cc74",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -7309,7 +7446,7 @@
       {
         "id": "2026-12-14-b05-rb750g-rb951g",
         "date": "2026-12-14",
-        "status": "INTENT_RECORDED",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "05",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "5dec60bf05c88f411d468a4d4c2134f8cdb370e7",
@@ -7456,19 +7593,30 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MANUFACTURER_XL_PHOTO_COMPARISON",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
-          "live_drawio_import": "PENDING_OR_UNAVAILABLE"
+          "live_drawio_import": "PASS_REMOTE_LIBRARIES_IMPORTED_AND_BOTH_STENCILS_RENDERED_ON_CANVAS"
+        },
+        "intent_commit": "77274ea6d4c70fbddd30d6458164f38701720d54",
+        "artwork_commit": "271cf190d129feefe8f707e48f636f94ab38cc74",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "f0bd7a8ab6c23f3ac6cfec74e61f433e29ff8cb1",
+          "README.md": "24edb3b3a9868fd8b9a20a9c3deab5c63e46fa5a",
+          "library/MikroTik-indoor-wireless.xml": "cf0640279da625e47443f566ef22d12ce28aa5b8",
+          "library/MikroTik-routers.xml": "ccd7fba80749c3d1bc95c5e6291b8bf74550e0d2",
+          "svg/indoor-wireless/RB951G-2HnD.svg": "cacd5237ee3a1ef02f1b8d6888bdb73aa21f0e61",
+          "svg/routers/RB750G.svg": "af7c798a5eabc1a1818a676b95500ff4dc85ddae"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 65,
+      "unique_models": 67,
       "category_libraries": 8,
-      "source_svgs": 71,
-      "indoor_wireless_unique_models": 14,
-      "routerboard_unique_models": 4
+      "source_svgs": 73,
+      "indoor_wireless_unique_models": 15,
+      "routerboard_unique_models": 4,
+      "routers_unique_models": 22
     },
     "batch_selection": {
-      "batch": "04",
+      "batch": "05",
       "earlier_legacy_batches": [
         "01",
         "02"
@@ -7485,10 +7633,11 @@
           "licence": "CC BY-SA 4.0",
           "native_resolution": "4640 × 6960",
           "inspection": "Exact RBwAPG-60ad-SA sticker, one RJ45 shell and a clearly visible DC barrel jack. Check socket faces and the bay at the next Batch 03 preflight before artwork."
-        }
+        },
+        "2026-12-14_recheck": "Reviewed the three exact-model manufacturer XL views and 4640 × 6960 teardown. The teardown confirms the RBwAPG-60ad-SA label, the RJ45 metal shell and the DC barrel jack. It does not show the socket faces or the assembled bay, so it cannot establish latch orientation, contacts or the bay opening. Direct FCC downloads again returned HTTP 403. Eleven archived Batch 03 drawings retain their legacy status."
       },
       "review_requests": 0,
-      "next_eligible_batch": "03",
+      "next_eligible_batch": "05",
       "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run."
     }
   }
