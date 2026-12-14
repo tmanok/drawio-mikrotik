@@ -131,3 +131,17 @@ Both views were rendered and compared with the exact model XL photos. The six an
 Upstream overlap: [CRS317-1G-16S+RM](https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/switches/CRS317-1G-16S%2BRM.svg), verified in the current upstream SVG tree and [switches category library](https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/library/MikroTik-switches.xml).
 
 Batch 03 reference recheck: [Fabian Horst’s 4640 × 6960 teardown](https://commons.wikimedia.org/wiki/File:2020-10-05_-_Mikrotik_wAP_60Gx3_AP.jpg) (CC BY-SA 4.0) confirms the exact model sticker and the placement of the RJ45 and DC connector bodies. The socket faces and assembled opening are outside the view. The three official XL views again showed the closed bay. This model remains blocked.
+
+| Model | Official product page | Inspected references | Production SVG | Connection points | Provenance |
+|---|---|---|---|---:|---|
+| RB411AH | [MikroTik](https://mikrotik.com/product/RB411AH) | [Component-side XL, 1087 × 1200](https://cdn.mikrotik.com/web-assets/rb_images/645_xl.webp), [exact-model brochure](https://cdn.mikrotik.com/web-assets/product_files/rb411ahbrochure_130505.pdf) | [SVG](https://github.com/tmanok/drawio-mikrotik/blob/eb87322d1bb8a7823ad429e342f14eeec99412b9/svg/routerboard/RB411AH.svg) | 4 | New drawing, Triston Line, CC BY-SA 4.0 |
+
+MikroTik’s model-specific RB411AH brochure uses the exact same populated-board photograph, corroborating the shared 411/411R silkscreen and the AR7161 CPU. Compared the rendered component-side SVG against both references. Four mounting holes, the DC connector, Ethernet shield, DB9 shell, MiniPCI socket, reset and major component layout match the inspected projection. The 105 × 105 mm PCB is scaled at 40/7 px/mm, with connector overhang and margins in the 107.53 × 120.18 mm view. The socket faces are outside this projection. Minor traces and passives are representative.
+
+Live draw.io QA rendered this stencil on the canvas after loading the verified remote RouterBOARD library.
+
+Batch 05 research dispositions
+
+- [SXT LTE6 kit](https://mikrotik.com/product/sxt_lte6_kit) is the same exterior as [SXT R](https://mikrotik.com/product/sxt_r). The manufacturer’s [front](https://cdn.mikrotik.com/web-assets/rb_images/1884_xl.webp) and [rear](https://cdn.mikrotik.com/web-assets/rb_images/1885_xl.webp) XL exports are byte-identical to the corresponding SXT R photos. The kit adds an internal modem. [Legacy SXT R SVG](https://github.com/tmanok/drawio-mikrotik/blob/33911f8998fab7357edaf31eb231c58148f81f9d/vector-sources/RBSXTR.svg) still needs migration.
+- [SXT 5](https://mikrotik.com/product/RBSXT5HPnDr2) has one Fast Ethernet port. The [installed XL view](https://cdn.mikrotik.com/web-assets/rb_images/1018_xl.webp) shows the cable and closed door, with socket and controls obscured.
+- [SXTsq 5 ax](https://mikrotik.com/product/sxtsq_5ax) has one Gigabit PoE input. The [rear XL view](https://cdn.mikrotik.com/web-assets/rb_images/2449_xl.webp) and [manual](https://manual.mikrotik.com/hardware/sxtsq-5axd/) do not show the exact open connector bay. The US FCC exhibit is a research lead.

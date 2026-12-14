@@ -13,7 +13,7 @@
     "requires_fresh_check_each_run": true,
     "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
   },
-  "next_batch": "05",
+  "next_batch": "06",
   "batches": {
     "10": {
       "batch_id": "10",
@@ -5726,19 +5726,50 @@
           "product_name": "SXT LTE6 kit",
           "product_code": "RBSXTR&R11e-LTE6",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/sxt_lte6_kit",
+          "research_notes": "For an exterior stencil, the LTE6 kit is the same 140 × 140 × 103 mm SXT R chassis with the same two Fast Ethernet ports, Ether1 PoE input, Ether2 PoE output and two MicroSIM slots. The respective official front and rear XL images are byte-identical. The kit adds the internal R11e-LTE6 modem. The base drawing is legacy and still needs migration.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1884_xl.webp",
+              "native_resolution": "1443 × 1200",
+              "orientation": "Front oblique",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Byte-identical to SXT R 1878_xl.webp."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1885_xl.webp",
+              "native_resolution": "1419 × 1200",
+              "orientation": "Rear oblique, door closed",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Byte-identical to SXT R 1879_xl.webp."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL",
+          "visual_qa": "NOT_APPLICABLE_DUPLICATE_KIT",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBSXTR",
+          "research_source_links": [
+            "https://mikrotik.com/product/sxt_r",
+            "https://cdn.mikrotik.com/web-assets/product_files/SXT_LTE_kit_220155.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/SXTLTE6_200836.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/ID095_RBSXTRR11e-LTE6_DOC_210945.pdf"
+          ],
+          "production": {
+            "status": "VERIFIED_DUPLICATE_KIT",
+            "canonical_target": "RBSXTR",
+            "canonical_batch": "03",
+            "canonical_device_id": "mt-0184",
+            "canonical_legacy_svg": "https://github.com/tmanok/drawio-mikrotik/blob/33911f8998fab7357edaf31eb231c58148f81f9d/vector-sources/RBSXTR.svg",
+            "canonical_production_status": "LEGACY_REVIEW_REQUIRED"
+          }
         },
         {
           "id": "mt-0201",
@@ -5772,19 +5803,51 @@
           "product_name": "RB411AH",
           "product_code": "RB411AH",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB411AH",
+          "research_notes": "MikroTik’s model-specific RB411AH brochure uses the exact same populated-board photograph, corroborating the shared 411/411R silkscreen and the AR7161 CPU. Compared the rendered component-side SVG against both references. Four mounting holes, the DC connector, Ethernet shield, DB9 shell, MiniPCI socket, reset and major component layout match the inspected projection. The 105 × 105 mm PCB is scaled at 40/7 px/mm, with connector overhang and margins in the 107.53 × 120.18 mm view. The socket faces are outside this projection. Minor traces and passives are representative.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/645_xl.webp",
+              "native_resolution": "1087 × 1200",
+              "orientation": "Orthographic populated component-side board",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "MikroTik’s model-specific RB411AH brochure uses the exact same populated-board photograph, corroborating the shared 411/411R silkscreen and the AR7161 CPU. Compared the rendered component-side SVG against both references. Four mounting holes, the DC connector, Ethernet shield, DB9 shell, MiniPCI socket, reset and major component layout match the inspected projection. The 105 × 105 mm PCB is scaled at 40/7 px/mm, with connector overhang and margins in the 107.53 × 120.18 mm view. The socket faces are outside this projection. Minor traces and passives are representative."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_CORROBORATED_BY_MODEL_BROCHURE",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routerboard/RB411AH.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "f1289249bc5ff6d076a95cf6e0b7df0554f56761",
+            "svg_sha256": "6692b950874812c9bfc302b5f3334dfb7ba761c627cf11a555848ebf58cab7d6",
+            "category_library_blob": "09b29a5e5f5fa98893ade0412856d512227bd427"
+          },
+          "library_title": "RB411AH",
+          "checkpoint_commit": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "library_path": "library/MikroTik-routerboard.xml",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/rb411ahbrochure_130505.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/rb411ugA_130511.pdf"
+          ],
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 4,
+            "dimensions_mm": [
+              107.53,
+              120.18
+            ],
+            "pcb_dimensions_mm": [
+              105,
+              105
+            ],
+            "live_drawio_import": "PASS_REMOTE_LIBRARY_IMPORTED_AND_STENCIL_RENDERED_ON_CANVAS",
+            "intent_commit": "d77469063ecd6ef27644f4a6f3b67cb9f63e4022"
+          }
         },
         {
           "id": "mt-0259",
@@ -5898,60 +5961,140 @@
           "product_name": "SXT 5",
           "product_code": "RBSXT5HPnDr2",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RBSXT5HPnDr2",
+          "research_notes": "The official brochure distinguishes SXT 5 RBSXT5HPnDr2 from Lite5 RBSXT5nDr2 and specifies one Fast Ethernet port. The four gallery views show the mounted unit, the radome and the packaging. The exact RJ45 face, latch direction and control layout are unverified. The SXT series guide describes access but does not illustrate the exact port panel.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1018_xl.webp",
+              "native_resolution": "988 × 1200",
+              "orientation": "Rear installed, cable attached",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Cable exits under the cover. Socket and controls are hidden."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/768_xl.webp",
+              "native_resolution": "1176 × 1200",
+              "orientation": "Front oblique",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Radome and mounting geometry with the bay closed."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/769_xl.webp",
+              "native_resolution": "1422 × 1200",
+              "orientation": "Box exterior",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "No connector view."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/770_xl.webp",
+              "native_resolution": "1707 × 1200",
+              "orientation": "In packing tray",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "No connector view."
+            }
+          ],
+          "photo_inspection": "OFFICIAL_XL_NO_EXACT_CONNECTOR_BAY",
+          "visual_qa": "NOT_RUN",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Find a clear exact-model RBSXT5HPnDr2 open bay showing the single RJ45 and controls."
+          ],
+          "alias_target": null,
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/sxt_5-150206095417_150217.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/SXT-series-wg-w_190504.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/1053UC17_GRANT_170626.pdf",
+            "https://fccid.io/TV7SXTG-5HPND"
+          ]
         },
         {
           "id": "mt-0355",
           "product_name": "SXTsq 5 ax",
           "product_code": "SXTsq-5axD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/sxtsq_5ax",
+          "research_notes": "The manufacturer specifies 129 × 129 × 34 mm and one Gigabit Ethernet passive PoE input. Both front XL views and the oblique rear XL were inspected. The exact-model manual confirms the port and reset but shows the closed bay or generic mounting views. FCC exhibit 8057669 spans multiple US models, and the two PDF mirrors returned HTTP 403.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2448_xl.webp",
+              "native_resolution": "872 × 1200",
+              "orientation": "Front oblique",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Embossed face and dark enclosure seam."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2449_xl.webp",
+              "native_resolution": "918 × 1200",
+              "orientation": "Rear oblique, door closed",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Mounting channels visible, with Ethernet connector hidden."
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2450_xl.webp",
+              "native_resolution": "951 × 1200",
+              "orientation": "Opposite front oblique",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Enclosure edge visible, with no connector view."
+            }
+          ],
+          "photo_inspection": "OFFICIAL_XL_NO_EXACT_CONNECTOR_BAY",
+          "visual_qa": "NOT_RUN",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Find a model-identifiable SXTsq-5axD open-port image showing the single RJ45, latch and reset/LED arrangement."
+          ],
+          "alias_target": null,
+          "research_source_links": [
+            "https://manual.mikrotik.com/hardware/sxtsq-5axd/",
+            "https://cdn.mikrotik.com/web-assets/product_files/SXTsq5ax_250409.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/QG_SXTsq-5axD_250447.pdf",
+            "https://fccid.io/TV7SXTS5AX/Internal-Photos/Internal-Photos-8057669"
+          ]
         }
       ],
       "consumed_review_labels": [],
       "review_history": [],
       "blockers": [],
       "production_summary": {
-        "new": 2,
+        "new": 3,
         "migrated": 0,
         "upstream_covered": 1,
         "roadmap_only": 7,
         "active_claims": 0,
-        "blocked": 0,
-        "pending_actionable": 4,
-        "checkpoint": "271cf190d129feefe8f707e48f636f94ab38cc74",
+        "blocked": 2,
+        "pending_actionable": 0,
+        "checkpoint": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
         "latest_run": {
           "date": "2026-12-14",
-          "new": 2,
+          "new": 3,
           "migrated": 0,
           "upstream_covered": 1,
           "roadmap_only": 7,
-          "next_eligible_batch": "05"
-        }
+          "next_eligible_batch": "06",
+          "unresolved_reference_ids": [
+            "mt-0342",
+            "mt-0355"
+          ],
+          "verified_duplicate_kit": 1
+        },
+        "verified_duplicate_kit": 1
       }
     },
     "06": {
@@ -6982,7 +7125,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "271cf190d129feefe8f707e48f636f94ab38cc74",
+    "last_verified_artwork_head": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -7609,7 +7752,7 @@
       {
         "id": "2026-12-14-b05-rb411ah",
         "date": "2026-12-14",
-        "status": "INTENT_RECORDED",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "05",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "271cf190d129feefe8f707e48f636f94ab38cc74",
@@ -7682,16 +7825,24 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MODEL_MANUFACTURER_PHOTO_AND_BROCHURE_COMPARISON",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
-          "live_drawio_import": "PENDING_OR_UNAVAILABLE"
+          "live_drawio_import": "PASS_REMOTE_LIBRARY_IMPORTED_AND_STENCIL_RENDERED_ON_CANVAS"
+        },
+        "intent_commit": "d77469063ecd6ef27644f4a6f3b67cb9f63e4022",
+        "artwork_commit": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "5ddfd435f98776a62092bc4e895fde67980be470",
+          "README.md": "aee80a4efaedee5ac57082f228b5dfc2fdaee4bf",
+          "library/MikroTik-routerboard.xml": "09b29a5e5f5fa98893ade0412856d512227bd427",
+          "svg/routerboard/RB411AH.svg": "f1289249bc5ff6d076a95cf6e0b7df0554f56761"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 67,
+      "unique_models": 68,
       "category_libraries": 8,
-      "source_svgs": 73,
+      "source_svgs": 74,
       "indoor_wireless_unique_models": 15,
-      "routerboard_unique_models": 4,
+      "routerboard_unique_models": 5,
       "routers_unique_models": 22
     },
     "batch_selection": {
@@ -7716,8 +7867,9 @@
         "2026-12-14_recheck": "Reviewed the three exact-model manufacturer XL views and 4640 × 6960 teardown. The teardown confirms the RBwAPG-60ad-SA label, the RJ45 metal shell and the DC barrel jack. It does not show the socket faces or the assembled bay, so it cannot establish latch orientation, contacts or the bay opening. Direct FCC downloads again returned HTTP 403. Eleven archived Batch 03 drawings retain their legacy status."
       },
       "review_requests": 0,
-      "next_eligible_batch": "05",
-      "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run."
+      "next_eligible_batch": "06",
+      "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run.",
+      "batch_05_followup": "Two exact open connector-bay reference blockers and seven roadmap-only deferrals. Recheck under live upstream. Batch 06 is the next eligible production batch if these remain unresolved."
     }
   }
 }

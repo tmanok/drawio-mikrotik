@@ -21,7 +21,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 02 | 9 | 8 | COMPLETE_AWAITING_OPTIONAL_REVIEW |
 | 03 | 19 | 11 | IN_PROGRESS |
 | 04 | 15 | 5 | IN_PROGRESS |
-| 05 | 14 | 2 | IN_PROGRESS |
+| 05 | 14 | 3 | IN_PROGRESS |
 | 06 | 13 | 0 | PENDING |
 | 07 | 12 | 0 | PENDING |
 | 08 | 14 | 0 | PENDING |
@@ -359,7 +359,7 @@ December 12 checkpoint: [two new Indoor Wireless stencils](https://github.com/tm
 
 ## Batch 05
 
-December 14 checkpoint: [RB750G and RB951G-2HnD](https://github.com/tmanok/drawio-mikrotik/commit/271cf190d129feefe8f707e48f636f94ab38cc74) added in their existing categories. [CRS317-1G-16S+RM](https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/switches/CRS317-1G-16S%2BRM.svg) is upstream-covered. Seven roadmap-only deferrals and four pending models remain in Batch 05. Batch 03 remains unresolved on the wAP 60Gx3 AP port-face evidence. Batch 04 retains its SXT SA5 ac connector-bay blocker.
+December 14 checkpoint: [RB750G and RB951G-2HnD](https://github.com/tmanok/drawio-mikrotik/commit/271cf190d129feefe8f707e48f636f94ab38cc74) added in their existing categories. [CRS317-1G-16S+RM](https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/switches/CRS317-1G-16S%2BRM.svg) is upstream-covered. [RB411AH](https://github.com/tmanok/drawio-mikrotik/commit/eb87322d1bb8a7823ad429e342f14eeec99412b9) was added to RouterBOARD. SXT LTE6 kit is a verified exterior match to the archived SXT R base. SXT 5 and SXTsq 5 ax remain blocked on exact open connector-bay references. Seven roadmap-only deferrals remain. Batch 06 is next unless an earlier blocker clears. Batch 03 remains unresolved on the wAP 60Gx3 AP port-face evidence. Batch 04 retains its SXT SA5 ac connector-bay blocker.
 
 | ID | Product | Code |
 |---|---|---|

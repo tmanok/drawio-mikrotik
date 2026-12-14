@@ -448,12 +448,13 @@
     "date": "2026-12-14",
     "batch": "05",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "271cf190d129feefe8f707e48f636f94ab38cc74",
+    "production_commit": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
       "svg/routers/RB750G.svg",
-      "svg/indoor-wireless/RB951G-2HnD.svg"
+      "svg/indoor-wireless/RB951G-2HnD.svg",
+      "svg/routerboard/RB411AH.svg"
     ],
     "upstream_covered_in_selected_batch": [
       "CRS317-1G-16S+RM"
@@ -474,6 +475,22 @@
       ],
       "upstream_covered_in_selected_batch": [],
       "history_note": "Catalogue-wide archive entries retain their prior dispositions. The two new Batch 04 product codes were absent from the upstream, prior production and archive SVG inventories."
+    },
+    {
+      "date": "2026-12-14",
+      "batch": "05",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "271cf190d129feefe8f707e48f636f94ab38cc74",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/routers/RB750G.svg",
+        "svg/indoor-wireless/RB951G-2HnD.svg"
+      ],
+      "upstream_covered_in_selected_batch": [
+        "CRS317-1G-16S+RM"
+      ],
+      "history_note": "No legacy migration. Archive source and asset status records retained."
     }
   ]
 }
