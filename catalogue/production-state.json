@@ -7605,6 +7605,85 @@
           "svg/indoor-wireless/RB951G-2HnD.svg": "cacd5237ee3a1ef02f1b8d6888bdb73aa21f0e61",
           "svg/routers/RB750G.svg": "af7c798a5eabc1a1818a676b95500ff4dc85ddae"
         }
+      },
+      {
+        "id": "2026-12-14-b05-rb411ah",
+        "date": "2026-12-14",
+        "status": "INTENT_RECORDED",
+        "batch": "05",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "271cf190d129feefe8f707e48f636f94ab38cc74",
+        "expected_state_parent": "403ef3c8eb47730750d04ea8c3794843fe5a2463",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "CHANGELOG.md": "5ddfd435f98776a62092bc4e895fde67980be470",
+          "README.md": "aee80a4efaedee5ac57082f228b5dfc2fdaee4bf",
+          "library/MikroTik-routerboard.xml": "09b29a5e5f5fa98893ade0412856d512227bd427",
+          "svg/routerboard/RB411AH.svg": "f1289249bc5ff6d076a95cf6e0b7df0554f56761"
+        },
+        "models": [
+          {
+            "id": "mt-0205",
+            "model": "RB411AH",
+            "official_product_page": "https://mikrotik.com/product/RB411AH",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/645_xl.webp",
+                "native_resolution": "1087 × 1200",
+                "orientation": "Orthographic populated component-side board",
+                "inspected": true,
+                "source_type": "manufacturer_gallery",
+                "evidence_notes": "MikroTik’s model-specific RB411AH brochure uses the exact same populated-board photograph, corroborating the shared 411/411R silkscreen and the AR7161 CPU. Compared the rendered component-side SVG against both references. Four mounting holes, the DC connector, Ethernet shield, DB9 shell, MiniPCI socket, reset and major component layout match the inspected projection. The 105 × 105 mm PCB is scaled at 40/7 px/mm, with connector overhang and margins in the 107.53 × 120.18 mm view. The socket faces are outside this projection. Minor traces and passives are representative."
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb411ahbrochure_130505.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/rb411ugA_130511.pdf"
+            ],
+            "port_count": 4,
+            "ports": [
+              "DC in",
+              "Ethernet / PoE in",
+              "DB9 serial console",
+              "MiniPCI"
+            ],
+            "width_mm": 107.53,
+            "height_mm": 120.18,
+            "pcb_dimensions_mm": [
+              105,
+              105
+            ],
+            "anchor_coordinates": [
+              [
+                0.063529,
+                0.923158,
+                0
+              ],
+              [
+                0.252941,
+                0.922105,
+                0
+              ],
+              [
+                0.497647,
+                0.957895,
+                0
+              ],
+              [
+                0.609412,
+                0.371579,
+                0
+              ]
+            ],
+            "svg_sha256": "6692b950874812c9bfc302b5f3334dfb7ba761c627cf11a555848ebf58cab7d6",
+            "qa": "MikroTik’s model-specific RB411AH brochure uses the exact same populated-board photograph, corroborating the shared 411/411R silkscreen and the AR7161 CPU. Compared the rendered component-side SVG against both references. Four mounting holes, the DC connector, Ethernet shield, DB9 shell, MiniPCI socket, reset and major component layout match the inspected projection. The 105 × 105 mm PCB is scaled at 40/7 px/mm, with connector overhang and margins in the 107.53 × 120.18 mm view. The socket faces are outside this projection. Minor traces and passives are representative."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MODEL_MANUFACTURER_PHOTO_AND_BROCHURE_COMPARISON",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
+          "live_drawio_import": "PENDING_OR_UNAVAILABLE"
+        }
       }
     ],
     "production_inventory": {
