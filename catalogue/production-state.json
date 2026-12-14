@@ -7305,6 +7305,159 @@
           "README.md": "4dec96416db8229af4e69bc11a619601c535e0f0",
           "CHANGELOG.md": "d69019103386134755667cea55eb1aa14f5cfe5f"
         }
+      },
+      {
+        "id": "2026-12-14-b05-rb750g-rb951g",
+        "date": "2026-12-14",
+        "status": "INTENT_RECORDED",
+        "batch": "05",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "5dec60bf05c88f411d468a4d4c2134f8cdb370e7",
+        "expected_state_parent": "d516261392bcd53d85bb62c472a425e3c4d4f943",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "CHANGELOG.md": "f0bd7a8ab6c23f3ac6cfec74e61f433e29ff8cb1",
+          "README.md": "24edb3b3a9868fd8b9a20a9c3deab5c63e46fa5a",
+          "library/MikroTik-indoor-wireless.xml": "cf0640279da625e47443f566ef22d12ce28aa5b8",
+          "library/MikroTik-routers.xml": "ccd7fba80749c3d1bc95c5e6291b8bf74550e0d2",
+          "svg/indoor-wireless/RB951G-2HnD.svg": "cacd5237ee3a1ef02f1b8d6888bdb73aa21f0e61",
+          "svg/routers/RB750G.svg": "af7c798a5eabc1a1818a676b95500ff4dc85ddae"
+        },
+        "models": [
+          {
+            "id": "mt-0080",
+            "model": "RB750G",
+            "official_product_page": "https://mikrotik.com/product/RB750G",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1678_xl.webp",
+                "native_resolution": "1373 × 1200",
+                "orientation": "Oblique view of port face and lid",
+                "inspected": true,
+                "source_type": "manufacturer_gallery",
+                "evidence_notes": "The orthographic 113 × 28 mm port face was compared to the official XL image and its rectified crop. Checked the blue and gray legend, reset and status indicators, DC jack, five dark RJ45 openings and the latch/contact orientation. The top indicators, lid logo and lid vents are outside the front elevation. Ether1 accepts passive PoE per the official guide."
+              }
+            ],
+            "port_count": 6,
+            "ports": [
+              "DC in",
+              "Ether1 / PoE in",
+              "Ether2",
+              "Ether3",
+              "Ether4",
+              "Ether5"
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb750GmA_130506.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/rb750g_130555.pdf"
+            ],
+            "width_mm": 113,
+            "height_mm": 28,
+            "anchor_coordinates": [
+              [
+                0.084956,
+                0.471429,
+                0
+              ],
+              [
+                0.361726,
+                0.491071,
+                0
+              ],
+              [
+                0.488274,
+                0.491071,
+                0
+              ],
+              [
+                0.614823,
+                0.491071,
+                0
+              ],
+              [
+                0.741372,
+                0.491071,
+                0
+              ],
+              [
+                0.86792,
+                0.491071,
+                0
+              ]
+            ],
+            "svg_sha256": "5a8bfc583e38847a6f26a0755d7a8ed096d0963928df2b591f9fe0718101b6c1",
+            "qa": "The orthographic 113 × 28 mm port face was compared to the official XL image and its rectified crop. Checked the blue and gray legend, reset and status indicators, DC jack, five dark RJ45 openings and the latch/contact orientation. The top indicators, lid logo and lid vents are outside the front elevation. Ether1 accepts passive PoE per the official guide."
+          },
+          {
+            "id": "mt-0120",
+            "model": "RB951G-2HnD",
+            "official_product_page": "https://mikrotik.com/product/RB951G-2HnD",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/903_xl.webp",
+                "native_resolution": "1271 × 1200",
+                "orientation": "Oblique view of port face and lid",
+                "inspected": true,
+                "source_type": "manufacturer_gallery",
+                "evidence_notes": "The orthographic 113 × 29 mm port face was compared to the official XL image and its rectified crop. Checked the five shielded RJ45 openings, straight contacts, stepped latches, Ether1 PoE legend, front indicators, reset and DC jack. The top indicators and the right-side grille and USB port are outside the front elevation."
+              }
+            ],
+            "port_count": 6,
+            "ports": [
+              "DC in",
+              "Ether1 / PoE in",
+              "Ether2",
+              "Ether3",
+              "Ether4",
+              "Ether5"
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/RB951G-2HnD_171017.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/ID002.2_RB951G_2HnD_DOC_220703.pdf"
+            ],
+            "width_mm": 113,
+            "height_mm": 29,
+            "anchor_coordinates": [
+              [
+                0.10708,
+                0.455172,
+                0
+              ],
+              [
+                0.409513,
+                0.518966,
+                0
+              ],
+              [
+                0.528097,
+                0.518966,
+                0
+              ],
+              [
+                0.646681,
+                0.518966,
+                0
+              ],
+              [
+                0.765265,
+                0.518966,
+                0
+              ],
+              [
+                0.88385,
+                0.518966,
+                0
+              ]
+            ],
+            "svg_sha256": "b7c0e34c8ab77613b656397ac2a371aa4282361acba916ac8e38bcd40cb6573a",
+            "qa": "The orthographic 113 × 29 mm port face was compared to the official XL image and its rectified crop. Checked the five shielded RJ45 openings, straight contacts, stepped latches, Ether1 PoE legend, front indicators, reset and DC jack. The top indicators and the right-side grille and USB port are outside the front elevation."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MANUFACTURER_XL_PHOTO_COMPARISON",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
+          "live_drawio_import": "PENDING_OR_UNAVAILABLE"
+        }
       }
     ],
     "production_inventory": {
