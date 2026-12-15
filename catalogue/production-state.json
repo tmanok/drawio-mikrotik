@@ -8103,6 +8103,111 @@
           "library/MikroTik-routerboard.xml": "acb12e9e8f323c3bbd326918330e850ae6b631be",
           "svg/routerboard/RBCRD.svg": "6e2c92d902777b9a419220b13246cf367a6e235d"
         }
+      },
+      {
+        "id": "2026-12-15-b06-ltap-4g",
+        "date": "2026-12-15",
+        "status": "PENDING_ARTWORK",
+        "batch": "06",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
+        "expected_state_parent": "b4376b6e9150f834483a596d8a3faf158fdbd59a",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "CHANGELOG.md": "deb5b8f237c0baec1902f22ae907f386699c9d9c",
+          "README.md": "7ca02ddc03cf48f3383b93ba5ceedce0286ab853",
+          "library/MikroTik-lte-5g.xml": "658d0d224abfe8c211ae7c1c6950390fabcdb471",
+          "svg/lte-5g/RBLtAP-2HnD&R11e-4G.svg": "908e28c394c17e65b39037c66d1ec9031eb3e56a"
+        },
+        "models": [
+          {
+            "id": "mt-0166",
+            "model": "RBLtAP-2HnD&R11e-4G",
+            "official_product_page": "https://mikrotik.com/product/ltap_4g_kit",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1810_xl.webp",
+                "native_resolution": "1920 × 1140",
+                "orientation": "Oblique toward the open connector bay",
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/LtAP_210356.pdf",
+              "https://mikrotik.com/product/ltap_lr8_lte_kit",
+              "https://cdn.mikrotik.com/web-assets/rb_images/2026_xl.webp"
+            ],
+            "port_count": 9,
+            "ports": [
+              "DC jack",
+              "AUX power",
+              "USB Type-A",
+              "Gigabit Ethernet / PoE in",
+              "DB9 serial console",
+              "SIM 1",
+              "SIM 2",
+              "SIM 3",
+              "GPS antenna"
+            ],
+            "width_mm": 170,
+            "height_mm": 40,
+            "anchor_coordinates": [
+              [
+                0.197353,
+                0.53375,
+                0
+              ],
+              [
+                0.253824,
+                0.5475,
+                0
+              ],
+              [
+                0.311176,
+                0.51125,
+                0
+              ],
+              [
+                0.404706,
+                0.545,
+                0
+              ],
+              [
+                0.558235,
+                0.585,
+                0
+              ],
+              [
+                0.688235,
+                0.575,
+                0
+              ],
+              [
+                0.688235,
+                0.6525,
+                0
+              ],
+              [
+                0.688235,
+                0.73,
+                0
+              ],
+              [
+                0.812647,
+                0.63625,
+                0
+              ]
+            ],
+            "svg_sha256": "58ad8092351a719176a9138367e7ed030574c57e16b4b272f4910f4eec52041d",
+            "qa": "Compared the rendered orthographic open-bay elevation to the exact 1920 × 1140 manufacturer view and model-specific dimensions, 170 × 162 × 40 mm. Checked the DC and AUX power, vertical USB, Ethernet with eight straight contacts opposite the latch, DB9, three SIM positions and single external GPS connector. The LR8 comparison shows a second external antenna connector above GPS, absent on this model. The projection excludes the depth of the tray."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MANUFACTURER_OPEN_BAY_AND_DIMENSIONS",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED_AFTER_ESCAPING_TWO_BARE_AMPERSANDS",
+          "live_drawio_import": "NOT_RUN"
+        }
       }
     ],
     "production_inventory": {
