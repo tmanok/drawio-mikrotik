@@ -6099,26 +6099,33 @@
     },
     "06": {
       "batch_id": "06",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0042",
           "product_name": "CCR2004-1G-12S+2XS",
           "product_code": "CCR2004-1G-12S+2XS",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/ccr2004_1g_12s_2xs",
+          "research_notes": "Exact model has a front source and category-library entry on current upstream dev. The _front suffix is a view, not a different model.",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_APPLICABLE_UPSTREAM",
+          "visual_qa": "NOT_APPLICABLE_UPSTREAM",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "CCR2004-1G-12S+2XS",
+          "production": {
+            "status": "UPSTREAM_COVERED",
+            "model": "CCR2004-1G-12S+2XS",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "svg": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/cloud-core-routers/CCR2004-1G-12S%2B2XS_front.svg",
+            "library": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/library/MikroTik-cloud-core-routers.xml"
+          }
         },
         {
           "id": "mt-0049",
@@ -6137,7 +6144,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "hEX PoE lite",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0088",
@@ -6156,7 +6171,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "cAP ax",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0150",
@@ -6232,7 +6255,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "wAP LTE kit",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0200",
@@ -6270,7 +6301,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "canonical_roadmap_name": "netPower 15FR",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "active_claim_confirmed": false,
+            "recheck_each_run": true
+          }
         },
         {
           "id": "mt-0297",
@@ -7835,6 +7874,91 @@
           "library/MikroTik-routerboard.xml": "09b29a5e5f5fa98893ade0412856d512227bd427",
           "svg/routerboard/RB411AH.svg": "f1289249bc5ff6d076a95cf6e0b7df0554f56761"
         }
+      },
+      {
+        "id": "2026-12-15-b06-rbcrd",
+        "date": "2026-12-15",
+        "status": "PENDING_ARTWORK",
+        "batch": "06",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
+        "expected_state_parent": "96ea654a28bfe90d3f1226a9a158df8c99cafece",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "CHANGELOG.md": "beb8393c4e92b851e1e97f7cc0e418efc8b1fe34",
+          "README.md": "28b8d2cb9a168d14044cf43ffed0040f7b058189",
+          "library/MikroTik-routerboard.xml": "acb12e9e8f323c3bbd326918330e850ae6b631be",
+          "svg/routerboard/RBCRD.svg": "6e2c92d902777b9a419220b13246cf367a6e235d"
+        },
+        "models": [
+          {
+            "id": "mt-0200",
+            "model": "RBCRD",
+            "official_product_page": "https://mikrotik.com/product/RBCRD",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/895_xl.webp",
+                "native_resolution": "1027 × 1200",
+                "orientation": "Orthographic populated component-side board",
+                "inspected": true,
+                "source_type": "manufacturer_gallery",
+                "evidence_notes": "Compared the rendered orthographic component-side SVG with the exact-model 1027 × 1200 manufacturer photo and dimension drawing. Verified the 95 × 105 mm PCB, four chassis mounting holes, radio shield, indicators, DC input, RJ45, DB9 and both antenna connectors. The socket faces are outside the top projection. Small traces and passives are representative."
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/cr_dimensions_130505.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/crossroads_brochure_130506.pdf"
+            ],
+            "port_count": 5,
+            "ports": [
+              "DC in",
+              "Fast Ethernet / PoE in",
+              "DB9 serial console",
+              "Auxiliary antenna U.FL",
+              "Main antenna U.FL"
+            ],
+            "width_mm": 97,
+            "height_mm": 114.5,
+            "pcb_dimensions_mm": [
+              95,
+              105
+            ],
+            "anchor_coordinates": [
+              [
+                0.062776,
+                0.894885,
+                0
+              ],
+              [
+                0.524047,
+                0.877106,
+                0
+              ],
+              [
+                0.820266,
+                0.959451,
+                0
+              ],
+              [
+                0.787474,
+                0.037742,
+                0
+              ],
+              [
+                0.859616,
+                0.037742,
+                0
+              ]
+            ],
+            "svg_sha256": "44be0cee082187397435e11dd3a2f25edc8fcb7dfd78b5cf6efddd7d2ae2b21f",
+            "qa": "Compared the rendered orthographic component-side SVG with the exact-model 1027 × 1200 manufacturer photo and dimension drawing. Verified the 95 × 105 mm PCB, four chassis mounting holes, radio shield, indicators, DC input, RJ45, DB9 and both antenna connectors. The socket faces are outside the top projection. Small traces and passives are representative."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MANUFACTURER_XL_AND_DIMENSION_DRAWING",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
+          "live_drawio_import": "NOT_RUN"
+        }
       }
     ],
     "production_inventory": {
@@ -7846,7 +7970,7 @@
       "routers_unique_models": 22
     },
     "batch_selection": {
-      "batch": "05",
+      "batch": "06",
       "earlier_legacy_batches": [
         "01",
         "02"
