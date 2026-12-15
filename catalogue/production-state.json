@@ -8242,6 +8242,167 @@
           "library/MikroTik-lte-5g.xml": "658d0d224abfe8c211ae7c1c6950390fabcdb471",
           "svg/lte-5g/RBLtAP-2HnD&R11e-4G.svg": "908e28c394c17e65b39037c66d1ec9031eb3e56a"
         }
+      },
+      {
+        "id": "2026-12-15-b06-chateau-lte6-ax-netmetal-5",
+        "date": "2026-12-15",
+        "status": "PENDING_ARTWORK",
+        "batch": "06",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "504891746788f751b12b5c94006f4deee0c45ecd",
+        "expected_state_parent": "bd861d66266fa9b974834941b05089da9c7ca7d6",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "CHANGELOG.md": "3d386cf8603d946d0350b83796288ebc6ab99f68",
+          "README.md": "99a0c61aa6374c13e51bb16bf20ee419d055e172",
+          "docs/tiles/wireless-systems.svg": "69eb9254ac44fb20d2b73dfe4f3370e70612736e",
+          "library/MikroTik-lte-5g.xml": "8e4cdbbd1430c8fd945595f6367a1900c80957a6",
+          "library/MikroTik-wireless-systems.xml": "6f4a2db1ee873bf453516d4319dee0edcd174e42",
+          "svg/lte-5g/S53UG+5HaxD2HaxD-TC&FG621-EA.svg": "26ed60f44bf4eed66e059cf7e89fcda1dcd74c58",
+          "svg/wireless-systems/RB922UAGS-5HPacD-NM.svg": "34589cb244cafac1e3e634968284645b93c44fbd"
+        },
+        "models": [
+          {
+            "id": "mt-0150",
+            "model": "S53UG+5HaxD2HaxD-TC&FG621-EA",
+            "official_product_page": "https://mikrotik.com/product/chateau_lte6_ax",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/2262_xl.webp",
+                "native_resolution": "1241 × 1200",
+                "orientation": "Orthographic rear with antennas installed and mount exposed",
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "other_references": [
+              "https://mikrotik.com/product/chateau_5g_r17_ax",
+              "https://cdn.mikrotik.com/web-assets/rb_images/2475_xl.webp",
+              "https://help.mikrotik.com/docs/spaces/UM/pages/191299668/Chateau%20LTE6%20ax"
+            ],
+            "port_count": 9,
+            "ports": [
+              "DC 12-28 V",
+              "Ethernet 1",
+              "Ethernet 2",
+              "Ethernet 3",
+              "Ethernet 4",
+              "Ethernet 5 (2.5G)",
+              "USB Type-A",
+              "ANT2 SMA",
+              "ANT3 SMA"
+            ],
+            "width_mm": 323.29,
+            "height_mm": 309.03,
+            "anchor_coordinates": [
+              [
+                0.333308,
+                0.914004,
+                0
+              ],
+              [
+                0.401484,
+                0.910179,
+                0
+              ],
+              [
+                0.443905,
+                0.910179,
+                0
+              ],
+              [
+                0.486326,
+                0.910179,
+                0
+              ],
+              [
+                0.528747,
+                0.910179,
+                0
+              ],
+              [
+                0.571168,
+                0.910179,
+                0
+              ],
+              [
+                0.63379,
+                0.914004,
+                0
+              ],
+              [
+                0.445673,
+                0.608061,
+                0
+              ],
+              [
+                0.552988,
+                0.608061,
+                0
+              ]
+            ],
+            "svg_sha256": "b0d674f6f75f995faa0829d78bcaaf98f89491d59016824518081edaa2868fb7",
+            "qa": "Rear render compared with 2262 XL. Five Ethernet jacks including 2.5G, contacts below the latches, DC, USB, Reset, Mode, vents and twin paddles. ANT2 and ANT3 are exposed SMA sockets, unlike the covered rear in upstream R17 and the archived LTE7 ax drawing. Body 240 × 156 mm within the upstream Chateau antenna envelope. No legacy reuse."
+          },
+          {
+            "id": "mt-0327",
+            "model": "RB922UAGS-5HPacD-NM",
+            "official_product_page": "https://mikrotik.com/product/RB922UAGS-5HPacD-NM",
+            "inspected_photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1121_xl.webp",
+                "native_resolution": "1376 × 1200",
+                "orientation": "Oblique open connector end",
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1120_xl.webp",
+                "native_resolution": "1376 × 1200",
+                "orientation": "Antenna end uncovered and bay cover removed",
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "other_references": [
+              "https://cdn.mikrotik.com/web-assets/product_files/NM-dimensions-v1_210708.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/NM-dimensions-v2_250522.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/Netmetal-series_190214.pdf"
+            ],
+            "port_count": 3,
+            "ports": [
+              "SFP",
+              "Gigabit Ethernet / PoE in",
+              "USB Type-A"
+            ],
+            "width_mm": 141,
+            "height_mm": 36,
+            "anchor_coordinates": [
+              [
+                0.297872,
+                0.594444,
+                0
+              ],
+              [
+                0.439716,
+                0.516667,
+                0
+              ],
+              [
+                0.839007,
+                0.508333,
+                0
+              ]
+            ],
+            "svg_sha256": "b0fd32d97859214b924f25c977912b0168977836b1b607776fa3fd20028f36ef",
+            "qa": "Open lower panel compared with 1121 XL. Reset, SFP, Ethernet with PoE and straight contacts above the latch, vertical USB. Both dimension sheets show 141 mm across the hinge ears and 36 mm panel depth, excluding the open door and rear mount. 1120 XL shows three capped antenna positions while the dual-chain specification lists two RP-SMA connectors. Excluded the opposite antenna end. The official Wireless systems catalogue groups this enclosed outdoor AP separately from the planned bare RB922UAGS-5HPacD board and Indoor Wireless. Added wireless-systems following the category naming convention."
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_MANUFACTURER_PORT_VIEWS",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
+          "live_drawio_import": "NOT_RUN"
+        }
       }
     ],
     "production_inventory": {
