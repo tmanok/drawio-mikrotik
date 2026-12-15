@@ -7,7 +7,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- badges:start -->
 <p align="center">
-<img alt="models: 70 done, 119 planned" src="https://img.shields.io/badge/models-70%20done%20%C2%B7%20119%20planned-2b6cb0">
+<img alt="models: 72 done, 119 planned" src="https://img.shields.io/badge/models-72%20done%20%C2%B7%20119%20planned-2b6cb0">
 <a href="LICENSE"><img alt="license: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-4a5568"></a>
 <a href="#support-the-project"><img alt="Support the project" src="https://img.shields.io/badge/support%20the%20project-c2185b?logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -32,6 +32,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 <p align="center">
 <a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-60ghz.xml"><img src="docs/tiles/60ghz.svg" width="32%" alt="60 GHz: download MikroTik-60ghz.xml"></a>
 <a href="library/MikroTik-routerboard.xml"><img src="docs/tiles/routerboard.svg" width="32%" alt="RouterBOARD: download MikroTik-routerboard.xml"></a>
+<a href="library/MikroTik-wireless-systems.xml"><img src="docs/tiles/wireless-systems.svg" width="32%" alt="Wireless Systems: download MikroTik-wireless-systems.xml"></a>
 </p>
 <!-- tiles:end -->
 
@@ -47,7 +48,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 ### draw.io in the browser
 
-**[Open draw.io with the MikroTik libraries](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-60ghz.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-cloud-core-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-indoor-wireless.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-iot.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-lte-5g.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routerboard.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-switches.xml)**: one click, all categories. draw.io keeps them in the sidebar on the next visit (until browser data is cleared).
+**[Open draw.io with the MikroTik libraries](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-60ghz.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-cloud-core-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-indoor-wireless.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-iot.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-lte-5g.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routerboard.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-switches.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-wireless-systems.xml)**: one click, all categories. draw.io keeps them in the sidebar on the next visit (until browser data is cleared).
 
 ### draw.io desktop
 
@@ -64,7 +65,7 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 ## Devices
 
 <!-- devices:start -->
-**70 models** in 8 categories, 119 more planned. Click a category to open its list.
+**72 models** in 9 categories, 119 more planned. Click a category to open its list.
 
 <details>
 <summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 17</summary>
@@ -166,10 +167,11 @@ Planned (46): RB250GS, RB260GS, RB260GSP, CRS106-1C-5S, CRS109-8G-1S-2HnD-IN, CR
 </details>
 
 <details>
-<summary><b>LTE/5G</b> &nbsp;·&nbsp; 3</summary>
+<summary><b>LTE/5G</b> &nbsp;·&nbsp; 4</summary>
 
 | Model | Added |
 |---|---|
+| Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA) | Unreleased |
 | Chateau LTE12 2025 (D53G-5HacD2HnD-TC&EG120K-EA) | v1.5 |
 | Chateau 5G R17 ax (S53UG+5HaxD2HaxD-TC&RG650E-EU) | v1.5 |
 | LtAP 4G kit (RBLtAP-2HnD&R11e-4G) | Unreleased |
@@ -216,6 +218,15 @@ Planned (7): RBM33G, RB911G-5HPnD, RB912UAG-2HPnD, RB912UAG-5HPnD, RB922UAGS-5HP
 
 </details>
 
+<details>
+<summary><b>Wireless Systems</b> &nbsp;·&nbsp; 1</summary>
+
+| Model | Added |
+|---|---|
+| NetMetal 5 (RB922UAGS-5HPacD-NM) | Unreleased |
+
+</details>
+
 <!-- devices:end -->
 
 Missing a model you need? [Open an issue](https://github.com/HugoFiermein/drawio-mikrotik/issues).
@@ -256,7 +267,7 @@ docs/tiles/       category tiles for this README
 
 ## License
 
-Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The LtAP 4G kit (RBLtAP-2HnD&R11e-4G), Crossroads (RBCRD), RB411AH, RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence.
+Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA), NetMetal 5 (RB922UAGS-5HPacD-NM), LtAP 4G kit (RBLtAP-2HnD&R11e-4G), Crossroads (RBCRD), RB411AH, RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence.
 
 - **Using the shapes in your diagrams, documentation and presentations** (commercial work included) is free: no credit is needed on the diagram, and you may recolour or resize the shapes there.
 - **Redistributing the library or the shapes**, changed or not: credit the author with a link to this repository, say what you changed, and keep the same licence.

@@ -7,13 +7,15 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 ### Library
 - Licence: CC BY-SA 4.0 (see README for what it means for diagrams); trademark notice for the MikroTik names and logo.
 - One SVG per model in `svg/<category>/`.
-- Categories: **Cloud Core Routers**, **Routers**, **Indoor Wireless**, **Switches**, **LTE/5G**, **IoT**, **60 GHz**, **RouterBOARD**.
+- Categories: **Cloud Core Routers**, **Routers**, **Indoor Wireless**, **Switches**, **LTE/5G**, **IoT**, **60 GHz**, **RouterBOARD**, **Wireless Systems**.
 - Built files in `library/`: one `.xml` per category.
 - Library labels: commercial name first, service name in brackets, e.g. `hEX (RB750Gr3)`; models without a commercial name keep the service name. SVG file names stay by service name. Superscripts are written as plain digits (`hAP ac2`), years without brackets (`hEX S 2025`).
 - One scale for every model: 1200 px = 210 mm (real proportions between devices).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA):** rear with the antenna cover removed, two SMA connectors, five Ethernet ports, DC and USB.
+- **NetMetal 5 (RB922UAGS-5HPacD-NM):** open lower connector panel with SFP, Ethernet, USB and reset.
 - **LtAP 4G kit (RBLtAP-2HnD&R11e-4G):** open-bay port-side elevation with DC, automotive power, USB, Ethernet, DB9 serial console, three SIM slots and GPS.
 - **Crossroads (RBCRD):** orthographic component-side view of the 95 × 105 mm PCB with Fast Ethernet, DC input, DB9 serial console and main and auxiliary antenna connectors.
 - **RB411AH:** orthographic component-side board view with one Ethernet port, DC input, DB9 console and MiniPCI.
