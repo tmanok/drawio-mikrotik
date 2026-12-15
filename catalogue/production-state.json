@@ -6186,9 +6186,9 @@
           "product_name": "Chateau LTE6 ax",
           "product_code": "S53UG+5HaxD2HaxD-TC&FG621-EA",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/chateau_lte6_ax",
-          "research_notes": "Rear image resolves the five RJ45 jacks, DC, USB, antenna mount and antenna positions. Compare the exterior and active port legends against the upstream Chateau 5G R17 ax before drawing. The manufacturer’s Chateau 5G R17 ax 2475 XL rear photo shows the same five lower RJ45 positions and 2.5G label, DC and USB, but with the antenna mount cover in place. Verify equivalence of the exposed antenna mount before classifying.",
+          "research_notes": "Rear image resolves the five RJ45 jacks, DC, USB, antenna mount and antenna positions. Compare the exterior and active port legends against the upstream Chateau 5G R17 ax before drawing. The manufacturer’s Chateau 5G R17 ax 2475 XL rear photo shows the same five lower RJ45 positions and 2.5G label, DC and USB, but with the antenna mount cover in place. Verify equivalence of the exposed antenna mount before classifying. Rear render compared with 2262 XL. Five Ethernet jacks including 2.5G, contacts below the latches, DC, USB, Reset, Mode, vents and twin paddles. ANT2 and ANT3 are exposed SMA sockets, unlike the covered rear in upstream R17 and the archived LTE7 ax drawing. Body 240 × 156 mm within the upstream Chateau antenna envelope. No legacy reuse.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/2262_xl.webp",
@@ -6198,22 +6198,35 @@
               "source_type": "manufacturer_gallery"
             }
           ],
-          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_PORT_VIEW",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/lte-5g/S53UG+5HaxD2HaxD-TC&FG621-EA.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "26ed60f44bf4eed66e059cf7e89fcda1dcd74c58",
+            "svg_sha256": "b0d674f6f75f995faa0829d78bcaaf98f89491d59016824518081edaa2868fb7",
+            "category_library_blob": "8e4cdbbd1430c8fd945595f6367a1900c80957a6"
+          },
+          "library_title": "Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA)",
+          "checkpoint_commit": "3a2d32c7f9c1696b0e043a28ebce24357a8e42bd",
           "blockers": [],
           "alias_target": null,
           "production": {
-            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
+            "status": "NEW_ARTWORK",
+            "anchor_count": 9,
+            "dimensions_mm": [
+              323.29,
+              309.03
+            ],
+            "live_drawio_import": "PASS_COMMIT_PINNED_PALETTES_AND_BOTH_CANVAS_INSERTIONS",
+            "intent_commit": "053f3f8dc983f687c12d8492a0f7dda56f1c6249"
           },
           "research_source_links": [
             "https://mikrotik.com/product/chateau_5g_r17_ax",
-            "https://cdn.mikrotik.com/web-assets/rb_images/2475_xl.webp"
-          ]
+            "https://cdn.mikrotik.com/web-assets/rb_images/2475_xl.webp",
+            "https://help.mikrotik.com/docs/spaces/UM/pages/191299668/Chateau%20LTE6%20ax"
+          ],
+          "library_path": "library/MikroTik-lte-5g.xml"
         },
         {
           "id": "mt-0166",
@@ -6478,9 +6491,9 @@
           "product_name": "NetMetal 5",
           "product_code": "RB922UAGS-5HPacD-NM",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RB922UAGS-5HPacD-NM",
-          "research_notes": "Open connector end resolves SFP, Ethernet with PoE, USB and Reset. Confirm the dimensions of the exposed face and category assignment before drawing.",
+          "research_notes": "Open connector end resolves SFP, Ethernet with PoE, USB and Reset. Confirm the dimensions of the exposed face and category assignment before drawing. Open lower panel compared with 1121 XL. Reset, SFP, Ethernet with PoE and straight contacts above the latch, vertical USB. Both dimension sheets show 141 mm across the hinge ears and 36 mm panel depth, excluding the open door and rear mount. 1120 XL shows three capped antenna positions while the dual-chain specification lists two RP-SMA connectors. Excluded the opposite antenna end. The official Wireless systems catalogue groups this enclosed outdoor AP separately from the planned bare RB922UAGS-5HPacD board and Indoor Wireless. Added wireless-systems following the category naming convention.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/1121_xl.webp",
@@ -6497,18 +6510,35 @@
               "source_type": "manufacturer_gallery"
             }
           ],
-          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_PORT_VIEW",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/wireless-systems/RB922UAGS-5HPacD-NM.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "34589cb244cafac1e3e634968284645b93c44fbd",
+            "svg_sha256": "b0fd32d97859214b924f25c977912b0168977836b1b607776fa3fd20028f36ef",
+            "category_library_blob": "6f4a2db1ee873bf453516d4319dee0edcd174e42"
+          },
+          "library_title": "NetMetal 5 (RB922UAGS-5HPacD-NM)",
+          "checkpoint_commit": "3a2d32c7f9c1696b0e043a28ebce24357a8e42bd",
           "blockers": [],
           "alias_target": null,
           "production": {
-            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
-          }
+            "status": "NEW_ARTWORK",
+            "anchor_count": 3,
+            "dimensions_mm": [
+              141,
+              36
+            ],
+            "live_drawio_import": "PASS_COMMIT_PINNED_PALETTES_AND_BOTH_CANVAS_INSERTIONS",
+            "intent_commit": "053f3f8dc983f687c12d8492a0f7dda56f1c6249"
+          },
+          "library_path": "library/MikroTik-wireless-systems.xml",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/NM-dimensions-v1_210708.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/NM-dimensions-v2_250522.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/Netmetal-series_190214.pdf"
+          ]
         },
         {
           "id": "mt-0357",
@@ -7326,7 +7356,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "504891746788f751b12b5c94006f4deee0c45ecd",
+    "last_verified_artwork_head": "3a2d32c7f9c1696b0e043a28ebce24357a8e42bd",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -8246,7 +8276,7 @@
       {
         "id": "2026-12-15-b06-chateau-lte6-ax-netmetal-5",
         "date": "2026-12-15",
-        "status": "PENDING_ARTWORK",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "06",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "504891746788f751b12b5c94006f4deee0c45ecd",
@@ -8401,18 +8431,30 @@
         "verification": {
           "visual": "PASS_RENDERED_MANUFACTURER_PORT_VIEWS",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
-          "live_drawio_import": "NOT_RUN"
+          "live_drawio_import": "PASS_COMMIT_PINNED_PALETTES_AND_BOTH_CANVAS_INSERTIONS"
+        },
+        "intent_commit": "053f3f8dc983f687c12d8492a0f7dda56f1c6249",
+        "artwork_commit": "3a2d32c7f9c1696b0e043a28ebce24357a8e42bd",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "3d386cf8603d946d0350b83796288ebc6ab99f68",
+          "README.md": "99a0c61aa6374c13e51bb16bf20ee419d055e172",
+          "docs/tiles/wireless-systems.svg": "69eb9254ac44fb20d2b73dfe4f3370e70612736e",
+          "library/MikroTik-lte-5g.xml": "8e4cdbbd1430c8fd945595f6367a1900c80957a6",
+          "library/MikroTik-wireless-systems.xml": "6f4a2db1ee873bf453516d4319dee0edcd174e42",
+          "svg/lte-5g/S53UG+5HaxD2HaxD-TC&FG621-EA.svg": "26ed60f44bf4eed66e059cf7e89fcda1dcd74c58",
+          "svg/wireless-systems/RB922UAGS-5HPacD-NM.svg": "34589cb244cafac1e3e634968284645b93c44fbd"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 70,
-      "category_libraries": 8,
-      "source_svgs": 76,
+      "unique_models": 72,
+      "category_libraries": 9,
+      "source_svgs": 78,
       "indoor_wireless_unique_models": 15,
       "routerboard_unique_models": 6,
       "routers_unique_models": 22,
-      "lte_5g_unique_models": 3
+      "lte_5g_unique_models": 4,
+      "wireless_systems_unique_models": 1
     },
     "batch_selection": {
       "batch": "06",
@@ -8436,10 +8478,10 @@
         "2026-12-14_recheck": "Reviewed the three exact-model manufacturer XL views and 4640 × 6960 teardown. The teardown confirms the RBwAPG-60ad-SA label, the RJ45 metal shell and the DC barrel jack. It does not show the socket faces or the assembled bay, so it cannot establish latch orientation, contacts or the bay opening. Direct FCC downloads again returned HTTP 403. Eleven archived Batch 03 drawings retain their legacy status."
       },
       "review_requests": 0,
-      "next_eligible_batch": "06",
+      "next_eligible_batch": "07",
       "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run.",
       "batch_05_followup": "Two exact open connector-bay reference blockers and seven roadmap-only deferrals. Recheck under live upstream. Batch 06 is the next eligible production batch if these remain unresolved.",
-      "batch_06_followup": "Four roadmap-only deferrals, three exact open-bay or revision reference blockers, one verified regional alias, and two outstanding candidates with inspected gallery leads."
+      "batch_06_followup": "Four new models verified, one upstream match and one regional alias. Four roadmap deferrals and three reference blockers remain."
     }
   }
 }
