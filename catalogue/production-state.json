@@ -6188,9 +6188,17 @@
           "initial_csv_status": "queued",
           "status": "PENDING",
           "product_page": "https://mikrotik.com/product/chateau_lte6_ax",
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "research_notes": "Rear image resolves the five RJ45 jacks, DC, USB, antenna mount and antenna positions. Compare the exterior and active port legends against the upstream Chateau 5G R17 ax before drawing.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2262_xl.webp",
+              "native_resolution": "1241 × 1200",
+              "orientation": "Orthographic rear with antennas installed and mount exposed",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
@@ -6198,7 +6206,10 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
+          }
         },
         {
           "id": "mt-0166",
@@ -6206,10 +6217,18 @@
           "product_code": "RBLtAP-2HnD&R11e-4G",
           "initial_csv_status": "queued",
           "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "product_page": "https://mikrotik.com/product/ltap_4g_kit",
+          "research_notes": "The open bay shows the DC, automotive power, USB, Ethernet, DB9, three SIM positions and GPS interface. Compare the visible I/O to the archived LtAP LR8 LTE kit before treating this kit as distinct.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1810_xl.webp",
+              "native_resolution": "1920 × 1140",
+              "orientation": "Oblique toward the open connector bay",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
@@ -6217,7 +6236,10 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
+          }
         },
         {
           "id": "mt-0175",
@@ -6225,10 +6247,18 @@
           "product_code": "RB912R-2nD-LTm&R11e-LTE-US",
           "initial_csv_status": "queued",
           "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "product_page": "https://mikrotik.com/product/ltap_mini_lte_kit_us",
+          "research_notes": "The exact US gallery resolves DC, USB power, Ethernet, SIM and serial. Compare the enclosure and port layout with the roadmap-listed LtAP mini LTE kit before drawing.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1605_xl.webp",
+              "native_resolution": "1920 × 960",
+              "orientation": "Oblique toward the open connector bay",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
@@ -6236,7 +6266,10 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
+          }
         },
         {
           "id": "mt-0190",
@@ -6270,19 +6303,51 @@
           "product_name": "Crossroads",
           "product_code": "RBCRD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RBCRD",
+          "research_notes": "Compared the rendered orthographic component-side SVG with the exact-model 1027 × 1200 manufacturer photo and dimension drawing. Verified the 95 × 105 mm PCB, four chassis mounting holes, radio shield, indicators, DC input, RJ45, DB9 and both antenna connectors. The socket faces are outside the top projection. Small traces and passives are representative.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/895_xl.webp",
+              "native_resolution": "1027 × 1200",
+              "orientation": "Orthographic populated component-side board",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "evidence_notes": "Compared the rendered orthographic component-side SVG with the exact-model 1027 × 1200 manufacturer photo and dimension drawing. Verified the 95 × 105 mm PCB, four chassis mounting holes, radio shield, indicators, DC input, RJ45, DB9 and both antenna connectors. The socket faces are outside the top projection. Small traces and passives are representative."
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_AND_DIMENSION_DRAWING",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routerboard/RBCRD.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "6e2c92d902777b9a419220b13246cf367a6e235d",
+            "svg_sha256": "44be0cee082187397435e11dd3a2f25edc8fcb7dfd78b5cf6efddd7d2ae2b21f",
+            "category_library_blob": "acb12e9e8f323c3bbd326918330e850ae6b631be"
+          },
+          "library_title": "Crossroads (RBCRD)",
+          "checkpoint_commit": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "library_path": "library/MikroTik-routerboard.xml",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/cr_dimensions_130505.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/crossroads_brochure_130506.pdf"
+          ],
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 5,
+            "dimensions_mm": [
+              97,
+              114.5
+            ],
+            "pcb_dimensions_mm": [
+              95,
+              105
+            ],
+            "live_drawio_import": "PASS_REMOTE_LIBRARY_IMPORTED_AND_STENCIL_RENDERED_ON_CANVAS",
+            "intent_commit": "3bc9ae006770010d367e925b207963bd2ca9f59c"
+          }
         },
         {
           "id": "mt-0289",
@@ -6316,38 +6381,71 @@
           "product_name": "BaseBox 5",
           "product_code": "RB912UAG-5HPnD-OUT",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RB912UAG-5HPnD-OUT",
+          "research_notes": "The gallery resolves the top antenna fittings. The other two official XL images show the enclosure closed.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/781_xl.webp",
+              "native_resolution": "1920 × 1080",
+              "orientation": "Oblique antenna connector end",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Find an exact BaseBox 5 open lower-bay view confirming the jack, controls and latch orientation."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "BLOCKED_REFERENCE"
+          }
         },
         {
           "id": "mt-0301",
           "product_name": "DynaDish 5",
           "product_code": "RBDynaDishG-5HacDr3",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RBDynaDishG-5HacDr3",
+          "research_notes": "Both inspected views show the installed gland.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1394_xl.webp",
+              "native_resolution": "980 × 1200",
+              "orientation": "Side elevation with cable gland installed",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1395_xl.webp",
+              "native_resolution": "839 × 1200",
+              "orientation": "Oblique dish and mounting bracket",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Find an exact DynaDish 5 image or drawing showing the open gland and port placement."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "BLOCKED_REFERENCE"
+          }
         },
         {
           "id": "mt-0327",
@@ -6355,10 +6453,25 @@
           "product_code": "RB922UAGS-5HPacD-NM",
           "initial_csv_status": "queued",
           "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "product_page": "https://mikrotik.com/product/RB922UAGS-5HPacD-NM",
+          "research_notes": "Open connector end resolves SFP, Ethernet with PoE, USB and Reset. Confirm the dimensions of the exposed face and category assignment before drawing.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1121_xl.webp",
+              "native_resolution": "1376 × 1200",
+              "orientation": "Oblique open connector end",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1120_xl.webp",
+              "native_resolution": "1376 × 1200",
+              "orientation": "Antenna end uncovered and bay cover removed",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
@@ -6366,26 +6479,49 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
+          }
         },
         {
           "id": "mt-0357",
           "product_name": "SXTsq Lite2",
           "product_code": "RBSXTsq2nD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/sxtsq_lite2",
+          "research_notes": "The official product gallery shows the cover fitted.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1531_xl.webp",
+              "native_resolution": "1200 × 1200",
+              "orientation": "Rear view with lower port cover installed",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1532_xl.webp",
+              "native_resolution": "1200 × 1200",
+              "orientation": "Front-side oblique with rear cover installed",
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Find an exact RBSXTsq2nD open bay showing the jack, latch and indicator/control layout."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "BLOCKED_REFERENCE"
+          }
         }
       ],
       "consumed_review_labels": [],
@@ -7164,7 +7300,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
+    "last_verified_artwork_head": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -7878,7 +8014,7 @@
       {
         "id": "2026-12-15-b06-rbcrd",
         "date": "2026-12-15",
-        "status": "PENDING_ARTWORK",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "06",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
@@ -7957,16 +8093,24 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MANUFACTURER_XL_AND_DIMENSION_DRAWING",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
-          "live_drawio_import": "NOT_RUN"
+          "live_drawio_import": "PASS_REMOTE_LIBRARY_IMPORTED_AND_STENCIL_RENDERED_ON_CANVAS"
+        },
+        "intent_commit": "3bc9ae006770010d367e925b207963bd2ca9f59c",
+        "artwork_commit": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "beb8393c4e92b851e1e97f7cc0e418efc8b1fe34",
+          "README.md": "28b8d2cb9a168d14044cf43ffed0040f7b058189",
+          "library/MikroTik-routerboard.xml": "acb12e9e8f323c3bbd326918330e850ae6b631be",
+          "svg/routerboard/RBCRD.svg": "6e2c92d902777b9a419220b13246cf367a6e235d"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 68,
+      "unique_models": 69,
       "category_libraries": 8,
-      "source_svgs": 74,
+      "source_svgs": 75,
       "indoor_wireless_unique_models": 15,
-      "routerboard_unique_models": 5,
+      "routerboard_unique_models": 6,
       "routers_unique_models": 22
     },
     "batch_selection": {
@@ -7993,7 +8137,8 @@
       "review_requests": 0,
       "next_eligible_batch": "06",
       "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run.",
-      "batch_05_followup": "Two exact open connector-bay reference blockers and seven roadmap-only deferrals. Recheck under live upstream. Batch 06 is the next eligible production batch if these remain unresolved."
+      "batch_05_followup": "Two exact open connector-bay reference blockers and seven roadmap-only deferrals. Recheck under live upstream. Batch 06 is the next eligible production batch if these remain unresolved.",
+      "batch_06_followup": "Four roadmap-only deferrals, three open-bay reference blockers, and four remaining candidates with inspected gallery leads. Compare possible kit or family housing equivalence before drawing. Keep Batch 06 eligible."
     }
   }
 }

@@ -445,21 +445,19 @@
     }
   ],
   "last_production_reconciliation": {
-    "date": "2026-12-14",
-    "batch": "05",
+    "date": "2026-12-15",
+    "batch": "06",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "eb87322d1bb8a7823ad429e342f14eeec99412b9",
+    "production_commit": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routers/RB750G.svg",
-      "svg/indoor-wireless/RB951G-2HnD.svg",
-      "svg/routerboard/RB411AH.svg"
+      "svg/routerboard/RBCRD.svg"
     ],
     "upstream_covered_in_selected_batch": [
-      "CRS317-1G-16S+RM"
+      "CCR2004-1G-12S+2XS"
     ],
-    "history_note": "No legacy migration. Archive source and asset status records retained."
+    "history_note": "No legacy migration. Crossroads has no exact historical source. The Chateau LTE7 ax and LtAP LR8 LTE kit archive assets are different catalogue codes and may help identify enclosure equivalence. The original assets and statuses were retained."
   },
   "production_reconciliation_history": [
     {
@@ -491,6 +489,21 @@
         "CRS317-1G-16S+RM"
       ],
       "history_note": "No legacy migration. Archive source and asset status records retained."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "06",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/routerboard/RBCRD.svg"
+      ],
+      "upstream_covered_in_selected_batch": [
+        "CCR2004-1G-12S+2XS"
+      ],
+      "history_note": "No legacy migration. Crossroads has no exact historical source. The Chateau LTE7 ax and LtAP LR8 LTE kit archive assets are different catalogue codes and may help identify enclosure equivalence. The original assets and statuses were retained."
     }
   ]
 }
