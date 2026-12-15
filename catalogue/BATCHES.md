@@ -22,7 +22,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 03 | 19 | 11 | IN_PROGRESS |
 | 04 | 15 | 5 | IN_PROGRESS |
 | 05 | 14 | 3 | IN_PROGRESS |
-| 06 | 13 | 1 | IN_PROGRESS |
+| 06 | 13 | 2 | IN_PROGRESS |
 | 07 | 12 | 0 | PENDING |
 | 08 | 14 | 0 | PENDING |
 | 09 | 13 | 0 | PENDING |

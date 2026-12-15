@@ -448,16 +448,17 @@
     "date": "2026-12-15",
     "batch": "06",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
+    "production_commit": "504891746788f751b12b5c94006f4deee0c45ecd",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routerboard/RBCRD.svg"
+      "svg/routerboard/RBCRD.svg",
+      "svg/lte-5g/RBLtAP-2HnD&R11e-4G.svg"
     ],
     "upstream_covered_in_selected_batch": [
       "CCR2004-1G-12S+2XS"
     ],
-    "history_note": "No legacy migration. Crossroads has no exact historical source. The Chateau LTE7 ax and LtAP LR8 LTE kit archive assets are different catalogue codes and may help identify enclosure equivalence. The original assets and statuses were retained."
+    "history_note": "No legacy migration. The manufacturer open-bay photographs distinguish the LtAP 4G kit from the archived LtAP LR8 LTE kit by the second external antenna connector on the LR8 bay. Original asset records retained."
   },
   "production_reconciliation_history": [
     {
@@ -504,6 +505,22 @@
         "CCR2004-1G-12S+2XS"
       ],
       "history_note": "No legacy migration. Crossroads has no exact historical source. The Chateau LTE7 ax and LtAP LR8 LTE kit archive assets are different catalogue codes and may help identify enclosure equivalence. The original assets and statuses were retained."
+    },
+    {
+      "date": "2026-12-15",
+      "batch": "06",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "504891746788f751b12b5c94006f4deee0c45ecd",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/routerboard/RBCRD.svg",
+        "svg/lte-5g/RBLtAP-2HnD&R11e-4G.svg"
+      ],
+      "upstream_covered_in_selected_batch": [
+        "CCR2004-1G-12S+2XS"
+      ],
+      "history_note": "No legacy migration. The manufacturer open-bay photographs distinguish the LtAP 4G kit from the archived LtAP LR8 LTE kit by the second external antenna connector on the LR8 bay. Original asset records retained."
     }
   ]
 }

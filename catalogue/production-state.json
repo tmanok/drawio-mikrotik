@@ -6188,7 +6188,7 @@
           "initial_csv_status": "queued",
           "status": "PENDING",
           "product_page": "https://mikrotik.com/product/chateau_lte6_ax",
-          "research_notes": "Rear image resolves the five RJ45 jacks, DC, USB, antenna mount and antenna positions. Compare the exterior and active port legends against the upstream Chateau 5G R17 ax before drawing.",
+          "research_notes": "Rear image resolves the five RJ45 jacks, DC, USB, antenna mount and antenna positions. Compare the exterior and active port legends against the upstream Chateau 5G R17 ax before drawing. The manufacturer’s Chateau 5G R17 ax 2475 XL rear photo shows the same five lower RJ45 positions and 2.5G label, DC and USB, but with the antenna mount cover in place. Verify equivalence of the exposed antenna mount before classifying.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/2262_xl.webp",
@@ -6209,16 +6209,20 @@
           "alias_target": null,
           "production": {
             "status": "RESEARCH_READY_FOR_ARTWORK_QA"
-          }
+          },
+          "research_source_links": [
+            "https://mikrotik.com/product/chateau_5g_r17_ax",
+            "https://cdn.mikrotik.com/web-assets/rb_images/2475_xl.webp"
+          ]
         },
         {
           "id": "mt-0166",
           "product_name": "LtAP 4G kit",
           "product_code": "RBLtAP-2HnD&R11e-4G",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/ltap_4g_kit",
-          "research_notes": "The open bay shows the DC, automotive power, USB, Ethernet, DB9, three SIM positions and GPS interface. Compare the visible I/O to the archived LtAP LR8 LTE kit before treating this kit as distinct.",
+          "research_notes": "Compared the rendered orthographic open-bay elevation to the exact 1920 × 1140 manufacturer view and model-specific dimensions, 170 × 162 × 40 mm. Checked the DC and AUX power, vertical USB, Ethernet with eight straight contacts opposite the latch, DB9, three SIM positions and single external GPS connector. The LR8 comparison shows a second external antenna connector above GPS, absent on this model. The projection excludes the depth of the tray.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/1810_xl.webp",
@@ -6228,27 +6232,44 @@
               "source_type": "manufacturer_gallery"
             }
           ],
-          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_OPEN_BAY",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/lte-5g/RBLtAP-2HnD&R11e-4G.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "908e28c394c17e65b39037c66d1ec9031eb3e56a",
+            "svg_sha256": "58ad8092351a719176a9138367e7ed030574c57e16b4b272f4910f4eec52041d",
+            "category_library_blob": "658d0d224abfe8c211ae7c1c6950390fabcdb471"
+          },
+          "library_title": "LtAP 4G kit (RBLtAP-2HnD&R11e-4G)",
+          "checkpoint_commit": "504891746788f751b12b5c94006f4deee0c45ecd",
           "blockers": [],
           "alias_target": null,
           "production": {
-            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
-          }
+            "status": "NEW_ARTWORK",
+            "anchor_count": 9,
+            "dimensions_mm": [
+              170,
+              40
+            ],
+            "live_drawio_import": "PASS_REMOTE_LIBRARY_IMPORTED_AND_STENCIL_RENDERED_ON_CANVAS",
+            "intent_commit": "f67fcd74e9cd03a787f3bff2788d4dda92d6289f"
+          },
+          "library_path": "library/MikroTik-lte-5g.xml",
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/LtAP_210356.pdf",
+            "https://mikrotik.com/product/ltap_lr8_lte_kit",
+            "https://cdn.mikrotik.com/web-assets/rb_images/2026_xl.webp"
+          ]
         },
         {
           "id": "mt-0175",
           "product_name": "LtAP mini LTE kit-US",
           "product_code": "RB912R-2nD-LTm&R11e-LTE-US",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": "https://mikrotik.com/product/ltap_mini_lte_kit_us",
-          "research_notes": "The exact US gallery resolves DC, USB power, Ethernet, SIM and serial. Compare the enclosure and port layout with the roadmap-listed LtAP mini LTE kit before drawing.",
+          "research_notes": "The official pages list the same 139 × 77 × 28.5 mm enclosure. The US and original international open-bay XL photographs are byte-identical. Preserve separate catalogue codes and share a stencil for the exterior.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/1605_xl.webp",
@@ -6266,9 +6287,14 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null,
+          "alias_target": "RB912R-2nD-LTm&R11e-LTE",
           "production": {
-            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
+            "status": "EXCLUDED_VERIFIED_REGIONAL_EXTERIOR_ALIAS",
+            "canonical_code": "RB912R-2nD-LTm&R11e-LTE",
+            "canonical_product_page": "https://mikrotik.com/product/ltap_mini_lte_kit",
+            "canonical_bay_photo": "https://cdn.mikrotik.com/web-assets/rb_images/1604_xl.webp",
+            "matched_bay_sha256": "7d89bd0780204bd2b158b9b68e8c44fef5677f37be807694eeb8e9f191b7e80b",
+            "canonical_artwork_status": "NOT_ON_STENCIL_PRODUCTION"
           }
         },
         {
@@ -6440,7 +6466,7 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [
-            "Find an exact DynaDish 5 image or drawing showing the open gland and port placement."
+            "The manufacturer page resolves to RBDynaDishG-5HacD without r3 in the reported product code. Verify the archived r3 revision and find an identified open gland reference showing the port placement."
           ],
           "alias_target": null,
           "production": {
@@ -7300,7 +7326,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
+    "last_verified_artwork_head": "504891746788f751b12b5c94006f4deee0c45ecd",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -8107,7 +8133,7 @@
       {
         "id": "2026-12-15-b06-ltap-4g",
         "date": "2026-12-15",
-        "status": "PENDING_ARTWORK",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "06",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "cfcdfc33eb338d457fc78ae2fed9c0e0181b4b63",
@@ -8206,17 +8232,26 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MANUFACTURER_OPEN_BAY_AND_DIMENSIONS",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_POINTS_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED_AFTER_ESCAPING_TWO_BARE_AMPERSANDS",
-          "live_drawio_import": "NOT_RUN"
+          "live_drawio_import": "PASS_REMOTE_LIBRARY_IMPORTED_AND_STENCIL_RENDERED_ON_CANVAS"
+        },
+        "intent_commit": "f67fcd74e9cd03a787f3bff2788d4dda92d6289f",
+        "artwork_commit": "504891746788f751b12b5c94006f4deee0c45ecd",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "deb5b8f237c0baec1902f22ae907f386699c9d9c",
+          "README.md": "7ca02ddc03cf48f3383b93ba5ceedce0286ab853",
+          "library/MikroTik-lte-5g.xml": "658d0d224abfe8c211ae7c1c6950390fabcdb471",
+          "svg/lte-5g/RBLtAP-2HnD&R11e-4G.svg": "908e28c394c17e65b39037c66d1ec9031eb3e56a"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 69,
+      "unique_models": 70,
       "category_libraries": 8,
-      "source_svgs": 75,
+      "source_svgs": 76,
       "indoor_wireless_unique_models": 15,
       "routerboard_unique_models": 6,
-      "routers_unique_models": 22
+      "routers_unique_models": 22,
+      "lte_5g_unique_models": 3
     },
     "batch_selection": {
       "batch": "06",
@@ -8243,7 +8278,7 @@
       "next_eligible_batch": "06",
       "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run.",
       "batch_05_followup": "Two exact open connector-bay reference blockers and seven roadmap-only deferrals. Recheck under live upstream. Batch 06 is the next eligible production batch if these remain unresolved.",
-      "batch_06_followup": "Four roadmap-only deferrals, three open-bay reference blockers, and four remaining candidates with inspected gallery leads. Compare possible kit or family housing equivalence before drawing. Keep Batch 06 eligible."
+      "batch_06_followup": "Four roadmap-only deferrals, three exact open-bay or revision reference blockers, one verified regional alias, and two outstanding candidates with inspected gallery leads."
     }
   }
 }
