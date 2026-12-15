@@ -14,6 +14,7 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **LtAP 4G kit (RBLtAP-2HnD&R11e-4G):** open-bay port-side elevation with DC, automotive power, USB, Ethernet, DB9 serial console, three SIM slots and GPS.
 - **Crossroads (RBCRD):** orthographic component-side view of the 95 × 105 mm PCB with Fast Ethernet, DC input, DB9 serial console and main and auxiliary antenna connectors.
 - **RB411AH:** orthographic component-side board view with one Ethernet port, DC input, DB9 console and MiniPCI.
 - **RB951G-2HnD:** orthographic port-side view with five shielded Gigabit Ethernet jacks and PoE input on Ether1.
