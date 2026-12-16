@@ -445,22 +445,18 @@
     }
   ],
   "last_production_reconciliation": {
-    "date": "2026-12-15",
-    "batch": "06",
+    "date": "2026-12-16",
+    "batch": "07",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "3a2d32c7f9c1696b0e043a28ebce24357a8e42bd",
+    "production_commit": "f0f7f1370c221ced7142730047a7b8984714ccd3",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routerboard/RBCRD.svg",
-      "svg/lte-5g/RBLtAP-2HnD&R11e-4G.svg",
-      "svg/lte-5g/S53UG+5HaxD2HaxD-TC&FG621-EA.svg",
-      "svg/wireless-systems/RB922UAGS-5HPacD-NM.svg"
+      "svg/routerboard/RB411R.svg",
+      "svg/routerboard/RB493.svg"
     ],
-    "upstream_covered_in_selected_batch": [
-      "CCR2004-1G-12S+2XS"
-    ],
-    "history_note": "No migration. Archived Chateau LTE7 ax is a separate covered-bay drawing. NetMetal 5 is the housed outdoor product. No archived sources changed."
+    "upstream_covered_in_selected_batch": [],
+    "history_note": "RB411R and RB493 are exact unclaimed service codes absent from upstream/dev and the archive. RB411AH, RB411AR, RB493AH, and RB493G are distinct product identifiers. Historic asset dispositions retained. QRT 5 archive artwork is not QRT 2."
   },
   "production_reconciliation_history": [
     {
@@ -541,6 +537,20 @@
         "CCR2004-1G-12S+2XS"
       ],
       "history_note": "No migration. Archived Chateau LTE7 ax is a separate covered-bay drawing. NetMetal 5 is the housed outdoor product. No archived sources changed."
+    },
+    {
+      "date": "2026-12-16",
+      "batch": "07",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "f0f7f1370c221ced7142730047a7b8984714ccd3",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/routerboard/RB411R.svg",
+        "svg/routerboard/RB493.svg"
+      ],
+      "upstream_covered_in_selected_batch": [],
+      "history_note": "RB411R and RB493 are exact unclaimed service codes absent from upstream/dev and the archive. RB411AH, RB411AR, RB493AH, and RB493G are distinct product identifiers. Historic asset dispositions retained. QRT 5 archive artwork is not QRT 2."
     }
   ]
 }

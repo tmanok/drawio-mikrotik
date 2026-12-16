@@ -23,7 +23,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 04 | 15 | 5 | IN_PROGRESS |
 | 05 | 14 | 3 | IN_PROGRESS |
 | 06 | 13 | 4 | IN_PROGRESS |
-| 07 | 12 | 0 | PENDING |
+| 07 | 12 | 2 | IN_PROGRESS |
 | 08 | 14 | 0 | PENDING |
 | 09 | 13 | 0 | PENDING |
 
@@ -412,6 +412,8 @@ December 14 checkpoint: [RB750G and RB951G-2HnD](https://github.com/tmanok/drawi
 | mt-0279 | CRS804 DDQ | CRS804-4DDQ-hRM |
 | mt-0305 | LDF 2 | RBLDF-2nD |
 | mt-0337 | QRT 2 | RBQRTG-2SHPnD |
+
+December 16 checkpoint: [RB411R and RB493](https://github.com/tmanok/drawio-mikrotik/commit/f0f7f1370c221ced7142730047a7b8984714ccd3) added to RouterBOARD and tested in draw.io. FTC21 and QRT 2 have usable gallery views and remain pending. LHG R, LDF 2 and RB850Gx2 have reference blockers. Five live-upstream roadmap deferrals remain.
 
 ## Batch 08
 

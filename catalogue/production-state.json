@@ -13,7 +13,7 @@
     "requires_fresh_check_each_run": true,
     "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
   },
-  "next_batch": "06",
+  "next_batch": "07",
   "batches": {
     "10": {
       "batch_id": "10",
@@ -6586,7 +6586,7 @@
     },
     "07": {
       "batch_id": "07",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0017",
@@ -6595,9 +6595,26 @@
           "initial_csv_status": "queued",
           "status": "PENDING",
           "product_page": "https://mikrotik.com/product/ftc21",
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "research_notes": "Gallery shows DC, two RJ45, one SFP and the open fiber tray. Official datasheet lists 254 × 97 × 35 mm. Official store category is Accessories, but the datasheet and current catalogue identify a standalone managed SwOS Lite switch. Confirm the projected connector panel dimensions and category placement before artwork.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2426_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1200,
+              "pixel_height": 1200,
+              "orientation": "Open end, socket faces",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2425_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 562,
+              "pixel_height": 1200,
+              "orientation": "Open enclosure and fiber tray",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
@@ -6605,7 +6622,10 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
+          }
         },
         {
           "id": "mt-0131",
@@ -6614,7 +6634,7 @@
           "initial_csv_status": "queued",
           "status": "PENDING",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Live upstream dev README lists KNOT in the roadmap. No active claim was found in the open issue or open PR search. Recheck each run.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -6624,7 +6644,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          ],
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "roadmap_name": "KNOT",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0142",
@@ -6633,7 +6661,7 @@
           "initial_csv_status": "queued",
           "status": "PENDING",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Live upstream dev README lists wAP LR9G kit in the roadmap. No active claim was found in the open issue or open PR search. Recheck each run.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -6643,83 +6671,197 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          ],
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "roadmap_name": "wAP LR9G kit",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0162",
           "product_name": "LHG R",
           "product_code": "RBLHGR",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/rblhgr",
+          "research_notes": "All four official XL views show the rear feed housing closed. Exact open-bay socket orientation and placement could not be established. Historic exterior alias from the LHG LTE kit retained.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1874_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1133,
+              "pixel_height": 1200,
+              "orientation": "Oblique rear and mount",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1875_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1071,
+              "pixel_height": 1200,
+              "orientation": "Opposite oblique rear",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1876_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1600,
+              "pixel_height": 1200,
+              "orientation": "Side of dish and rear feed housing",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1877_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1249,
+              "pixel_height": 1200,
+              "orientation": "Rear elevation with bay closed",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "All four official XL views show the rear feed housing closed. Exact open-bay socket orientation and placement could not be established. Historic exterior alias from the LHG LTE kit retained."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "BLOCKED_REFERENCE"
+          }
         },
         {
           "id": "mt-0209",
           "product_name": "RB411R",
           "product_code": "RB411R",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB411R",
+          "research_notes": "Compared model-specific brochure and component-side XL photo with the render. One PoE Ethernet jack and two U.FL sockets. The model brochure specifies no DC jack, DB9 or MiniPCI slot. The photographed DC IN legend sits by unpopulated pads. Checked mounting holes, RF shield, reset switch and PCB scale. RJ45 contacts and latch are outside the component-side projection. Minor passives and traces are stylised.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1684_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1112,
+              "pixel_height": 1200,
+              "orientation": "Orthographic component side",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_COMPONENT_SIDE",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routerboard/RB411R.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "3b93fc27ddb54d2e8e224cf2bfaa797740c64e54",
+            "svg_sha256": "02cbdb9ec4872dee32917f14ebc1793ac3c4e88937b886e7705b3797af0a2d21",
+            "category_library_blob": "2a034807d5e60ef8ee627f467f34c9bac7ca828c"
+          },
+          "library_title": "RB411R",
+          "checkpoint_commit": "f0f7f1370c221ced7142730047a7b8984714ccd3",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/rb411r_130540.pdf"
+          ],
+          "library_path": "library/MikroTik-routerboard.xml",
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 3,
+            "pcb_dimensions_mm": [
+              105,
+              105
+            ],
+            "live_drawio_import": "PASS_COMMIT_PINNED_PALETTE_AND_BOTH_CANVAS_INSERTIONS",
+            "intent_commit": "f61518834a0d358ea4f72f35be0442a33b8dba5d"
+          }
         },
         {
           "id": "mt-0224",
           "product_name": "RB493",
           "product_code": "RB493",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB493",
+          "research_notes": "Compared model-specific brochure and component-side XL photo with the render. Eight Fast Ethernet jacks on the left, ninth Ethernet at the lower edge, DB9 RS232, DC power and three internal MiniPCI slots. Eleven anchors for external connections. Checked mounting holes, PCB scale and lower edge geometry. RJ45 contacts and latch are outside the component-side projection. Minor passives and traces are stylised.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/649_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 777,
+              "pixel_height": 1200,
+              "orientation": "Orthographic component side",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_XL_COMPONENT_SIDE",
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routerboard/RB493.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "534ff92fd750ca7a4c5b772715ef2c0ab1e17eae",
+            "svg_sha256": "95a497415e8f3316a1843df96184d887a4e88cd5b4bd69cb60a4966c6d0b8845",
+            "category_library_blob": "2a034807d5e60ef8ee627f467f34c9bac7ca828c"
+          },
+          "library_title": "RB493",
+          "checkpoint_commit": "f0f7f1370c221ced7142730047a7b8984714ccd3",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/rb493_130543.pdf"
+          ],
+          "library_path": "library/MikroTik-routerboard.xml",
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 11,
+            "pcb_dimensions_mm": [
+              105,
+              160
+            ],
+            "live_drawio_import": "PASS_COMMIT_PINNED_PALETTE_AND_BOTH_CANVAS_INSERTIONS",
+            "intent_commit": "f61518834a0d358ea4f72f35be0442a33b8dba5d"
+          }
         },
         {
           "id": "mt-0235",
           "product_name": "RB850Gx2",
           "product_code": "RB850Gx2",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RB850Gx2",
+          "research_notes": "Official XL view resolves PCB, five RJ45 shields, DB9, and two populated barrel-shaped housings at the left and lower edges. Manufacturer specification lists one DC jack plus PoE. Exact revision, connector faces and function of the second housing need corroboration before anchors or artwork.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/991_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 917,
+              "pixel_height": 1200,
+              "orientation": "Orthographic component side",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Official XL view resolves PCB, five RJ45 shields, DB9, and two populated barrel-shaped housings at the left and lower edges. Manufacturer specification lists one DC jack plus PoE. Exact revision, connector faces and function of the second housing need corroboration before anchors or artwork."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "BLOCKED_REFERENCE"
+          }
         },
         {
           "id": "mt-0239",
@@ -6728,7 +6870,7 @@
           "initial_csv_status": "queued",
           "status": "PENDING",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Live upstream dev README lists RB912UAG-2HPnD in the roadmap. No active claim was found in the open issue or open PR search. Recheck each run.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -6738,7 +6880,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          ],
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "roadmap_name": "RB912UAG-2HPnD",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0266",
@@ -6747,7 +6897,7 @@
           "initial_csv_status": "queued",
           "status": "PENDING",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Live upstream dev README lists CRS326-24S+2Q+RM in the roadmap. No active claim was found in the open issue or open PR search. Recheck each run.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -6757,7 +6907,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          ],
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "roadmap_name": "CRS326-24S+2Q+RM",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0279",
@@ -6766,7 +6924,7 @@
           "initial_csv_status": "queued",
           "status": "PENDING",
           "product_page": null,
-          "research_notes": null,
+          "research_notes": "Live upstream dev README lists CRS804 DDQ in the roadmap. No active claim was found in the open issue or open PR search. Recheck each run.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -6776,26 +6934,56 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "research_source_links": [
+            "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          ],
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "roadmap_name": "CRS804 DDQ",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0305",
           "product_name": "LDF 2",
           "product_code": "RBLDF-2nD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/ldf_2",
+          "research_notes": "Official XL gallery shows the enclosed 84 × 84 × 115 mm device and rear cable access. It does not resolve the socket face or latch orientation of the single Ethernet port.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1535_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1392,
+              "pixel_height": 1200,
+              "orientation": "Oblique enclosure with closed connector stem",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1536_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1180,
+              "pixel_height": 1200,
+              "orientation": "Connector stem with socket face obscured",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Official XL gallery shows the enclosed 84 × 84 × 115 mm device and rear cable access. It does not resolve the socket face or latch orientation of the single Ethernet port."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "BLOCKED_REFERENCE"
+          }
         },
         {
           "id": "mt-0337",
@@ -6803,10 +6991,35 @@
           "product_code": "RBQRTG-2SHPnD",
           "initial_csv_status": "queued",
           "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "product_page": "https://mikrotik.com/product/RBQRTG-2SHPnDr2",
+          "research_notes": "The exact QRT 2 product page specifies RBQRTG-2SHPnD and 309 × 230 × 50 mm enclosure dimensions. The two open-bay gallery views resolve one shielded RJ45 and reset. The archive contains the distinct QRT 5, not this service code. Check rear panel mounting geometry against gallery before rendering.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/866_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1073,
+              "pixel_height": 1200,
+              "orientation": "Rear housing and fitted mount",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/906_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1807,
+              "pixel_height": 1200,
+              "orientation": "Oblique open port bay",
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/907_xl.webp",
+              "resolution": "XL",
+              "pixel_width": 1920,
+              "pixel_height": 976,
+              "orientation": "Near-frontal open port bay",
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "INSPECTED_MANUFACTURER_XL_REFERENCE",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
@@ -6814,12 +7027,40 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "RESEARCH_READY_FOR_ARTWORK_QA"
+          }
         }
       ],
       "consumed_review_labels": [],
       "review_history": [],
-      "blockers": []
+      "blockers": [
+        {
+          "id": "mt-0162",
+          "product_name": "LHG R",
+          "evidence": "All four official XL views show the rear feed housing closed. Exact open-bay socket orientation and placement could not be established. Historic exterior alias from the LHG LTE kit retained."
+        },
+        {
+          "id": "mt-0235",
+          "product_name": "RB850Gx2",
+          "evidence": "Official XL view resolves PCB, five RJ45 shields, DB9, and two populated barrel-shaped housings at the left and lower edges. Manufacturer specification lists one DC jack plus PoE. Exact revision, connector faces and function of the second housing need corroboration before anchors or artwork."
+        },
+        {
+          "id": "mt-0305",
+          "product_name": "LDF 2",
+          "evidence": "Official XL gallery shows the enclosed 84 × 84 × 115 mm device and rear cable access. It does not resolve the socket face or latch orientation of the single Ethernet port."
+        }
+      ],
+      "production_summary": {
+        "date": "2026-12-16",
+        "new_artwork": 2,
+        "migrated_artwork": 0,
+        "upstream_covered": 0,
+        "roadmap_only": 5,
+        "reference_blockers": 3,
+        "research_ready": 2
+      }
     },
     "08": {
       "batch_id": "08",
@@ -7356,7 +7597,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "3a2d32c7f9c1696b0e043a28ebce24357a8e42bd",
+    "last_verified_artwork_head": "f0f7f1370c221ced7142730047a7b8984714ccd3",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -8448,7 +8689,7 @@
       {
         "id": "2026-12-16-b07-rb411r-rb493",
         "date": "2026-12-16",
-        "status": "PENDING_ARTWORK",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "07",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "3a2d32c7f9c1696b0e043a28ebce24357a8e42bd",
@@ -8578,22 +8819,31 @@
         "verification": {
           "visual": "PASS_RENDERED_EXACT_MANUFACTURER_COMPONENT_SIDE_VIEWS",
           "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_ANCHOR_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
-          "live_drawio_import": "PENDING"
+          "live_drawio_import": "PASS_COMMIT_PINNED_PALETTE_AND_BOTH_CANVAS_INSERTIONS"
+        },
+        "intent_commit": "f61518834a0d358ea4f72f35be0442a33b8dba5d",
+        "artwork_commit": "f0f7f1370c221ced7142730047a7b8984714ccd3",
+        "verified_path_blobs": {
+          "README.md": "32574c7fe415e345da9df71e53003d1a2ef2a0e4",
+          "CHANGELOG.md": "43df33d682ccaf90ba5b5dee1b590e8c34078408",
+          "library/MikroTik-routerboard.xml": "2a034807d5e60ef8ee627f467f34c9bac7ca828c",
+          "svg/routerboard/RB411R.svg": "3b93fc27ddb54d2e8e224cf2bfaa797740c64e54",
+          "svg/routerboard/RB493.svg": "534ff92fd750ca7a4c5b772715ef2c0ab1e17eae"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 72,
+      "unique_models": 74,
       "category_libraries": 9,
-      "source_svgs": 78,
+      "source_svgs": 80,
       "indoor_wireless_unique_models": 15,
-      "routerboard_unique_models": 6,
+      "routerboard_unique_models": 8,
       "routers_unique_models": 22,
       "lte_5g_unique_models": 4,
       "wireless_systems_unique_models": 1
     },
     "batch_selection": {
-      "batch": "06",
+      "batch": "07",
       "earlier_legacy_batches": [
         "01",
         "02"
@@ -8617,7 +8867,8 @@
       "next_eligible_batch": "07",
       "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run.",
       "batch_05_followup": "Two exact open connector-bay reference blockers and seven roadmap-only deferrals. Recheck under live upstream. Batch 06 is the next eligible production batch if these remain unresolved.",
-      "batch_06_followup": "Four new models verified, one upstream match and one regional alias. Four roadmap deferrals and three reference blockers remain."
+      "batch_06_followup": "Four new models verified, one upstream match and one regional alias. Four roadmap deferrals and three reference blockers remain.",
+      "batch_07_followup": "Two new models verified. Continue with FTC21 and QRT 2, then recheck three reference blockers and five roadmap deferrals. No exact upstream coverage in this batch."
     }
   }
 }
