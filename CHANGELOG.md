@@ -14,6 +14,8 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **RB411R:** component-side board view with one Fast Ethernet PoE input and two U.FL connectors.
+- **RB493:** component-side board view with nine Fast Ethernet jacks, DB9 console, DC input and three MiniPCI slots.
 - **Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA):** rear with the antenna cover removed, two SMA connectors, five Ethernet ports, DC and USB.
 - **NetMetal 5 (RB922UAGS-5HPacD-NM):** open lower connector panel with SFP, Ethernet, USB and reset.
 - **LtAP 4G kit (RBLtAP-2HnD&R11e-4G):** open-bay port-side elevation with DC, automotive power, USB, Ethernet, DB9 serial console, three SIM slots and GPS.
