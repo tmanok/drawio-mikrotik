@@ -8444,6 +8444,142 @@
           "svg/lte-5g/S53UG+5HaxD2HaxD-TC&FG621-EA.svg": "26ed60f44bf4eed66e059cf7e89fcda1dcd74c58",
           "svg/wireless-systems/RB922UAGS-5HPacD-NM.svg": "34589cb244cafac1e3e634968284645b93c44fbd"
         }
+      },
+      {
+        "id": "2026-12-16-b07-rb411r-rb493",
+        "date": "2026-12-16",
+        "status": "PENDING_ARTWORK",
+        "batch": "07",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "3a2d32c7f9c1696b0e043a28ebce24357a8e42bd",
+        "expected_state_parent": "fefd72484c2a1054cdfe50bd62e342eb87fbd92e",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "targets": {
+          "README.md": "32574c7fe415e345da9df71e53003d1a2ef2a0e4",
+          "CHANGELOG.md": "43df33d682ccaf90ba5b5dee1b590e8c34078408",
+          "library/MikroTik-routerboard.xml": "2a034807d5e60ef8ee627f467f34c9bac7ca828c",
+          "svg/routerboard/RB411R.svg": "3b93fc27ddb54d2e8e224cf2bfaa797740c64e54",
+          "svg/routerboard/RB493.svg": "534ff92fd750ca7a4c5b772715ef2c0ab1e17eae"
+        },
+        "models": [
+          {
+            "id": "mt-0209",
+            "title": "RB411R",
+            "board": [
+              105,
+              105
+            ],
+            "photo": "https://cdn.mikrotik.com/web-assets/rb_images/1684_xl.webp",
+            "size": [
+              1112,
+              1200
+            ],
+            "brochure": "https://cdn.mikrotik.com/web-assets/product_files/rb411r_130540.pdf",
+            "qa": "Compared model-specific brochure and component-side XL photo with the render. One PoE Ethernet jack and two U.FL sockets. The model brochure specifies no DC jack, DB9 or MiniPCI slot. The photographed DC IN legend sits by unpopulated pads. Checked mounting holes, RF shield, reset switch and PCB scale. RJ45 contacts and latch are outside the component-side projection. Minor passives and traces are stylised.",
+            "product_page": "https://mikrotik.com/product/RB411R",
+            "svg_path": "svg/routerboard/RB411R.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "svg_sha256": "02cbdb9ec4872dee32917f14ebc1793ac3c4e88937b886e7705b3797af0a2d21",
+            "anchors": [
+              [
+                0.224691,
+                0.95397,
+                0
+              ],
+              [
+                0.188889,
+                0.029919,
+                0
+              ],
+              [
+                0.258025,
+                0.029919,
+                0
+              ]
+            ]
+          },
+          {
+            "id": "mt-0224",
+            "title": "RB493",
+            "board": [
+              105,
+              160
+            ],
+            "photo": "https://cdn.mikrotik.com/web-assets/rb_images/649_xl.webp",
+            "size": [
+              777,
+              1200
+            ],
+            "brochure": "https://cdn.mikrotik.com/web-assets/product_files/rb493_130543.pdf",
+            "qa": "Compared model-specific brochure and component-side XL photo with the render. Eight Fast Ethernet jacks on the left, ninth Ethernet at the lower edge, DB9 RS232, DC power and three internal MiniPCI slots. Eleven anchors for external connections. Checked mounting holes, PCB scale and lower edge geometry. RJ45 contacts and latch are outside the component-side projection. Minor passives and traces are stylised.",
+            "product_page": "https://mikrotik.com/product/RB493",
+            "svg_path": "svg/routerboard/RB493.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "svg_sha256": "95a497415e8f3316a1843df96184d887a4e88cd5b4bd69cb60a4966c6d0b8845",
+            "anchors": [
+              [
+                0.048027,
+                0.163333,
+                0
+              ],
+              [
+                0.048027,
+                0.26,
+                0
+              ],
+              [
+                0.048027,
+                0.355556,
+                0
+              ],
+              [
+                0.048027,
+                0.452222,
+                0
+              ],
+              [
+                0.048027,
+                0.547778,
+                0
+              ],
+              [
+                0.048027,
+                0.643333,
+                0
+              ],
+              [
+                0.048027,
+                0.74,
+                0
+              ],
+              [
+                0.048027,
+                0.835556,
+                0
+              ],
+              [
+                0.571184,
+                0.947778,
+                0
+              ],
+              [
+                0.291595,
+                0.973333,
+                0
+              ],
+              [
+                0.789022,
+                0.953333,
+                0
+              ]
+            ]
+          }
+        ],
+        "verification": {
+          "visual": "PASS_RENDERED_EXACT_MANUFACTURER_COMPONENT_SIDE_VIEWS",
+          "structural": "PASS_SVG_XML_JSON_EXACT_SVG_AND_ANCHOR_ROUNDTRIP_PRIOR_ENTRIES_UNCHANGED",
+          "live_drawio_import": "PENDING"
+        }
       }
     ],
     "production_inventory": {
