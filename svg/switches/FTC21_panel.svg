@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="554.29" height="200.0" viewBox="0 0 97 35">
+  <title>FTC21 (inner panel)</title>
+  <desc>Orthographic connector-side elevation, cover and fiber spool omitted from the port face, 97 by 35 mm enclosure projection. Original drawing by Triston Line, CC BY-SA 4.0. Referenced to MikroTik FTC21 product photographs.</desc>
+  <defs>
+    <linearGradient id="shell" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fff"/><stop offset="1" stop-color="#d0d1ca"/>
+    </linearGradient>
+    <linearGradient id="panel" x2="0" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#afb0aa"/><stop offset="1" stop-color="#e3e3dc"/>
+    </linearGradient>
+  </defs>
+  <path d="M9 0H88Q90 0 91 2L97 13V33Q97 35 95 35H2Q0 35 0 33V13L6 2Q7 0 9 0Z" fill="url(#shell)"/>
+  <path d="M3.7 8.9Q48.5 7.1 93.3 8.9L96.2 15V32H.8V15Z" fill="#85867e"/>
+  <path d="M4.9 9.65Q48.5 8 92.1 9.65L95.5 16V31.25H1.5V16Z" fill="url(#panel)"/>
+  <path d="M0 31.4H97V33Q97 35 95 35H2Q0 35 0 33Z" fill="#c7c8c0"/>
+  <path d="M3 32.3H94" stroke="#e7e7df" stroke-width=".55"/>
+  <g fill="#c9cac2">
+    <rect x="21.1" y="10.75" width="1.6" height="2.4" rx=".6"/>
+    <rect x="47.7" y="10.3" width="1.6" height="2.4" rx=".6"/>
+    <rect x="74.2" y="10.75" width="1.6" height="2.4" rx=".6"/>
+  </g>
+  <rect x="17.5" y="16.65" width="10.4" height="11.65" rx=".65" fill="#2d2e2c"/>
+  <circle cx="22.7" cy="21.6" r="3.65" fill="#111210" stroke="#696b65" stroke-width=".55"/>
+  <circle cx="22.7" cy="21.6" r=".85" fill="#a5a9a2"/>
+  <path d="M13.75 23.4v1.55m-.65-1.15a1.25 1.25 0 1 0 1.3 0" fill="none" stroke="#626560" stroke-width=".3"/>
+  <g fill="none" stroke="#666963" stroke-width=".17">
+    <circle cx="19.6" cy="14.55" r=".85"/><circle cx="25.1" cy="14.55" r=".85"/>
+    <path d="M19.08 14.55h1.04m4.46 0h1.04m-.52-.52v1.04m-4.65-.52h.93m2.87 0h-1.01m-.28-.82a.87.87 0 1 0 0 1.64"/>
+    <circle cx="22.5" cy="14.55" r=".2" fill="#666963"/>
+  </g>
+  <rect x="31.05" y="13.85" width="35.9" height="14.6" fill="#aaa9a3" stroke="#494b46" stroke-width=".3"/>
+  <g transform="translate(31.5 14.6)">
+    <rect x="0" y="0" width="17" height="13" rx=".4" fill="#4f4e4a"/>
+    <rect x=".45" y=".45" width="16.1" height="12.1" rx=".25" fill="#b1b0a5"/>
+    <path d="M2 10.9V4.7h1.7V3.2h2.2V1.5h5.2v1.7h2.2v1.5H15v6.2Z" fill="#141513"/>
+    <path d="M4.93 6.35v4.2 M5.95 6.35v4.2 M6.97 6.35v4.2 M7.99 6.35v4.2 M9.01 6.35v4.2 M10.03 6.35v4.2 M11.05 6.35v4.2 M12.07 6.35v4.2" fill="none" stroke="#b19250" stroke-width=".54"/>
+    <rect x="1.1" y="1.45" width="3.3" height="1.65" rx=".4" fill="#b19942"/><rect x="12.6" y="1.45" width="3.3" height="1.65" rx=".4" fill="#55734a"/>
+  </g>
+  <g transform="translate(49.5 14.6)">
+    <rect x="0" y="0" width="17" height="13" rx=".4" fill="#4f4e4a"/>
+    <rect x=".45" y=".45" width="16.1" height="12.1" rx=".25" fill="#b1b0a5"/>
+    <path d="M2 10.9V4.7h1.7V3.2h2.2V1.5h5.2v1.7h2.2v1.5H15v6.2Z" fill="#141513"/>
+    <path d="M4.93 6.35v4.2 M5.95 6.35v4.2 M6.97 6.35v4.2 M7.99 6.35v4.2 M9.01 6.35v4.2 M10.03 6.35v4.2 M11.05 6.35v4.2 M12.07 6.35v4.2" fill="none" stroke="#b19250" stroke-width=".54"/>
+    <rect x="1.1" y="1.45" width="3.3" height="1.65" rx=".4" fill="#b19942"/><rect x="12.6" y="1.45" width="3.3" height="1.65" rx=".4" fill="#55734a"/>
+  </g>
+  <rect x="69.2" y="17.7" width="16.6" height="10.8" rx=".5" fill="#393b38"/>
+  <rect x="69.65" y="18.15" width="15.7" height="9.9" rx=".25" fill="#979b96"/>
+  <path d="M70.25 18.7h14.5v8.7H80v.6h-5v-.6h-4.75Z" fill="#131514"/>
+  <path d="M74.9 27.45h5.2" stroke="#a7aba5" stroke-width=".65"/>
+  <path d="M86.3 13.1 89.6 26.25Q90.6 28 92.5 27.2Q94 26.65 93.7 24.7L92.2 13.1" fill="none" stroke="#333631" stroke-width=".48"/>
+  <circle cx="91.7" cy="24.65" r="1.14" fill="#babbb4" stroke="#dfe0d8" stroke-width=".38"/>
+  <g font-family="Arial,Liberation Sans,sans-serif" font-size="2.1" fill="#555851">
+    <text x="31.7" y="13.15">ACT</text><text x="40" y="13.15">PoE in</text><text x="50" y="13.15">ACT</text>
+    <text x="69.6" y="17.03">ACT</text><text x="80.4" y="17.03">2.5G</text>
+    <text x="17.8" y="30.75">24-57V</text><text x="39.25" y="30.75">24-57V</text>
+    <text x="88.2" y="14.1" transform="rotate(72 88.2 14.1)" font-size="1.6">Reset</text>
+  </g>
+  <rect x="31.1" y="28.75" width="7.55" height="2.55" rx=".13" fill="#5c5f59"/>
+  <text x="31.45" y="30.65" font-family="Arial,Liberation Sans,sans-serif" font-size="1.85" font-weight="bold" fill="#f4f4eb">PoE in</text>
+</svg>

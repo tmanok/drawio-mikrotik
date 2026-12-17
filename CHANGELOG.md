@@ -14,6 +14,9 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **FTC21:** orthographic inner panel with DC input, two shielded Gigabit Ethernet jacks, one SFP cage, status LEDs and reset.
+- **QRT 2 (RBQRTG-2SHPnD):** open-bay rear view with the shielded Gigabit PoE input, reset, signal indicators and mounting features.
+- **RB850Gx2:** component-side RouterBOARD view with five Gigabit Ethernet jacks, two DC inputs and DB9 console.
 - **RB411R:** component-side board view with one Fast Ethernet PoE input and two U.FL connectors.
 - **RB493:** component-side board view with nine Fast Ethernet jacks, DB9 console, DC input and three MiniPCI slots.
 - **Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA):** rear with the antenna cover removed, two SMA connectors, five Ethernet ports, DC and USB.
