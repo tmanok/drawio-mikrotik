@@ -8830,6 +8830,336 @@
           "svg/routerboard/RB411R.svg": "3b93fc27ddb54d2e8e224cf2bfaa797740c64e54",
           "svg/routerboard/RB493.svg": "534ff92fd750ca7a4c5b772715ef2c0ab1e17eae"
         }
+      },
+      {
+        "id": "2026-12-17-b07-ftc21-qrt2-rb850gx2",
+        "date": "2026-12-17",
+        "batch": "07",
+        "status": "INTENT_RECORDED",
+        "expected_artwork_parent": "f0f7f1370c221ced7142730047a7b8984714ccd3",
+        "expected_state_parent": "71440ef2b6d0eb8d706ea9a26d2ccb759d7cd2dd",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-routerboard.xml",
+          "library/MikroTik-switches.xml",
+          "library/MikroTik-wireless-systems.xml",
+          "svg/routerboard/RB850Gx2.svg",
+          "svg/switches/FTC21_panel.svg",
+          "svg/wireless-systems/RBQRTG-2SHPnD_rear.svg"
+        ],
+        "intended_path_blobs": {
+          "CHANGELOG.md": "1190e4e4863e6d53218e7cdbb71092231e8b8dab",
+          "README.md": "65ee0539304f93a56f38bb6af6308bd5f2064f1f",
+          "svg/routerboard/RB850Gx2.svg": "f265099e7264e366f664ad09ac5a3f74b8f627ae",
+          "svg/switches/FTC21_panel.svg": "611a8c473502b8494cd44aeeae76b355abe1d2ad",
+          "svg/wireless-systems/RBQRTG-2SHPnD_rear.svg": "5d8c2402aa7d4e36c979e1caf574689c94f81956",
+          "library/MikroTik-routerboard.xml": "0600baa226d07022a774c204c9cc8714b76dfdf0",
+          "library/MikroTik-switches.xml": "f9a13823f2337dd1dc830ecd99715b38773cb020",
+          "library/MikroTik-wireless-systems.xml": "77c67e7baad05fa89746e7fd7c67ac7f850965d5"
+        },
+        "intended_path_sha256": {
+          "CHANGELOG.md": "4cb5f036171bc01cca92c8e900f7a2fa0bfb3d87c9f19df955be5d6ded5d5a05",
+          "README.md": "33877474b5e7d0e3566f302713358e259f24b9127455e748e3b63c050e04deac",
+          "library/MikroTik-routerboard.xml": "8f0f0c320ace504cab37d4c08a5711b5bbcc333245d5637b86a9f4f30304c0b9",
+          "library/MikroTik-switches.xml": "6a94fafac409f7b7de96c065e1907f03e6d59c0f216f9032244e7d3069a200fe",
+          "library/MikroTik-wireless-systems.xml": "b43f21f7f3881b2fdfd52bf63feebbb9d346a36562bb917ba76d2a8943c43bc9",
+          "svg/routerboard/RB850Gx2.svg": "d7a227209bcea6e65d7a6242c5b18f51dbc006aceaee38e9df7c1f2b50f1b2e9",
+          "svg/switches/FTC21_panel.svg": "5f0ce4841d5bbf59a159d84580072033bb83a771082cc108b4c9d3d990589c55",
+          "svg/wireless-systems/RBQRTG-2SHPnD_rear.svg": "e32bd645e5b7b3c9e40b7cacc1f0ffe0e2dc89aefebd298586c0ca4973e48396"
+        },
+        "models": [
+          {
+            "id": "mt-0017",
+            "code": "FTC21",
+            "title": "FTC21 (inner panel)",
+            "category": "switches",
+            "suffix": "_panel",
+            "dims": [
+              97,
+              35
+            ],
+            "enclosure": [
+              254,
+              97,
+              35
+            ],
+            "centers": [
+              [
+                22.7,
+                21.6
+              ],
+              [
+                40,
+                21.5
+              ],
+              [
+                58,
+                21.5
+              ],
+              [
+                77.5,
+                23.1
+              ]
+            ],
+            "product_page": "https://mikrotik.com/product/ftc21",
+            "brochures": [
+              "https://cdn.mikrotik.com/web-assets/product_files/FTC21_241256.pdf"
+            ],
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/2425_xl.webp",
+                "px": [
+                  562,
+                  1200
+                ],
+                "orientation": "open enclosure and fiber tray"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/2426_xl.webp",
+                "px": [
+                  1200,
+                  1200
+                ],
+                "orientation": "connector face close-up"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/2427_xl.webp",
+                "px": [
+                  558,
+                  1200
+                ],
+                "orientation": "closed cover"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/2428_xl.webp",
+                "px": [
+                  534,
+                  1200
+                ],
+                "orientation": "rear housing"
+              }
+            ],
+            "qa": "Inkscape render compared with exact manufacturer XL views. Orthographic 97 × 35 mm end projection with the cover off the connector face, left barrel DC input, both Ethernet openings, LEDs and the SFP cage, followed by reset. Eight straight contacts per RJ45 opposite the top latch relief. Fiber spool outside the connector plane. Small housing contours and inter-port spacings estimated from photos. Classified in Switches because it performs managed L2 switching in SwOS Lite.",
+            "path": "svg/switches/FTC21_panel.svg",
+            "library": "library/MikroTik-switches.xml",
+            "size": [
+              554.29,
+              200
+            ],
+            "anchors": [
+              [
+                0.234021,
+                0.617143,
+                0
+              ],
+              [
+                0.412371,
+                0.614286,
+                0
+              ],
+              [
+                0.597938,
+                0.614286,
+                0
+              ],
+              [
+                0.798969,
+                0.66,
+                0
+              ]
+            ],
+            "svg_sha256": "5f0ce4841d5bbf59a159d84580072033bb83a771082cc108b4c9d3d990589c55",
+            "library_sha256": "6a94fafac409f7b7de96c065e1907f03e6d59c0f216f9032244e7d3069a200fe"
+          },
+          {
+            "id": "mt-0337",
+            "code": "RBQRTG-2SHPnD",
+            "title": "QRT 2 (RBQRTG-2SHPnD, rear)",
+            "category": "wireless-systems",
+            "suffix": "_rear",
+            "dims": [
+              230,
+              309
+            ],
+            "enclosure": [
+              309,
+              230,
+              50
+            ],
+            "centers": [
+              [
+                96.5,
+                267.9
+              ]
+            ],
+            "product_page": "https://mikrotik.com/product/RBQRTG-2SHPnDr2",
+            "brochures": [],
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/866_xl.webp",
+                "px": [
+                  1073,
+                  1200
+                ],
+                "orientation": "rear housing and mast clamp"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/906_xl.webp",
+                "px": [
+                  1807,
+                  1200
+                ],
+                "orientation": "open bay with product sticker and LED legends"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/907_xl.webp",
+                "px": [
+                  1920,
+                  976
+                ],
+                "orientation": "open connector bay and RJ45 face"
+              }
+            ],
+            "qa": "Inkscape render compared with exact manufacturer XL rear and open-bay views. One left-side shielded PoE RJ45 with a top latch and straight bottom contacts, recessed reset to the right, PWR/ETH/USR and signal indicators, cooling fins, mounting zone and grounding stud. The removable mast clamp and access cover are omitted from the open-bay projection. Mounting and small label detail are simplified. This is QRT 2, distinct from archived QRT 5 artwork.",
+            "path": "svg/wireless-systems/RBQRTG-2SHPnD_rear.svg",
+            "library": "library/MikroTik-wireless-systems.xml",
+            "size": [
+              1314.29,
+              1765.71
+            ],
+            "anchors": [
+              [
+                0.419565,
+                0.86699,
+                0
+              ]
+            ],
+            "svg_sha256": "e32bd645e5b7b3c9e40b7cacc1f0ffe0e2dc89aefebd298586c0ca4973e48396",
+            "library_sha256": "b43f21f7f3881b2fdfd52bf63feebbb9d346a36562bb917ba76d2a8943c43bc9"
+          },
+          {
+            "id": "mt-0235",
+            "code": "RB850Gx2",
+            "title": "RB850Gx2",
+            "category": "routerboard",
+            "suffix": "",
+            "dims": [
+              96,
+              124
+            ],
+            "board": [
+              90,
+              115
+            ],
+            "centers": [
+              [
+                94,
+                9.8
+              ],
+              [
+                94,
+                28.3
+              ],
+              [
+                94,
+                46.8
+              ],
+              [
+                94,
+                65.3
+              ],
+              [
+                94,
+                83.2
+              ],
+              [
+                7.7,
+                85
+              ],
+              [
+                29.75,
+                116.45
+              ],
+              [
+                73.35,
+                121
+              ]
+            ],
+            "product_page": "https://mikrotik.com/product/RB850Gx2",
+            "brochures": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb850Gx2-qg_181003.pdf",
+              "https://cdn.mikrotik.com/web-assets/product_files/RBB850Gx2-150311085304_150304.pdf"
+            ],
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/991_xl.webp",
+                "px": [
+                  917,
+                  1200
+                ],
+                "orientation": "component side and both barrel jack housings"
+              }
+            ],
+            "qa": "Inkscape render compared with the exact manufacturer XL component-side view. 90 × 115 mm PCB scaled with connector overhangs, five shielded RJ45s, two barrel inputs and one DB9, with mounting holes, both heatsinks, buzzer, capacitor clusters and visible reset. The quick guide identifies both J1/J2 as direct power inputs. Component-side projection shows Ethernet shells rather than socket faces, and board components and traces are stylized.",
+            "path": "svg/routerboard/RB850Gx2.svg",
+            "library": "library/MikroTik-routerboard.xml",
+            "size": [
+              548.57,
+              708.57
+            ],
+            "anchors": [
+              [
+                0.979167,
+                0.079032,
+                0
+              ],
+              [
+                0.979167,
+                0.228226,
+                0
+              ],
+              [
+                0.979167,
+                0.377419,
+                0
+              ],
+              [
+                0.979167,
+                0.526613,
+                0
+              ],
+              [
+                0.979167,
+                0.670968,
+                0
+              ],
+              [
+                0.080208,
+                0.685484,
+                0
+              ],
+              [
+                0.309896,
+                0.939113,
+                0
+              ],
+              [
+                0.764062,
+                0.975806,
+                0
+              ]
+            ],
+            "svg_sha256": "d7a227209bcea6e65d7a6242c5b18f51dbc006aceaee38e9df7c1f2b50f1b2e9",
+            "library_sha256": "8f0f0c320ace504cab37d4c08a5711b5bbcc333245d5637b86a9f4f30304c0b9"
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOGRAPHS",
+          "structural": "PASS_SCALE_EDITABLE_SVG_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRISTINE_PRIOR_ENTRIES",
+          "live_drawio_import": "PENDING"
+        }
       }
     ],
     "production_inventory": {
