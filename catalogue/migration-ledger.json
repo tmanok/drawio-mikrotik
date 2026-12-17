@@ -445,18 +445,19 @@
     }
   ],
   "last_production_reconciliation": {
-    "date": "2026-12-16",
+    "date": "2026-12-17",
     "batch": "07",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "f0f7f1370c221ced7142730047a7b8984714ccd3",
+    "production_commit": "db9f0e6649c568855d24ebd579e422029d1e39a1",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routerboard/RB411R.svg",
-      "svg/routerboard/RB493.svg"
+      "svg/switches/FTC21_panel.svg",
+      "svg/wireless-systems/RBQRTG-2SHPnD_rear.svg",
+      "svg/routerboard/RB850Gx2.svg"
     ],
     "upstream_covered_in_selected_batch": [],
-    "history_note": "RB411R and RB493 are exact unclaimed service codes absent from upstream/dev and the archive. RB411AH, RB411AR, RB493AH, and RB493G are distinct product identifiers. Historic asset dispositions retained. QRT 5 archive artwork is not QRT 2."
+    "history_note": "FTC21, RBQRTG-2SHPnD and RB850Gx2 are exact service codes absent from upstream/dev and the archived artwork. FTC21-ups and the archived QRT 5 are distinct hardware. Historic asset dispositions retained."
   },
   "production_reconciliation_history": [
     {
@@ -551,6 +552,21 @@
       ],
       "upstream_covered_in_selected_batch": [],
       "history_note": "RB411R and RB493 are exact unclaimed service codes absent from upstream/dev and the archive. RB411AH, RB411AR, RB493AH, and RB493G are distinct product identifiers. Historic asset dispositions retained. QRT 5 archive artwork is not QRT 2."
+    },
+    {
+      "date": "2026-12-17",
+      "batch": "07",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "db9f0e6649c568855d24ebd579e422029d1e39a1",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/switches/FTC21_panel.svg",
+        "svg/wireless-systems/RBQRTG-2SHPnD_rear.svg",
+        "svg/routerboard/RB850Gx2.svg"
+      ],
+      "upstream_covered_in_selected_batch": [],
+      "history_note": "FTC21, RBQRTG-2SHPnD and RB850Gx2 are exact service codes absent from upstream/dev and the archived artwork. FTC21-ups and the archived QRT 5 are distinct hardware. Historic asset dispositions retained."
     }
   ]
 }
