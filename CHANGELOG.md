@@ -14,6 +14,8 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **RB411L:** component-side RouterBOARD view with one Fast Ethernet PoE input and an internal MiniPCI socket.
+- **NetBox 5 ax (L11UG-5HaxD-NB):** lower inner panel with PoE Ethernet, USB, reset and status indicators.
 - **FTC21:** orthographic inner panel with DC input, two shielded Gigabit Ethernet jacks, one SFP cage, status LEDs and reset.
 - **QRT 2 (RBQRTG-2SHPnD):** open-bay rear view with the shielded Gigabit PoE input, reset, signal indicators and mounting features.
 - **RB850Gx2:** component-side RouterBOARD view with five Gigabit Ethernet jacks, two DC inputs and DB9 console.

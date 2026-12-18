@@ -7,7 +7,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- badges:start -->
 <p align="center">
-<img alt="models: 77 done, 119 planned" src="https://img.shields.io/badge/models-77%20done%20%C2%B7%20119%20planned-2b6cb0">
+<img alt="models: 79 done, 119 planned" src="https://img.shields.io/badge/models-79%20done%20%C2%B7%20119%20planned-2b6cb0">
 <a href="LICENSE"><img alt="license: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-4a5568"></a>
 <a href="#support-the-project"><img alt="Support the project" src="https://img.shields.io/badge/support%20the%20project-c2185b?logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -65,7 +65,7 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 ## Devices
 
 <!-- devices:start -->
-**77 models** in 9 categories, 119 more planned. Click a category to open its list.
+**79 models** in 9 categories, 119 more planned. Click a category to open its list.
 
 <details>
 <summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 17</summary>
@@ -204,7 +204,7 @@ Planned (3): Cube 60Pro ac, CubeSA 60Pro ac, Wireless Wire Cube Pro
 </details>
 
 <details>
-<summary><b>RouterBOARD</b> &nbsp;·&nbsp; 9</summary>
+<summary><b>RouterBOARD</b> &nbsp;·&nbsp; 10</summary>
 
 | Model | Added |
 |---|---|
@@ -216,6 +216,7 @@ Planned (3): Cube 60Pro ac, CubeSA 60Pro ac, Wireless Wire Cube Pro
 | RB450Gx4 | v1.5 |
 | RB493 | Unreleased |
 | RB850Gx2 | Unreleased |
+| RB411L | Unreleased |
 | RB911G-5HPacD | Unreleased |
 
 Planned (7): RBM33G, RB911G-5HPnD, RB912UAG-2HPnD, RB912UAG-5HPnD, RB922UAGS-5HPacD, L11UG-5HaxD, L23UGSR-5HaxD2HaxD
@@ -223,12 +224,13 @@ Planned (7): RBM33G, RB911G-5HPnD, RB912UAG-2HPnD, RB912UAG-5HPnD, RB922UAGS-5HP
 </details>
 
 <details>
-<summary><b>Wireless Systems</b> &nbsp;·&nbsp; 2</summary>
+<summary><b>Wireless Systems</b> &nbsp;·&nbsp; 3</summary>
 
 | Model | Added |
 |---|---|
 | NetMetal 5 (RB922UAGS-5HPacD-NM) | Unreleased |
 | QRT 2 (RBQRTG-2SHPnD, rear) | Unreleased |
+| NetBox 5 ax (L11UG-5HaxD-NB, inner panel) | Unreleased |
 
 </details>
 
@@ -272,7 +274,7 @@ docs/tiles/       category tiles for this README
 
 ## License
 
-Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA), NetMetal 5 (RB922UAGS-5HPacD-NM), LtAP 4G kit (RBLtAP-2HnD&R11e-4G), Crossroads (RBCRD), RB411AH, RB411R, RB493, RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence. FTC21, QRT 2 and RB850Gx2 were also contributed by Triston Line under that licence.
+Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA), NetMetal 5 (RB922UAGS-5HPacD-NM), LtAP 4G kit (RBLtAP-2HnD&R11e-4G), Crossroads (RBCRD), RB411AH, RB411R, RB493, RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence. FTC21, QRT 2, RB850Gx2, RB411L and NetBox 5 ax were also contributed by Triston Line under that licence.
 
 - **Using the shapes in your diagrams, documentation and presentations** (commercial work included) is free: no credit is needed on the diagram, and you may recolour or resize the shapes there.
 - **Redistributing the library or the shapes**, changed or not: credit the author with a link to this repository, say what you changed, and keep the same licence.
