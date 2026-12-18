@@ -9332,6 +9332,144 @@
           "svg/switches/FTC21_panel.svg": "611a8c473502b8494cd44aeeae76b355abe1d2ad",
           "svg/wireless-systems/RBQRTG-2SHPnD_rear.svg": "5d8c2402aa7d4e36c979e1caf574689c94f81956"
         }
+      },
+      {
+        "id": "2026-12-18-b08-rb411l-netbox5ax",
+        "date": "2026-12-18",
+        "batch": "08",
+        "status": "INTENT_PENDING_REMOTE_ARTWORK",
+        "expected_artwork_parent": "db9f0e6649c568855d24ebd579e422029d1e39a1",
+        "expected_state_parent": "88d88daaf73cc2fe33ba6f0dd0e484ea19b70e6a",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-routerboard.xml",
+          "library/MikroTik-wireless-systems.xml",
+          "svg/routerboard/RB411L.svg",
+          "svg/wireless-systems/L11UG-5HaxD-NB_panel.svg"
+        ],
+        "intended_path_blobs": {
+          "CHANGELOG.md": "af9e7074c144caa2e40357e382c518d1687afc13",
+          "README.md": "462efd66c29c98d73f03c788e7fda84565d07317",
+          "library/MikroTik-routerboard.xml": "c904a43b5bc1f922484c9adc83cd704b2cd14c33",
+          "library/MikroTik-wireless-systems.xml": "a08a2568e20d936358dc0822b48b576e713abde2",
+          "svg/routerboard/RB411L.svg": "c4fc238477b5e07ec9f5a03fc078798e49ef9f2e",
+          "svg/wireless-systems/L11UG-5HaxD-NB_panel.svg": "bf1a6fdf2590079b4d5d4829e1fee7c494d2e42e"
+        },
+        "intended_path_sha256": {
+          "CHANGELOG.md": "2177e88ed320495e465afa564bf48e2a25adfe4f22eb15235da37315ff14d727",
+          "README.md": "c73d610724d51273077b63594f31116e1a2d854548e7efe0a0289534f12e28da",
+          "library/MikroTik-routerboard.xml": "0850a7b587a374aa7ecd00fa83547a2231469b8a85b34ab889b8d65e685984d4",
+          "library/MikroTik-wireless-systems.xml": "cfc5b9c2f1d6fa3ffe6cc5b36a24bcde4a12015bb0a5e2f2e0b6fcabd478f5bf",
+          "svg/routerboard/RB411L.svg": "bc04e11eaa58bef19e90a76cdd334df13d06952a79b906979abd06af81f498a8",
+          "svg/wireless-systems/L11UG-5HaxD-NB_panel.svg": "056ddf37654722bd2233f92e021118f9585d3e82f809d4349e08a552d243a9c1"
+        },
+        "models": [
+          {
+            "id": "mt-0208",
+            "title": "RB411L",
+            "width_mm": 105.191,
+            "height_mm": 111.3,
+            "interfaces": [
+              "Fast Ethernet / passive PoE in"
+            ],
+            "points": [
+              [
+                0.212341,
+                0.930532,
+                0
+              ]
+            ],
+            "svg_path": "svg/routerboard/RB411L.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "svg_sha256": "bc04e11eaa58bef19e90a76cdd334df13d06952a79b906979abd06af81f498a8",
+            "library_sha256": "0850a7b587a374aa7ecd00fa83547a2231469b8a85b34ab889b8d65e685984d4",
+            "dimensions_px": [
+              601.09,
+              636.0
+            ],
+            "evidence": {
+              "page": "https://mikrotik.com/product/RB411L",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/880_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1131,
+                  "pixel_height": 1200,
+                  "orientation": "Orthographic component side",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/rb411L_130505.pdf",
+                "https://cdn.mikrotik.com/web-assets/product_files/RB400L_differences_130557.pdf",
+                "https://cdn.mikrotik.com/web-assets/product_files/RB411L-qg_181013.pdf"
+              ],
+              "qa": "Inkscape render compared against the exact board photo. Checked the 105 × 105 mm PCB, four mounting holes, black plastic PoE Ethernet shell with its overhang, MiniPCI position and clips, pushbutton, PCB legend and unpopulated DC and serial footprints. The board-side view shows the jack housing, with the socket face outside the projection. Passives and traces are simplified. One external Ethernet anchor."
+            }
+          },
+          {
+            "id": "mt-0326",
+            "title": "NetBox 5 ax (L11UG-5HaxD-NB, inner panel)",
+            "width_mm": 121,
+            "height_mm": 50,
+            "interfaces": [
+              "Gigabit Ethernet / passive PoE in",
+              "USB Type-A"
+            ],
+            "points": [
+              [
+                0.450413,
+                0.493,
+                0
+              ],
+              [
+                0.874793,
+                0.5,
+                0
+              ]
+            ],
+            "svg_path": "svg/wireless-systems/L11UG-5HaxD-NB_panel.svg",
+            "library_path": "library/MikroTik-wireless-systems.xml",
+            "svg_sha256": "056ddf37654722bd2233f92e021118f9585d3e82f809d4349e08a552d243a9c1",
+            "library_sha256": "cfc5b9c2f1d6fa3ffe6cc5b36a24bcde4a12015bb0a5e2f2e0b6fcabd478f5bf",
+            "dimensions_px": [
+              691.43,
+              285.71
+            ],
+            "evidence": {
+              "page": "https://mikrotik.com/product/netbox_5_ax",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/2306_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1327,
+                  "pixel_height": 1200,
+                  "orientation": "Near-frontal lower panel with the bay open",
+                  "source_type": "manufacturer_gallery"
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/2307_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1834,
+                  "pixel_height": 1200,
+                  "orientation": "Opposite antenna end",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/NetBox5ax_240425.pdf"
+              ],
+              "qa": "Inkscape render compared against the exact manufacturer open-bay photo. The lower projection uses the specified 121 mm width and 50 mm depth. Verified the left reset, centrally offset PoE Ethernet with eight straight contacts opposite the top latch, right USB Type-A, and three status plus five signal indicators. The removable lid and cable routing are outside the projection. The opposite antenna end has two RP-SMA connectors and is outside this stencil view. Two lower-panel anchors."
+            }
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
+          "live_drawio_import": "PENDING"
+        }
       }
     ],
     "production_inventory": {
