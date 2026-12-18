@@ -24,7 +24,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 05 | 14 | 3 | IN_PROGRESS |
 | 06 | 13 | 4 | IN_PROGRESS |
 | 07 | 12 | 5 | IN_PROGRESS |
-| 08 | 14 | 0 | PENDING |
+| 08 | 14 | 2 | IN_PROGRESS |
 | 09 | 13 | 0 | PENDING |
 
 ## Batch 10
@@ -418,6 +418,8 @@ December 16 checkpoint: [RB411R and RB493](https://github.com/tmanok/drawio-mikr
 December 17 checkpoint: [FTC21, QRT 2 and RB850Gx2](https://github.com/tmanok/drawio-mikrotik/commit/db9f0e6649c568855d24ebd579e422029d1e39a1) added and tested in draw.io. Five new models in Batch 07 are now verified. LHG R and LDF 2 remain reference-blocked. Five upstream roadmap deferrals persist. Batch 08 is the next eligible batch if earlier references and roadmap status are unchanged.
 
 ## Batch 08
+
+December 18 checkpoint: [RB411L and NetBox 5 ax](https://github.com/tmanok/drawio-mikrotik/commit/531d4dc56e143b84b08eebe7ebaf271d94ee0c0c) added. RB450Gx4 and CRS812 DDQ are upstream-covered. SXT 4G kit shares the SXT R exterior. Four roadmap-only deferrals and five reference blockers remain. Batch 09 is next if earlier eligibility does not change.
 
 | ID | Product | Code |
 |---|---|---|

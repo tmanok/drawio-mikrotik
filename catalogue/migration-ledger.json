@@ -445,19 +445,21 @@
     }
   ],
   "last_production_reconciliation": {
-    "date": "2026-12-17",
-    "batch": "07",
+    "date": "2026-12-18",
+    "batch": "08",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "db9f0e6649c568855d24ebd579e422029d1e39a1",
+    "production_commit": "531d4dc56e143b84b08eebe7ebaf271d94ee0c0c",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/switches/FTC21_panel.svg",
-      "svg/wireless-systems/RBQRTG-2SHPnD_rear.svg",
-      "svg/routerboard/RB850Gx2.svg"
+      "svg/routerboard/RB411L.svg",
+      "svg/wireless-systems/L11UG-5HaxD-NB_panel.svg"
     ],
-    "upstream_covered_in_selected_batch": [],
-    "history_note": "FTC21, RBQRTG-2SHPnD and RB850Gx2 are exact service codes absent from upstream/dev and the archived artwork. FTC21-ups and the archived QRT 5 are distinct hardware. Historic asset dispositions retained."
+    "upstream_covered_in_selected_batch": [
+      "svg/routerboard/RB450Gx4.svg",
+      "svg/switches/CRS812-8DS-2DQ-2DDQ-RM.svg"
+    ],
+    "history_note": "RB411L and NetBox 5 ax are new artwork. The SXT 4G kit is an exterior alias of Batch 03 SXT R, whose archived vector-sources/RBSXTR.svg remains a migration candidate. All 52 historical asset records are preserved."
   },
   "production_reconciliation_history": [
     {
@@ -567,6 +569,23 @@
       ],
       "upstream_covered_in_selected_batch": [],
       "history_note": "FTC21, RBQRTG-2SHPnD and RB850Gx2 are exact service codes absent from upstream/dev and the archived artwork. FTC21-ups and the archived QRT 5 are distinct hardware. Historic asset dispositions retained."
+    },
+    {
+      "date": "2026-12-18",
+      "batch": "08",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "531d4dc56e143b84b08eebe7ebaf271d94ee0c0c",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/routerboard/RB411L.svg",
+        "svg/wireless-systems/L11UG-5HaxD-NB_panel.svg"
+      ],
+      "upstream_covered_in_selected_batch": [
+        "svg/routerboard/RB450Gx4.svg",
+        "svg/switches/CRS812-8DS-2DQ-2DDQ-RM.svg"
+      ],
+      "history_note": "RB411L and NetBox 5 ax are new artwork. The SXT 4G kit is an exterior alias of Batch 03 SXT R, whose archived vector-sources/RBSXTR.svg remains a migration candidate. All 52 historical asset records are preserved."
     }
   ]
 }
