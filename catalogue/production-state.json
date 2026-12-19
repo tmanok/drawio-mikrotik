@@ -9624,7 +9624,7 @@
             "library_sha256": "0850a7b587a374aa7ecd00fa83547a2231469b8a85b34ab889b8d65e685984d4",
             "dimensions_px": [
               601.09,
-              636.0
+              636
             ],
             "evidence": {
               "page": "https://mikrotik.com/product/RB411L",
@@ -9716,6 +9716,234 @@
           "library/MikroTik-wireless-systems.xml": "a08a2568e20d936358dc0822b48b576e713abde2",
           "svg/routerboard/RB411L.svg": "c4fc238477b5e07ec9f5a03fc078798e49ef9f2e",
           "svg/wireless-systems/L11UG-5HaxD-NB_panel.svg": "bf1a6fdf2590079b4d5d4829e1fee7c494d2e42e"
+        }
+      },
+      {
+        "id": "2026-12-19-b09-chateau5g-hapac3lte6",
+        "date": "2026-12-19",
+        "batch": "09",
+        "status": "INTENT_PENDING_ARTWORK",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "531d4dc56e143b84b08eebe7ebaf271d94ee0c0c",
+        "expected_state_parent": "ab835e0bb569c7482ee8ec21808d81e5e8a0ddc4",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-lte-5g.xml",
+          "svg/lte-5g/D53G-5HacD2HnD-TC&RG502Q-EA_rear.svg",
+          "svg/lte-5g/RBD53GR-5HacD2HnD&R11e-LTE6.svg"
+        ],
+        "intended_path_blobs": {
+          "CHANGELOG.md": "29c573982ceac486653d540d8d2edf3456df8f6d",
+          "README.md": "37dd3d120d3cb74dc4985f7206ff55e59b4258a0",
+          "library/MikroTik-lte-5g.xml": "da465d6141bb1c44eecbaa5add89fd733a8a805a",
+          "svg/lte-5g/D53G-5HacD2HnD-TC&RG502Q-EA_rear.svg": "24fd88954a5a7671655663da6686dce9fc304ff7",
+          "svg/lte-5g/RBD53GR-5HacD2HnD&R11e-LTE6.svg": "bd44be4b10fbb3bc977b0a4b84f50cdef362aa3d"
+        },
+        "intended_path_sha256": {
+          "CHANGELOG.md": "e3b518504da2e44960e7b32433626de0535968b2c3bcc29c45eae33d56b5e79c",
+          "README.md": "9f2421f50e32284642081f67f1cf5e66d96c374b196eab5a75094a29d63ac1c0",
+          "library/MikroTik-lte-5g.xml": "9d06bf7703b9fbb39840cbdad3b56d6acf34847f71e1116988774d8378ea6b53",
+          "svg/lte-5g/D53G-5HacD2HnD-TC&RG502Q-EA_rear.svg": "09c668cc70492b781476400f3a9f3e7dceaab4eea41765c4058b42514a955eaa",
+          "svg/lte-5g/RBD53GR-5HacD2HnD&R11e-LTE6.svg": "3ea9e1e74924ed8dd50e6a62c39665470066fa71705be3e6471700e9709e413a"
+        },
+        "models": [
+          {
+            "id": "mt-0091",
+            "title": "Chateau 5G (D53G-5HacD2HnD-TC&RG502Q-EA)",
+            "width_mm": 318,
+            "height_mm": 292,
+            "interfaces": [
+              "Left external LTE/5G antenna coupling",
+              "Right external LTE/5G antenna coupling",
+              "DC input",
+              "Ethernet 1",
+              "Ethernet 2",
+              "Ethernet 3",
+              "Ethernet 4",
+              "Ethernet 5",
+              "USB Type-A"
+            ],
+            "points": [
+              [
+                0.292453,
+                0.577397,
+                0
+              ],
+              [
+                0.707547,
+                0.577397,
+                0
+              ],
+              [
+                0.331761,
+                0.914897,
+                0
+              ],
+              [
+                0.40055,
+                0.912072,
+                0
+              ],
+              [
+                0.443789,
+                0.912072,
+                0
+              ],
+              [
+                0.487028,
+                0.912072,
+                0
+              ],
+              [
+                0.530267,
+                0.912072,
+                0
+              ],
+              [
+                0.573506,
+                0.912072,
+                0
+              ],
+              [
+                0.638836,
+                0.91738,
+                0
+              ]
+            ],
+            "svg_path": "svg/lte-5g/D53G-5HacD2HnD-TC&RG502Q-EA_rear.svg",
+            "library_path": "library/MikroTik-lte-5g.xml",
+            "svg_sha256": "09c668cc70492b781476400f3a9f3e7dceaab4eea41765c4058b42514a955eaa",
+            "library_sha256": "9d06bf7703b9fbb39840cbdad3b56d6acf34847f71e1116988774d8378ea6b53",
+            "dimensions_px": [
+              1817.14,
+              1668.57
+            ],
+            "evidence": {
+              "page": "https://mikrotik.com/product/chateau_5g",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/2051_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1800,
+                  "pixel_height": 1200,
+                  "orientation": "Near-orthographic rear with antenna bay exposed",
+                  "source_type": "manufacturer_gallery"
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/2049_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1025,
+                  "pixel_height": 1200,
+                  "orientation": "Front showing enclosure and supplied antennas",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/ChateauCaseDimensions_210704.pdf",
+                "https://cdn.mikrotik.com/web-assets/product_files/Chateau_5G_220106.pdf"
+              ],
+              "qa": "Compared the Inkscape render with the exact-model rear XL photo and manufacturer dimension drawing. Five evenly spaced Gigabit RJ45s, straight contacts opposite each upper latch, vertical USB-A, barrel DC, reset/mode buttons, rear grille and RF bay verified. The nominal 240 × 156 mm chassis follows the exact model datasheet. The generic family drawing labels width 241 mm. The full 318 × 292 mm canvas includes the splayed antenna projection estimated from the exact photo. Two exterior LTE/5G couplings, five Ethernet, USB and DC are anchored."
+            }
+          },
+          {
+            "id": "mt-0102",
+            "title": "hAP ac3 LTE6 kit (RBD53GR-5HacD2HnD&R11e-LTE6)",
+            "width_mm": 251,
+            "height_mm": 42,
+            "interfaces": [
+              "DC input",
+              "Ethernet 1",
+              "Ethernet 2",
+              "Ethernet 3",
+              "Ethernet 4",
+              "Ethernet 5",
+              "USB Type-A",
+              "Micro SIM"
+            ],
+            "points": [
+              [
+                0.147211,
+                0.433333,
+                0
+              ],
+              [
+                0.311952,
+                0.398214,
+                0
+              ],
+              [
+                0.367331,
+                0.398214,
+                0
+              ],
+              [
+                0.422709,
+                0.398214,
+                0
+              ],
+              [
+                0.478088,
+                0.398214,
+                0
+              ],
+              [
+                0.533466,
+                0.398214,
+                0
+              ],
+              [
+                0.596414,
+                0.417857,
+                0
+              ],
+              [
+                0.656972,
+                0.475,
+                0
+              ]
+            ],
+            "svg_path": "svg/lte-5g/RBD53GR-5HacD2HnD&R11e-LTE6.svg",
+            "library_path": "library/MikroTik-lte-5g.xml",
+            "svg_sha256": "3ea9e1e74924ed8dd50e6a62c39665470066fa71705be3e6471700e9709e413a",
+            "library_sha256": "9d06bf7703b9fbb39840cbdad3b56d6acf34847f71e1116988774d8378ea6b53",
+            "dimensions_px": [
+              1434.29,
+              240
+            ],
+            "evidence": {
+              "page": "https://mikrotik.com/product/hap_ac3_lte6_kit",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/1932_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1920,
+                  "pixel_height": 1097,
+                  "orientation": "Low near-frontal port-side view on base",
+                  "source_type": "manufacturer_gallery"
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/1934_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 686,
+                  "pixel_height": 1200,
+                  "orientation": "Adjacent housing and stand",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/D53-DIM-v1_210757.pdf",
+                "https://cdn.mikrotik.com/web-assets/product_files/hAP-ac3LTE6kit-qg_200435.pdf"
+              ],
+              "qa": "Compared the Inkscape render with the exact kit XL port-side photo and its mounting drawing. The 251 × 42 mm horizontal projection includes the stand (39 mm enclosure). Verified five Gigabit RJ45s with straight contacts opposite the upper latch, DC barrel input, vertical USB-A, micro-SIM cover, reset and mode, moulded details and port legends. Eight anchors include the micro-SIM cover centre. Adjoining surfaces lie outside this projection."
+            }
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
+          "live_drawio_import": "PENDING"
         }
       }
     ],
