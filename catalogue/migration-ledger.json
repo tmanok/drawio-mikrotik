@@ -445,21 +445,18 @@
     }
   ],
   "last_production_reconciliation": {
-    "date": "2026-12-18",
-    "batch": "08",
+    "date": "2026-12-19",
+    "batch": "09",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "531d4dc56e143b84b08eebe7ebaf271d94ee0c0c",
+    "production_commit": "449418437957616e20506d7973391d414d7126b6",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routerboard/RB411L.svg",
-      "svg/wireless-systems/L11UG-5HaxD-NB_panel.svg"
+      "svg/lte-5g/D53G-5HacD2HnD-TC&RG502Q-EA_rear.svg",
+      "svg/lte-5g/RBD53GR-5HacD2HnD&R11e-LTE6.svg"
     ],
-    "upstream_covered_in_selected_batch": [
-      "svg/routerboard/RB450Gx4.svg",
-      "svg/switches/CRS812-8DS-2DQ-2DDQ-RM.svg"
-    ],
-    "history_note": "RB411L and NetBox 5 ax are new artwork. The SXT 4G kit is an exterior alias of Batch 03 SXT R, whose archived vector-sources/RBSXTR.svg remains a migration candidate. All 52 historical asset records are preserved."
+    "upstream_covered_in_selected_batch": [],
+    "history_note": "Two new exact-model LTE/5G stencils. None of the Batch 09 exact candidates has a verified archive asset. All 52 historical asset records preserved. Roadmap deferrals retained in the production ledger."
   },
   "production_reconciliation_history": [
     {
@@ -586,6 +583,20 @@
         "svg/switches/CRS812-8DS-2DQ-2DDQ-RM.svg"
       ],
       "history_note": "RB411L and NetBox 5 ax are new artwork. The SXT 4G kit is an exterior alias of Batch 03 SXT R, whose archived vector-sources/RBSXTR.svg remains a migration candidate. All 52 historical asset records are preserved."
+    },
+    {
+      "date": "2026-12-19",
+      "batch": "09",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "449418437957616e20506d7973391d414d7126b6",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/lte-5g/D53G-5HacD2HnD-TC&RG502Q-EA_rear.svg",
+        "svg/lte-5g/RBD53GR-5HacD2HnD&R11e-LTE6.svg"
+      ],
+      "upstream_covered_in_selected_batch": [],
+      "history_note": "Two new exact-model LTE/5G stencils. None of the Batch 09 exact candidates has a verified archive asset. All 52 historical asset records preserved. Roadmap deferrals retained in the production ledger."
     }
   ]
 }
