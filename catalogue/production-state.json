@@ -10423,6 +10423,112 @@
           "svg/indoor-wireless/RB931-2nD.svg": "293ec2efbfa2211ad477d7b1726d74d81bc3e797",
           "svg/routerboard/RB411.svg": "66e61f6acd65d4d34dc57ab82be8aa32faee5bcf"
         }
+      },
+      {
+        "id": "2026-12-20-b09-pl6411",
+        "date": "2026-12-20",
+        "batch": "09",
+        "status": "INTENT_RECORDED",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "6bf08527c27037c29255a6bddfd7d52683b70ad6",
+        "expected_state_parent": "618447508b69ea3394e2f0161cf36ffa65c99dd8",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-indoor-wireless.xml",
+          "svg/indoor-wireless/PL6411-2nD.svg"
+        ],
+        "intended_path_blobs": {
+          "CHANGELOG.md": "0ec74264cae8cbbfb6d2f1b1b0ea24024ca3cbdb",
+          "README.md": "8b75391173e17233302c5c6d318a59d99efbc7df",
+          "library/MikroTik-indoor-wireless.xml": "7907902c11071a1485635e20ac8ecb2ab8b92403",
+          "svg/indoor-wireless/PL6411-2nD.svg": "4a931612a8671e44e6bdac8a9d375d527cae0a16"
+        },
+        "intended_path_sha256": {
+          "CHANGELOG.md": "a445f10e78785c3ef73a92e072e74a680b6528631d7252117d4f6b2bcabfd55f",
+          "README.md": "2fd40106f120a1b927e89a5fd9f7f324ada75d38100aae6a12e444daf5fdd0b7",
+          "library/MikroTik-indoor-wireless.xml": "5b276eed65e4d9bf689d1ebfefe61025a3b4d14ba55c8e330c39bb5159190cfe",
+          "svg/indoor-wireless/PL6411-2nD.svg": "95be6d18223e9f9599a60031c36c8b464c281ff744465c20149fde982ffd2269"
+        },
+        "models": [
+          {
+            "id": "mt-0023",
+            "title": "PWR-LINE AP US (PL6411-2nD)",
+            "width_mm": 50,
+            "height_mm": 44,
+            "interfaces": [
+              "Fast Ethernet",
+              "Type A AC input"
+            ],
+            "points": [
+              [
+                0.644,
+                0.284091,
+                0
+              ],
+              [
+                0.5,
+                0.875,
+                0
+              ]
+            ],
+            "dimensions_px": [
+              285.71,
+              251.43
+            ],
+            "svg_path": "svg/indoor-wireless/PL6411-2nD.svg",
+            "library_path": "library/MikroTik-indoor-wireless.xml",
+            "evidence": {
+              "page": "https://www.store.mikrotikcanada.ca/data-over-powerlines/335-pwr-line-ap-us-plug-4752224002433.html",
+              "images": [
+                {
+                  "url": "https://www.store.mikrotikcanada.ca/677-large_default/pwr-line-ap-us-plug.jpg",
+                  "resolution": "800 × 800",
+                  "pixel_width": 800,
+                  "pixel_height": 800,
+                  "orientation": "LED side and Type A blade",
+                  "source_type": "distributor_gallery"
+                },
+                {
+                  "url": "https://www.store.mikrotikcanada.ca/678-large_default/pwr-line-ap-us-plug.jpg",
+                  "resolution": "800 × 800",
+                  "pixel_width": 800,
+                  "pixel_height": 800,
+                  "orientation": "Oblique LED side",
+                  "source_type": "distributor_gallery"
+                },
+                {
+                  "url": "https://www.store.mikrotikcanada.ca/679-large_default/pwr-line-ap-us-plug.jpg",
+                  "resolution": "800 × 800",
+                  "pixel_width": 800,
+                  "pixel_height": 800,
+                  "orientation": "Near-front Ethernet and reset",
+                  "source_type": "distributor_gallery"
+                },
+                {
+                  "url": "https://www.store.mikrotikcanada.ca/680-large_default/pwr-line-ap-us-plug.jpg",
+                  "resolution": "800 × 800",
+                  "pixel_width": 800,
+                  "pixel_height": 800,
+                  "orientation": "Oblique Ethernet side and Type A blades",
+                  "source_type": "distributor_gallery"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/PWR-line-ap-us_190923.pdf"
+              ],
+              "qa": "Inkscape render compared with the exact US manufacturer datasheet photo and the exact-SKU distributor connector-side image. Verified the white 50 × 33 mm connector-side enclosure, moulded lips and seam, reset directly left of the shielded Fast Ethernet jack, eight straight contacts opposite the lower latch, and the two Type A blades. The approximately 11 mm exposed blade projection is estimated from the distributor photograph. The buttons and indicators on the adjacent panel lie outside this view."
+            },
+            "svg_sha256": "95be6d18223e9f9599a60031c36c8b464c281ff744465c20149fde982ffd2269",
+            "library_sha256": "5b276eed65e4d9bf689d1ebfefe61025a3b4d14ba55c8e330c39bb5159190cfe"
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_DATASHEET_AND_DISTRIBUTOR_PHOTOS",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
+          "live_drawio_import": "PENDING"
+        }
       }
     ],
     "production_inventory": {
