@@ -10189,6 +10189,168 @@
           "svg/lte-5g/D53G-5HacD2HnD-TC&RG502Q-EA_rear.svg": "24fd88954a5a7671655663da6686dce9fc304ff7",
           "svg/lte-5g/RBD53GR-5HacD2HnD&R11e-LTE6.svg": "bd44be4b10fbb3bc977b0a4b84f50cdef362aa3d"
         }
+      },
+      {
+        "id": "2026-12-20-b09-hap-mini-rb411",
+        "date": "2026-12-20",
+        "batch": "09",
+        "status": "INTENT_RECORDED",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "449418437957616e20506d7973391d414d7126b6",
+        "expected_state_parent": "28cf8703665e0065d900fac61d030d088a533d90",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-indoor-wireless.xml",
+          "library/MikroTik-routerboard.xml",
+          "svg/indoor-wireless/RB931-2nD.svg",
+          "svg/routerboard/RB411.svg"
+        ],
+        "intended_path_blobs": {
+          "CHANGELOG.md": "2f940b6ec9c847cd1df1a872940ac9fa8c557ecf",
+          "README.md": "ab2222deaff904414fd4d8c17c4b3099daf07ee8",
+          "library/MikroTik-indoor-wireless.xml": "42f13b4243056cfa1bfa55732213d3dc6b87c752",
+          "library/MikroTik-routerboard.xml": "32f483cd5d04ff46daf73486df7da1b0d457e806",
+          "svg/indoor-wireless/RB931-2nD.svg": "293ec2efbfa2211ad477d7b1726d74d81bc3e797",
+          "svg/routerboard/RB411.svg": "66e61f6acd65d4d34dc57ab82be8aa32faee5bcf"
+        },
+        "intended_path_sha256": {
+          "CHANGELOG.md": "6451c528f199404e01fc3fdd1e8d5347b2b062a200cef8b9cd6107eef46401ea",
+          "README.md": "1cababdc97b1ff919102cd86911e2cf0da06eb3be555ea44c466fca240855f1a",
+          "library/MikroTik-indoor-wireless.xml": "2403ff36b7679ca09c6c83a494fd8d272b12591950b752ca5b34c40a94d217b2",
+          "library/MikroTik-routerboard.xml": "cdff2726ecf9c6f827a73e5b76789bc6dc7ec259004fd886f37b7c6ad5839230",
+          "svg/indoor-wireless/RB931-2nD.svg": "4acca7348411ce117ba66df9c18f706cd0198fcc4766dea0ab89b8c53c9854c2",
+          "svg/routerboard/RB411.svg": "eac42136f7fdc4942b224197cc79bc909e23e15d5304d97175ce1a813da1f8bf"
+        },
+        "models": [
+          {
+            "id": "mt-0111",
+            "title": "hAP mini (RB931-2nD)",
+            "width_mm": 48,
+            "height_mm": 81,
+            "interfaces": [
+              "Ethernet 3",
+              "Ethernet 2",
+              "Ethernet 1 / Internet",
+              "5 V micro-USB power input"
+            ],
+            "svg_path": "svg/indoor-wireless/RB931-2nD.svg",
+            "library_path": "library/MikroTik-indoor-wireless.xml",
+            "points": [
+              [
+                0.472917,
+                0.225309,
+                0
+              ],
+              [
+                0.472917,
+                0.410494,
+                0
+              ],
+              [
+                0.472917,
+                0.595679,
+                0
+              ],
+              [
+                0.510417,
+                0.820988,
+                0
+              ]
+            ],
+            "dimensions_px": [
+              274.29,
+              462.86
+            ],
+            "evidence": {
+              "page": "https://mikrotik.com/product/RB931-2nD",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/1284_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1155,
+                  "pixel_height": 1200,
+                  "orientation": "Oblique port side, three stacked RJ45 jacks and micro-USB",
+                  "source_type": "manufacturer_gallery"
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/1283_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1120,
+                  "pixel_height": 1200,
+                  "orientation": "Opposite side with orange base",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/hAP_mini_170913.pdf",
+                "https://cdn.mikrotik.com/web-assets/product_files/hAP-mini-wg-vtech_190504.pdf"
+              ],
+              "qa": "Inkscape render compared with both exact manufacturer XL views. Checked vertical port order, three Fast Ethernet ports, left-side straight contacts opposite right-side latches, 5 V power-only micro-USB, port labels, USR and PWR indicators, lower perforations and orange stand. The 48 × 81 mm port-side projection interprets the published 48 × 78 × 81 mm enclosure dimensions using the gallery orientation. No reset position was inferred from the shared quick guide."
+            },
+            "svg_sha256": "4acca7348411ce117ba66df9c18f706cd0198fcc4766dea0ab89b8c53c9854c2",
+            "library_sha256": "2403ff36b7679ca09c6c83a494fd8d272b12591950b752ca5b34c40a94d217b2"
+          },
+          {
+            "id": "mt-0203",
+            "title": "RB411",
+            "width_mm": 105,
+            "height_mm": 116,
+            "interfaces": [
+              "DC barrel input",
+              "Fast Ethernet / passive PoE input",
+              "DB9 RS232 serial"
+            ],
+            "svg_path": "svg/routerboard/RB411.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "points": [
+              [
+                0.052349,
+                0.90517,
+                0
+              ],
+              [
+                0.251007,
+                0.845635,
+                0
+              ],
+              [
+                0.504027,
+                0.970779,
+                0
+              ]
+            ],
+            "dimensions_px": [
+              600.0,
+              662.86
+            ],
+            "evidence": {
+              "page": "https://mikrotik.com/product/RB411",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/669_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1107,
+                  "pixel_height": 1200,
+                  "orientation": "Orthographic component side",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/rb411ugA_130511.pdf"
+              ],
+              "qa": "Inkscape render compared with the exact manufacturer XL component-side photo and RouterBOARD 411 manual. Checked the 105 × 105 mm PCB, four corner mounting holes, two inner mounting holes, MiniPCI slot, chip and capacitor layout, DC barrel jack, shielded Fast Ethernet / PoE shell and DB9 serial connector. The approximately 11 mm serial overhang is derived from the photograph. Connector faces lie outside this projection. Small traces and passives are simplified."
+            },
+            "svg_sha256": "eac42136f7fdc4942b224197cc79bc909e23e15d5304d97175ce1a813da1f8bf",
+            "library_sha256": "cdff2726ecf9c6f827a73e5b76789bc6dc7ec259004fd886f37b7c6ad5839230"
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
+          "live_drawio_import": "PENDING"
+        }
       }
     ],
     "production_inventory": {
