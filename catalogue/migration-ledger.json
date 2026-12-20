@@ -611,6 +611,19 @@
       ],
       "upstream_covered_in_selected_batch": [],
       "history_note": "hAP mini and RB411 are new artwork, distinct from earlier hAP and RB411-series models. All 52 archived records are preserved."
+    },
+    {
+      "date": "2026-12-20",
+      "batch": "09",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "20bc595ac61c4cbca0f46d7a8740496a91e4316a",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/indoor-wireless/PL6411-2nD.svg"
+      ],
+      "upstream_covered_in_selected_batch": [],
+      "history_note": "New exact-model artwork for the PL6411-2nD US Type A hardware. The EU model is distinct. All 52 archived records are preserved."
     }
   ]
 }

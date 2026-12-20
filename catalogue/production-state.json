@@ -7743,9 +7743,9 @@
           "product_name": "PWR-LINE AP (US plug)",
           "product_code": "PL6411-2nD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "COMMITTED",
           "product_page": null,
-          "research_notes": "MikroTik US datasheet confirms PL6411-2nD, 50 × 68 × 33 mm and one Fast Ethernet port. Inspected all four exact-SKU 800 × 800 distributor photos, including the close-up confirming reset left of the recessed RJ45, eight contacts opposite the lower latch and Type A blades. Manufacturer product page currently describes the EU SKU. The US port-face blocker is resolved.",
+          "research_notes": "Inkscape render compared with the exact US manufacturer datasheet photo and the exact-SKU distributor connector-side image. Verified the white 50 × 33 mm connector-side enclosure, moulded lips and seam, reset directly left of the shielded Fast Ethernet jack, eight straight contacts opposite the lower latch, and the two Type A blades. The approximately 11 mm exposed blade projection is estimated from the distributor photograph. The buttons and indicators on the adjacent panel lie outside this view.",
           "reference_images": [
             {
               "url": "https://www.store.mikrotikcanada.ca/677-large_default/pwr-line-ap-us-plug.jpg",
@@ -7781,12 +7781,17 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_DATASHEET_AND_EXACT_DISTRIBUTOR_PHOTO",
-          "visual_qa": "PENDING_STENCIL_AND_RENDER",
-          "svg_path": null,
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/indoor-wireless/PL6411-2nD.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "4a931612a8671e44e6bdac8a9d375d527cae0a16",
+            "svg_sha256": "95be6d18223e9f9599a60031c36c8b464c281ff744465c20149fde982ffd2269",
+            "category_library_blob": "7907902c11071a1485635e20ac8ecb2ab8b92403",
+            "category_library_sha256": "5b276eed65e4d9bf689d1ebfefe61025a3b4d14ba55c8e330c39bb5159190cfe"
+          },
+          "library_title": "PWR-LINE AP US (PL6411-2nD)",
+          "checkpoint_commit": "20bc595ac61c4cbca0f46d7a8740496a91e4316a",
           "blockers": [],
           "alias_target": null,
           "research_source_links": [
@@ -7794,9 +7799,16 @@
             "https://www.store.mikrotikcanada.ca/data-over-powerlines/335-pwr-line-ap-us-plug-4752224002433.html"
           ],
           "production": {
-            "status": "REFERENCE_RESEARCHED_AWAITING_ARTWORK",
-            "last_checked": "2026-12-20"
-          }
+            "status": "NEW_ARTWORK",
+            "anchor_count": 2,
+            "projection_dimensions_mm": [
+              50,
+              44
+            ],
+            "live_drawio_import": "PASS_COMMIT_PINNED_PALETTE_AND_CANVAS_INSERTION",
+            "intent_commit": "2974b725e20d69e710dbfd92fbd41238a6fb17d0"
+          },
+          "library_path": "library/MikroTik-indoor-wireless.xml"
         },
         {
           "id": "mt-0091",
@@ -8291,7 +8303,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "6bf08527c27037c29255a6bddfd7d52683b70ad6",
+    "last_verified_artwork_head": "20bc595ac61c4cbca0f46d7a8740496a91e4316a",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -10428,7 +10440,7 @@
         "id": "2026-12-20-b09-pl6411",
         "date": "2026-12-20",
         "batch": "09",
-        "status": "INTENT_RECORDED",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "6bf08527c27037c29255a6bddfd7d52683b70ad6",
         "expected_state_parent": "618447508b69ea3394e2f0161cf36ffa65c99dd8",
@@ -10527,15 +10539,23 @@
         "verification": {
           "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_DATASHEET_AND_DISTRIBUTOR_PHOTOS",
           "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
-          "live_drawio_import": "PENDING"
+          "live_drawio_import": "PASS_COMMIT_PINNED_PALETTE_AND_CANVAS_INSERTION"
+        },
+        "intent_commit": "2974b725e20d69e710dbfd92fbd41238a6fb17d0",
+        "artwork_commit": "20bc595ac61c4cbca0f46d7a8740496a91e4316a",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "0ec74264cae8cbbfb6d2f1b1b0ea24024ca3cbdb",
+          "README.md": "8b75391173e17233302c5c6d318a59d99efbc7df",
+          "library/MikroTik-indoor-wireless.xml": "7907902c11071a1485635e20ac8ecb2ab8b92403",
+          "svg/indoor-wireless/PL6411-2nD.svg": "4a931612a8671e44e6bdac8a9d375d527cae0a16"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 83,
+      "unique_models": 84,
       "category_libraries": 9,
-      "source_svgs": 89,
-      "indoor_wireless_unique_models": 16,
+      "source_svgs": 90,
+      "indoor_wireless_unique_models": 17,
       "routerboard_unique_models": 11,
       "routers_unique_models": 22,
       "lte_5g_unique_models": 6,
@@ -10570,7 +10590,7 @@
       "batch_06_followup": "Four new models verified, one upstream match and one regional alias. Four roadmap deferrals and three reference blockers remain.",
       "batch_07_followup": "Five cumulative verified new models. LHG R and LDF 2 remain reference-blocked, and five models are deferred against the upstream roadmap. Batch 07 remains IN_PROGRESS. Advance to Batch 08 if the earlier blockers and deferrals still apply.",
       "batch_08_followup": "Two new models, two upstream matches, one verified kit alias, four roadmap-only deferrals and five reference blockers. Batch 08 remains unresolved. Advance to Batch 09 if no earlier blocker clears or roadmap status changes.",
-      "batch_09_followup": "Four new models verified cumulatively, four roadmap-only deferrals, one port-face reference blocker and four researched candidates awaiting drawing (PL6411-2nD, RB411GL, RB493AH, RB800). Continue Batch 09 if earlier eligibility does not change. Upstream dev and its roadmap did not change."
+      "batch_09_followup": "Five new models verified cumulatively, four roadmap-only deferrals, one reference blocker (SXT HG5) and three researched candidates awaiting drawing (RB411GL, RB493AH, RB800). Continue Batch 09 if earlier eligibility does not change."
     }
   }
 }
