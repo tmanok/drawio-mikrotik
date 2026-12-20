@@ -14,6 +14,8 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **hAP mini (RB931-2nD):** orthographic port-side view with three vertically stacked Fast Ethernet ports, micro-USB power and orange stand.
+- **RB411:** component-side RouterBOARD view with Fast Ethernet, barrel DC input, DB9 serial and MiniPCI.
 - **Chateau 5G (D53G-5HacD2HnD-TC&RG502Q-EA):** rear view with external LTE/5G antennas, five Gigabit Ethernet ports, USB and DC input.
 - **hAP ac3 LTE6 kit (RBD53GR-5HacD2HnD&R11e-LTE6):** horizontal port-side view with five Gigabit Ethernet ports, USB, micro SIM and DC input.
 - **RB411L:** component-side RouterBOARD view with one Fast Ethernet PoE input and an internal MiniPCI socket.
