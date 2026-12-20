@@ -597,6 +597,20 @@
       ],
       "upstream_covered_in_selected_batch": [],
       "history_note": "Two new exact-model LTE/5G stencils. None of the Batch 09 exact candidates has a verified archive asset. All 52 historical asset records preserved. Roadmap deferrals retained in the production ledger."
+    },
+    {
+      "date": "2026-12-20",
+      "batch": "09",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "6bf08527c27037c29255a6bddfd7d52683b70ad6",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/indoor-wireless/RB931-2nD.svg",
+        "svg/routerboard/RB411.svg"
+      ],
+      "upstream_covered_in_selected_batch": [],
+      "history_note": "hAP mini and RB411 are new artwork, distinct from earlier hAP and RB411-series models. All 52 archived records are preserved."
     }
   ]
 }

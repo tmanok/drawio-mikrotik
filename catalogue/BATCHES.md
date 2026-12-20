@@ -25,7 +25,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 06 | 13 | 4 | IN_PROGRESS |
 | 07 | 12 | 5 | IN_PROGRESS |
 | 08 | 14 | 2 | IN_PROGRESS |
-| 09 | 13 | 2 | IN_PROGRESS |
+| 09 | 13 | 4 | IN_PROGRESS |
 
 ## Batch 10
 
@@ -439,6 +439,8 @@ December 18 checkpoint: [RB411L and NetBox 5 ax](https://github.com/tmanok/drawi
 | mt-0358 | SXTsq Lite5 | RBSXTsq5nD |
 
 ## Batch 09
+
+December 20 checkpoint: [hAP mini and RB411](https://github.com/tmanok/drawio-mikrotik/commit/6bf08527c27037c29255a6bddfd7d52683b70ad6) added. Four roadmap-only deferrals and four researched models awaiting artwork remain. The US PWR-LINE AP has a verified connector-face reference. SXT HG5 still needs an exact open connector-bay photo. Batch 09 remains eligible.
 
 December 19 checkpoint: [Chateau 5G and hAP ac3 LTE6 kit](https://github.com/tmanok/drawio-mikrotik/commit/449418437957616e20506d7973391d414d7126b6) added as new artwork. Four roadmap-only deferrals, two reference blockers and five researched candidates awaiting drawing. Batch 09 remains eligible.
 

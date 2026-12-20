@@ -7743,27 +7743,59 @@
           "product_name": "PWR-LINE AP (US plug)",
           "product_code": "PL6411-2nD",
           "initial_csv_status": "queued",
-          "status": "BLOCKED",
+          "status": "PENDING",
           "product_page": null,
-          "research_notes": "The manufacturer US datasheet identifies PL6411-2nD, one Fast Ethernet port and 50 × 68 × 33 mm. Page 2 shows the recessed RJ45 and reset in an oblique view, but the shadowed contacts are unresolved. The current PWR-LINE AP product page identifies the different EU PL7411 model. Find a clearer exact US port face.",
-          "reference_images": [],
-          "photo_inspection": "INSPECTED_MANUFACTURER_REFERENCE_INCOMPLETE_CONNECTOR_EVIDENCE",
-          "visual_qa": "NOT_RUN_REFERENCE_BLOCKED",
+          "research_notes": "MikroTik US datasheet confirms PL6411-2nD, 50 × 68 × 33 mm and one Fast Ethernet port. Inspected all four exact-SKU 800 × 800 distributor photos, including the close-up confirming reset left of the recessed RJ45, eight contacts opposite the lower latch and Type A blades. Manufacturer product page currently describes the EU SKU. The US port-face blocker is resolved.",
+          "reference_images": [
+            {
+              "url": "https://www.store.mikrotikcanada.ca/677-large_default/pwr-line-ap-us-plug.jpg",
+              "resolution": "800 × 800",
+              "pixel_width": 800,
+              "pixel_height": 800,
+              "orientation": "LED side and Type A blade",
+              "source_type": "distributor_gallery"
+            },
+            {
+              "url": "https://www.store.mikrotikcanada.ca/678-large_default/pwr-line-ap-us-plug.jpg",
+              "resolution": "800 × 800",
+              "pixel_width": 800,
+              "pixel_height": 800,
+              "orientation": "Oblique LED side",
+              "source_type": "distributor_gallery"
+            },
+            {
+              "url": "https://www.store.mikrotikcanada.ca/679-large_default/pwr-line-ap-us-plug.jpg",
+              "resolution": "800 × 800",
+              "pixel_width": 800,
+              "pixel_height": 800,
+              "orientation": "Near-front Ethernet and reset",
+              "source_type": "distributor_gallery"
+            },
+            {
+              "url": "https://www.store.mikrotikcanada.ca/680-large_default/pwr-line-ap-us-plug.jpg",
+              "resolution": "800 × 800",
+              "pixel_width": 800,
+              "pixel_height": 800,
+              "orientation": "Oblique Ethernet side and Type A blades",
+              "source_type": "distributor_gallery"
+            }
+          ],
+          "photo_inspection": "VERIFIED_OFFICIAL_DATASHEET_AND_EXACT_DISTRIBUTOR_PHOTO",
+          "visual_qa": "PENDING_STENCIL_AND_RENDER",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [
-            "The manufacturer US datasheet identifies PL6411-2nD, one Fast Ethernet port and 50 × 68 × 33 mm. Page 2 shows the recessed RJ45 and reset in an oblique view, but the shadowed contacts are unresolved. The current PWR-LINE AP product page identifies the different EU PL7411 model. Find a clearer exact US port face."
-          ],
+          "blockers": [],
           "alias_target": null,
           "research_source_links": [
-            "https://cdn.mikrotik.com/web-assets/product_files/PWR-line-ap-us_190923.pdf"
+            "https://cdn.mikrotik.com/web-assets/product_files/PWR-line-ap-us_190923.pdf",
+            "https://www.store.mikrotikcanada.ca/data-over-powerlines/335-pwr-line-ap-us-plug-4752224002433.html"
           ],
           "production": {
-            "status": "REFERENCE_BLOCKED",
-            "last_checked": "2026-12-19"
+            "status": "REFERENCE_RESEARCHED_AWAITING_ARTWORK",
+            "last_checked": "2026-12-20"
           }
         },
         {
@@ -7909,9 +7941,9 @@
           "product_name": "hAP mini",
           "product_code": "RB931-2nD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RB931-2nD",
-          "research_notes": "Exact XL port-side photo and official datasheet reviewed. Three vertically stacked Fast Ethernet jacks, micro-USB, orange stand and right-side legends visible. Ready for orthographic projection and QA.",
+          "research_notes": "Inkscape render compared with both exact manufacturer XL views. Checked vertical port order, three Fast Ethernet ports, left-side straight contacts opposite right-side latches, 5 V power-only micro-USB, port labels, USR and PWR indicators, lower perforations and orange stand. The 48 × 81 mm port-side projection interprets the published 48 × 78 × 81 mm enclosure dimensions using the gallery orientation. No reset position was inferred from the shared quick guide.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/1284_xl.webp",
@@ -7931,21 +7963,34 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL_EXACT_MODEL",
-          "visual_qa": "PENDING_STENCIL_AND_RENDER",
-          "svg_path": null,
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/indoor-wireless/RB931-2nD.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "293ec2efbfa2211ad477d7b1726d74d81bc3e797",
+            "svg_sha256": "4acca7348411ce117ba66df9c18f706cd0198fcc4766dea0ab89b8c53c9854c2",
+            "category_library_blob": "42f13b4243056cfa1bfa55732213d3dc6b87c752",
+            "category_library_sha256": "2403ff36b7679ca09c6c83a494fd8d272b12591950b752ca5b34c40a94d217b2"
+          },
+          "library_title": "hAP mini (RB931-2nD)",
+          "checkpoint_commit": "6bf08527c27037c29255a6bddfd7d52683b70ad6",
           "blockers": [],
           "alias_target": null,
           "research_source_links": [
-            "https://cdn.mikrotik.com/web-assets/product_files/hAP_mini_170913.pdf"
+            "https://cdn.mikrotik.com/web-assets/product_files/hAP_mini_170913.pdf",
+            "https://cdn.mikrotik.com/web-assets/product_files/hAP-mini-wg-vtech_190504.pdf"
           ],
           "production": {
-            "status": "REFERENCE_RESEARCHED_AWAITING_ARTWORK",
-            "last_checked": "2026-12-19"
-          }
+            "status": "NEW_ARTWORK",
+            "anchor_count": 4,
+            "projection_dimensions_mm": [
+              48,
+              81
+            ],
+            "live_drawio_import": "PASS_COMMIT_PINNED_PALETTES_AND_BOTH_CANVAS_INSERTIONS",
+            "intent_commit": "bdb7ffc54ae14d823ece7e0734da2b2dcf1c61dc"
+          },
+          "library_path": "library/MikroTik-indoor-wireless.xml"
         },
         {
           "id": "mt-0149",
@@ -8005,9 +8050,9 @@
           "product_name": "RB411",
           "product_code": "RB411",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "COMMITTED",
           "product_page": "https://mikrotik.com/product/RB411",
-          "research_notes": "Exact component-side view shows a single Ethernet shell, barrel DC, DB9 serial, MiniPCI and distinct board population. Ready for component-side projection. Use board outline dimensions and model-specific overhang.",
+          "research_notes": "Inkscape render compared with the exact manufacturer XL component-side photo and RouterBOARD 411 manual. Checked the 105 × 105 mm PCB, four corner mounting holes, two inner mounting holes, MiniPCI slot, chip and capacitor layout, DC barrel jack, shielded Fast Ethernet / PoE shell and DB9 serial connector. The approximately 11 mm serial overhang is derived from the photograph. Connector faces lie outside this projection. Small traces and passives are simplified.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/669_xl.webp",
@@ -8019,19 +8064,33 @@
             }
           ],
           "photo_inspection": "VERIFIED_OFFICIAL_XL_EXACT_MODEL",
-          "visual_qa": "PENDING_STENCIL_AND_RENDER",
-          "svg_path": null,
+          "visual_qa": "PASS_RENDERED_PHOTO_COMPARISON",
+          "svg_path": "svg/routerboard/RB411.svg",
           "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "artwork_fingerprints": {
+            "svg_blob": "66e61f6acd65d4d34dc57ab82be8aa32faee5bcf",
+            "svg_sha256": "eac42136f7fdc4942b224197cc79bc909e23e15d5304d97175ce1a813da1f8bf",
+            "category_library_blob": "32f483cd5d04ff46daf73486df7da1b0d457e806",
+            "category_library_sha256": "cdff2726ecf9c6f827a73e5b76789bc6dc7ec259004fd886f37b7c6ad5839230"
+          },
+          "library_title": "RB411",
+          "checkpoint_commit": "6bf08527c27037c29255a6bddfd7d52683b70ad6",
           "blockers": [],
           "alias_target": null,
-          "research_source_links": [],
+          "research_source_links": [
+            "https://cdn.mikrotik.com/web-assets/product_files/rb411ugA_130511.pdf"
+          ],
           "production": {
-            "status": "REFERENCE_RESEARCHED_AWAITING_ARTWORK",
-            "last_checked": "2026-12-19"
-          }
+            "status": "NEW_ARTWORK",
+            "anchor_count": 3,
+            "projection_dimensions_mm": [
+              105,
+              116
+            ],
+            "live_drawio_import": "PASS_COMMIT_PINNED_PALETTES_AND_BOTH_CANVAS_INSERTIONS",
+            "intent_commit": "bdb7ffc54ae14d823ece7e0734da2b2dcf1c61dc"
+          },
+          "library_path": "library/MikroTik-routerboard.xml"
         },
         {
           "id": "mt-0207",
@@ -8186,7 +8245,7 @@
           "initial_csv_status": "queued",
           "status": "BLOCKED",
           "product_page": "https://mikrotik.com/product/RBSXTG-5HPnD-HGr2",
-          "research_notes": "Exact HG5 gallery shows a closed outer enclosure and the installed cabled rear. The assembled bay lacks a visible Ethernet socket face, latch and reset layout. Find an exact open, uncabled bay. SXT HG5 ac is a different product.",
+          "research_notes": "Exact HG5 gallery shows a closed outer enclosure and the installed cabled rear. The assembled bay lacks a visible Ethernet socket face, latch and reset layout. Find an exact open, uncabled bay. SXT HG5 ac is a different product. December 20 search surfaced a generic SXT/SXTG board service document. The PDF returned HTTP 455, and the indexed excerpts do not establish the exact HG5 assembled bay.",
           "reference_images": [
             {
               "url": "https://cdn.mikrotik.com/web-assets/rb_images/755_xl.webp",
@@ -8214,10 +8273,13 @@
             "Exact HG5 gallery shows a closed outer enclosure and the installed cabled rear. The assembled bay lacks a visible Ethernet socket face, latch and reset layout. Find an exact open, uncabled bay. SXT HG5 ac is a different product."
           ],
           "alias_target": null,
-          "research_source_links": [],
+          "research_source_links": [
+            "https://files.wifihw.cz/attachstore/StoItem/_2/2768/repair_RBSXTG-5HPnD.pdf"
+          ],
           "production": {
             "status": "REFERENCE_BLOCKED",
-            "last_checked": "2026-12-19"
+            "last_checked": "2026-12-19",
+            "last_rechecked": "2026-12-20"
           }
         }
       ],
@@ -8229,7 +8291,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "449418437957616e20506d7973391d414d7126b6",
+    "last_verified_artwork_head": "6bf08527c27037c29255a6bddfd7d52683b70ad6",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -10194,7 +10256,7 @@
         "id": "2026-12-20-b09-hap-mini-rb411",
         "date": "2026-12-20",
         "batch": "09",
-        "status": "INTENT_RECORDED",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "449418437957616e20506d7973391d414d7126b6",
         "expected_state_parent": "28cf8703665e0065d900fac61d030d088a533d90",
@@ -10349,16 +10411,26 @@
         "verification": {
           "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL",
           "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
-          "live_drawio_import": "PENDING"
+          "live_drawio_import": "PASS_COMMIT_PINNED_PALETTES_AND_BOTH_CANVAS_INSERTIONS"
+        },
+        "intent_commit": "bdb7ffc54ae14d823ece7e0734da2b2dcf1c61dc",
+        "artwork_commit": "6bf08527c27037c29255a6bddfd7d52683b70ad6",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "2f940b6ec9c847cd1df1a872940ac9fa8c557ecf",
+          "README.md": "ab2222deaff904414fd4d8c17c4b3099daf07ee8",
+          "library/MikroTik-indoor-wireless.xml": "42f13b4243056cfa1bfa55732213d3dc6b87c752",
+          "library/MikroTik-routerboard.xml": "32f483cd5d04ff46daf73486df7da1b0d457e806",
+          "svg/indoor-wireless/RB931-2nD.svg": "293ec2efbfa2211ad477d7b1726d74d81bc3e797",
+          "svg/routerboard/RB411.svg": "66e61f6acd65d4d34dc57ab82be8aa32faee5bcf"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 81,
+      "unique_models": 83,
       "category_libraries": 9,
-      "source_svgs": 87,
-      "indoor_wireless_unique_models": 15,
-      "routerboard_unique_models": 10,
+      "source_svgs": 89,
+      "indoor_wireless_unique_models": 16,
+      "routerboard_unique_models": 11,
       "routers_unique_models": 22,
       "lte_5g_unique_models": 6,
       "wireless_systems_unique_models": 3,
@@ -10392,7 +10464,7 @@
       "batch_06_followup": "Four new models verified, one upstream match and one regional alias. Four roadmap deferrals and three reference blockers remain.",
       "batch_07_followup": "Five cumulative verified new models. LHG R and LDF 2 remain reference-blocked, and five models are deferred against the upstream roadmap. Batch 07 remains IN_PROGRESS. Advance to Batch 08 if the earlier blockers and deferrals still apply.",
       "batch_08_followup": "Two new models, two upstream matches, one verified kit alias, four roadmap-only deferrals and five reference blockers. Batch 08 remains unresolved. Advance to Batch 09 if no earlier blocker clears or roadmap status changes.",
-      "batch_09_followup": "Two new models verified, four roadmap-only deferrals, two port-face reference blockers and five researched candidates awaiting drawing. Continue Batch 09. Earlier unresolved batches retain their recorded status; upstream dev and its roadmap did not change."
+      "batch_09_followup": "Four new models verified cumulatively, four roadmap-only deferrals, one port-face reference blocker and four researched candidates awaiting drawing (PL6411-2nD, RB411GL, RB493AH, RB800). Continue Batch 09 if earlier eligibility does not change. Upstream dev and its roadmap did not change."
     }
   }
 }
