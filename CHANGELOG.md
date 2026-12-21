@@ -14,6 +14,9 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **RB411GL:** component-side RouterBOARD view with Gigabit Ethernet, USB Type A, DC input and MiniPCI.
+- **RB493AH:** component-side RouterBOARD view with nine Fast Ethernet jacks, DB9 console, DC input and three MiniPCI sockets.
+- **RB800:** component-side RouterBOARD view with the factory fan, three Gigabit Ethernet jacks, DB9 console, DC input, four MiniPCI sockets, Mini PCI Express and daughterboard headers.
 - **PWR-LINE AP US (PL6411-2nD):** orthographic Ethernet side with recessed Fast Ethernet jack, adjacent reset and Type A plug blades.
 - **hAP mini (RB931-2nD):** orthographic port-side view with three vertically stacked Fast Ethernet ports, micro-USB power and orange stand.
 - **RB411:** component-side RouterBOARD view with Fast Ethernet, barrel DC input, DB9 serial and MiniPCI.
