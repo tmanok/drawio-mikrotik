@@ -10549,6 +10549,287 @@
           "library/MikroTik-indoor-wireless.xml": "7907902c11071a1485635e20ac8ecb2ab8b92403",
           "svg/indoor-wireless/PL6411-2nD.svg": "4a931612a8671e44e6bdac8a9d375d527cae0a16"
         }
+      },
+      {
+        "id": "2026-12-21-b09-routerboards",
+        "date": "2026-12-21",
+        "batch": "09",
+        "status": "INTENT",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "20bc595ac61c4cbca0f46d7a8740496a91e4316a",
+        "expected_state_parent": "6e829a0f800ee123a88b874919c50cd5260b1f4d",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-routerboard.xml",
+          "svg/routerboard/RB411GL.svg",
+          "svg/routerboard/RB493AH.svg",
+          "svg/routerboard/RB800.svg"
+        ],
+        "intended_path_blobs": {
+          "CHANGELOG.md": "67ddc542b22304ed67d1cad97b2d5ef94a50f8d7",
+          "README.md": "3bf362157e3079548fdb7d89e64eab5e5c956a2b",
+          "library/MikroTik-routerboard.xml": "fe4682b46536452c14e31f85adb13413e19ea620",
+          "svg/routerboard/RB411GL.svg": "59ccf5b21a97a092b2c265b2a815849268f9330b",
+          "svg/routerboard/RB493AH.svg": "59af6865e781c42e16d137247d95dbe316932fe4",
+          "svg/routerboard/RB800.svg": "66c944087a5bf37d81321df6b8c787c0cce80323"
+        },
+        "intended_path_sha256": {
+          "CHANGELOG.md": "64bb66ef5049e4eba807a8f62ef659ef6427083df98c29317ef82e6a5641d99a",
+          "README.md": "95d27e5b017e20e2777ed0bb1d1134d81657275f149c3d744f07907e693ebb20",
+          "library/MikroTik-routerboard.xml": "608b7e5a897631e5d3427180ca9d04a145430e580e8d5ef1f095efc3245607b3",
+          "svg/routerboard/RB411GL.svg": "9f83543754682199def86afaccfdcb79fdcbf68061484c707c7dcdfd2b8cc795",
+          "svg/routerboard/RB493AH.svg": "e73f675120414a05bb436be887ac0fa366ab19b07c0b246a4ce950839d8535fa",
+          "svg/routerboard/RB800.svg": "0937757831812b49dd62a5e9fd310f561abdcce4b14731daeac7fe209281dcfd"
+        },
+        "models": [
+          {
+            "id": "mt-0207",
+            "title": "RB411GL",
+            "points": [
+              [
+                0.055066,
+                0.991678,
+                0
+              ],
+              [
+                0.249633,
+                0.995839,
+                0
+              ],
+              [
+                0.961821,
+                0.973648,
+                0
+              ]
+            ],
+            "width_mm": 105.3093,
+            "height_mm": 111.4948,
+            "dimensions_px": [
+              601.77,
+              637.11
+            ],
+            "pcb_dimensions_mm": [
+              105,
+              105
+            ],
+            "interfaces": [
+              "Gigabit Ethernet / PoE",
+              "USB Type A",
+              "DC barrel input",
+              "MiniPCI"
+            ],
+            "svg_path": "svg/routerboard/RB411GL.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "svg_sha256": "9f83543754682199def86afaccfdcb79fdcbf68061484c707c7dcdfd2b8cc795",
+            "library_sha256": "608b7e5a897631e5d3427180ca9d04a145430e580e8d5ef1f095efc3245607b3",
+            "evidence": {
+              "page": "https://mikrotik.com/product/RB411GL",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/870_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1121,
+                  "pixel_height": 1200,
+                  "orientation": "Orthographic component side",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/rb411GL_130558.pdf"
+              ],
+              "qa": "Exact XL component-side reference and MikroTik datasheet confirm 105 × 105 mm PCB, four mounting holes, one Gigabit shield, populated USB Type A and DC jack, one MiniPCI socket, and the shared 411G silkscreen. No DB9. Connector mouths and RJ45 contacts are outside this projection. Fine traces and passives are simplified."
+            }
+          },
+          {
+            "id": "mt-0225",
+            "title": "RB493AH",
+            "points": [
+              [
+                0.004808,
+                0.150805,
+                0
+              ],
+              [
+                0.004808,
+                0.248902,
+                0
+              ],
+              [
+                0.004808,
+                0.346999,
+                0
+              ],
+              [
+                0.004808,
+                0.445095,
+                0
+              ],
+              [
+                0.004808,
+                0.543192,
+                0
+              ],
+              [
+                0.004808,
+                0.642753,
+                0
+              ],
+              [
+                0.004808,
+                0.740849,
+                0
+              ],
+              [
+                0.004808,
+                0.838946,
+                0
+              ],
+              [
+                0.288462,
+                0.994143,
+                0
+              ],
+              [
+                0.592548,
+                0.978038,
+                0
+              ],
+              [
+                0.834135,
+                0.973646,
+                0
+              ]
+            ],
+            "width_mm": 112.8682,
+            "height_mm": 185.3101,
+            "dimensions_px": [
+              644.96,
+              1058.91
+            ],
+            "pcb_dimensions_mm": [
+              105,
+              160
+            ],
+            "interfaces": [
+              "9 × Fast Ethernet",
+              "DB9 serial",
+              "DC barrel input",
+              "3 × MiniPCI"
+            ],
+            "svg_path": "svg/routerboard/RB493AH.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "svg_sha256": "e73f675120414a05bb436be887ac0fa366ab19b07c0b246a4ce950839d8535fa",
+            "library_sha256": "608b7e5a897631e5d3427180ca9d04a145430e580e8d5ef1f095efc3245607b3",
+            "evidence": {
+              "page": "https://mikrotik.com/product/RB493AH",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/648_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 777,
+                  "pixel_height": 1200,
+                  "orientation": "Orthographic component side",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [
+                "https://www.mikrotik-store.eu/media/files_public/45adeb8563025e7ca7fbec30ffc12ba2/RB493AH-Brochure.pdf"
+              ],
+              "qa": "Exact XL component-side reference and manufacturer brochure confirm 105 × 160 mm PCB, eight side RJ45 shields and one bottom RJ45, DB9, DC jack, three MiniPCI sockets and the AH reference board’s heatsink and capacitor placement. Connector mouths and RJ45 contacts are outside this projection. Small traces and passives are simplified."
+            }
+          },
+          {
+            "id": "mt-0234",
+            "title": "RB800",
+            "points": [
+              [
+                0.03915,
+                0.975645,
+                0
+              ],
+              [
+                0.41387,
+                0.974212,
+                0
+              ],
+              [
+                0.606264,
+                0.995702,
+                0
+              ],
+              [
+                0.793065,
+                0.97851,
+                0
+              ],
+              [
+                0.931767,
+                0.97851,
+                0
+              ]
+            ],
+            "width_mm": 141.5837,
+            "height_mm": 221.086,
+            "dimensions_px": [
+              809.05,
+              1263.35
+            ],
+            "pcb_dimensions_mm": [
+              140,
+              200
+            ],
+            "interfaces": [
+              "3 × Gigabit Ethernet",
+              "DB9 serial",
+              "DC barrel input",
+              "4 × MiniPCI",
+              "Mini PCI Express",
+              "2 × daughterboard headers"
+            ],
+            "svg_path": "svg/routerboard/RB800.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "svg_sha256": "0937757831812b49dd62a5e9fd310f561abdcce4b14731daeac7fe209281dcfd",
+            "library_sha256": "608b7e5a897631e5d3427180ca9d04a145430e580e8d5ef1f095efc3245607b3",
+            "evidence": {
+              "page": "https://mikrotik.com/product/RB800",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/890_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 765,
+                  "pixel_height": 1200,
+                  "orientation": "Orthographic component side",
+                  "source_type": "manufacturer_gallery"
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/891_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 780,
+                  "pixel_height": 1200,
+                  "orientation": "Solder side",
+                  "source_type": "manufacturer_gallery"
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/892_xl.webp",
+                  "resolution": "XL",
+                  "pixel_width": 1577,
+                  "pixel_height": 1200,
+                  "orientation": "Oblique populated example",
+                  "source_type": "manufacturer_gallery"
+                }
+              ],
+              "documents": [],
+              "qa": "Exact XL component-side, solder-side and populated oblique views and MikroTik specifications confirm the 140 × 200 mm PCB, factory fan, four bare MiniPCI slots, Mini PCI Express, two daughterboard headers, three Gigabit jacks, DB9 and DC input. The underside CompactFlash slot and edge-on connector mouths are outside this view. No optional daughterboards or radio cards are shown. Fine traces and passives are simplified."
+            }
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
+          "live_drawio_import": "PENDING_BROWSER_TEST"
+        }
       }
     ],
     "production_inventory": {
