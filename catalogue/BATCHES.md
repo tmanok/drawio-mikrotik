@@ -25,7 +25,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 06 | 13 | 4 | IN_PROGRESS |
 | 07 | 12 | 5 | IN_PROGRESS |
 | 08 | 14 | 2 | IN_PROGRESS |
-| 09 | 13 | 5 | IN_PROGRESS |
+| 09 | 13 | 8 | IN_PROGRESS |
 
 ## Batch 10
 
@@ -461,3 +461,7 @@ December 19 checkpoint: [Chateau 5G and hAP ac3 LTE6 kit](https://github.com/tma
 | mt-0234 | RB800 | RB800 |
 | mt-0276 | CRS510-8XS-2XQ-IN | CRS510-8XS-2XQ-IN |
 | mt-0347 | SXT HG5 | RBSXTG-5HPnD-HGr2 |
+
+### December 21, 2026, Batch 09
+
+RB411GL, RB493AH and RB800 are new production. Batch 09 retains four roadmap-only deferrals and the SXT HG5 open-bay blocker. Batch 10 is next if earlier eligibility is unchanged.
