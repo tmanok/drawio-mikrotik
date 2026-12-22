@@ -17,7 +17,7 @@
   "batches": {
     "10": {
       "batch_id": "10",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0003",
@@ -74,7 +74,16 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "UPSTREAM_COVERED",
+            "model": "CCR2116-12G-4S+",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "svg": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/cloud-core-routers/CCR2116-12G-4S%2B.svg",
+            "library": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/library/MikroTik-cloud-core-routers.xml",
+            "svg_blob": "57fa96dfcae215e040eb9cd342a3629ba83d5ffb",
+            "evidence": "Exact code confirmed by canonical README and source SVG, with matching source bytes in stencil-production."
+          }
         },
         {
           "id": "mt-0052",
@@ -93,7 +102,16 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "UPSTREAM_COVERED",
+            "model": "hEX S 2025 (E60iUGS)",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "svg": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/routers/E60iUGS.svg",
+            "library": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/library/MikroTik-routers.xml",
+            "svg_blob": "3aa5b8601aa01430736e7cd9d9be80751a6afe54",
+            "evidence": "Exact code confirmed by canonical README and source SVG, with matching source bytes in stencil-production."
+          }
         },
         {
           "id": "mt-0103",
@@ -10472,7 +10490,7 @@
               ]
             ],
             "dimensions_px": [
-              600.0,
+              600,
               662.86
             ],
             "evidence": {
@@ -10916,6 +10934,189 @@
           "svg/routerboard/RB493AH.svg": "59af6865e781c42e16d137247d95dbe316932fe4",
           "svg/routerboard/RB800.svg": "66c944087a5bf37d81321df6b8c787c0cce80323"
         }
+      },
+      {
+        "id": "2026-12-22-b10-rb433ah-hap-ax-lite-lte6",
+        "date": "2026-12-22",
+        "status": "INTENT_RECORDED",
+        "batch": "10",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "3e2e492314546721c5f387a4d302f3a91fb9e362",
+        "expected_state_parent": "a7ffadfdfcf13657849487209824a297e9ca377f",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-lte-5g.xml",
+          "library/MikroTik-routerboard.xml",
+          "svg/lte-5g/L41G-2axD&FG621-EA.svg",
+          "svg/routerboard/RB433AH.svg"
+        ],
+        "intended_path_blobs": {
+          "svg/routerboard/RB433AH.svg": "3f41289bc6a63b21f94d8c045ac775c00a3938f4",
+          "library/MikroTik-routerboard.xml": "49c1c46553c95b5d1b7c6d2318fbe2a05be88a10",
+          "svg/lte-5g/L41G-2axD&FG621-EA.svg": "e1d8ebafe24f0a895b69292fb119d18ac68d74c0",
+          "library/MikroTik-lte-5g.xml": "65793aa6c2e00410e39a1c74a1238a6be2c21855",
+          "README.md": "89f4e23f143202acc8bea46b620c5bad13250dd0",
+          "CHANGELOG.md": "f2f2748a79b36857bd3133395774083181efd790"
+        },
+        "intended_path_sha256": {
+          "svg/routerboard/RB433AH.svg": "41bb0122ec229d6527a9234353e135303e7bad0e4291bce4547894e9c7b1bc29",
+          "library/MikroTik-routerboard.xml": "b70f9b5a4a22ec633548a55705c7088f317c10c8746ee8d3e985226060a788e3",
+          "svg/lte-5g/L41G-2axD&FG621-EA.svg": "0894a9b5c3b1b543826a9dbf402c574383cc6ce8508db71f4abc8f269948ce4c",
+          "library/MikroTik-lte-5g.xml": "0bf37e9d8e84d3b3312bc54e1217e6a62acf008653ae684e255abfb3dadd0b2d",
+          "README.md": "7c028e16ffdff6e750e9af96aa991f9409567f1ed7e708efafe52aa6f817f524",
+          "CHANGELOG.md": "1b6e0ebbcb40d203c6d2f27219358dc7e3e37005bc2af77f86125200956c83bf"
+        },
+        "models": [
+          {
+            "id": "mt-0214",
+            "title": "RB433AH",
+            "points": [
+              [
+                0.05,
+                0.967391,
+                0
+              ],
+              [
+                0.237,
+                0.969807,
+                0
+              ],
+              [
+                0.482,
+                0.990338,
+                0
+              ],
+              [
+                0.733,
+                0.969807,
+                0
+              ],
+              [
+                0.895,
+                0.969807,
+                0
+              ]
+            ],
+            "width_mm": 105.6,
+            "height_mm": 174.8,
+            "dimensions_px": [
+              603.43,
+              998.86
+            ],
+            "svg_path": "svg/routerboard/RB433AH.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "evidence": {
+              "page": "https://mikrotik.com/product/RB433AH",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/653_xl.webp",
+                  "resolution": "XL 757 × 1200",
+                  "pixel_width": 757,
+                  "pixel_height": 1200,
+                  "orientation": "Orthographic component side",
+                  "source_type": "manufacturer_gallery",
+                  "inspected": true
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/RB433dim_130550.pdf",
+                "https://cdn.mikrotik.com/web-assets/product_files/rb433-151007115409_151009.pdf"
+              ],
+              "qa": "Inkscape render compared with the exact RB433AH XL component-side photograph. Verified three Fast Ethernet shields, DB9 and DC power, three MiniPCI sockets, six board mounting holes, microSD and the AH heatsink. The mechanical drawing specifies a 105 × 150 mm PCB. The family brochure quotes 105 × 154 mm; the full illustrated projection includes protruding connectors and clips. Small passives and traces are simplified. Connector mouths are edge-on."
+            },
+            "svg_sha256": "41bb0122ec229d6527a9234353e135303e7bad0e4291bce4547894e9c7b1bc29",
+            "library_sha256": "b70f9b5a4a22ec633548a55705c7088f317c10c8746ee8d3e985226060a788e3"
+          },
+          {
+            "id": "mt-0104",
+            "title": "hAP ax lite LTE6 (L41G-2axD&FG621-EA)",
+            "points": [
+              [
+                0.491667,
+                0.233468,
+                0
+              ],
+              [
+                0.491667,
+                0.347581,
+                0
+              ],
+              [
+                0.491667,
+                0.461694,
+                0
+              ],
+              [
+                0.491667,
+                0.575806,
+                0
+              ],
+              [
+                0.655556,
+                0.742177,
+                0
+              ],
+              [
+                0.583148,
+                0.875887,
+                0
+              ]
+            ],
+            "width_mm": 54,
+            "height_mm": 124,
+            "dimensions_px": [
+              308.57,
+              708.57
+            ],
+            "svg_path": "svg/lte-5g/L41G-2axD&FG621-EA.svg",
+            "library_path": "library/MikroTik-lte-5g.xml",
+            "evidence": {
+              "page": "https://mikrotik.com/product/hap_ax_lite_lte6",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/2318_xl.webp",
+                  "resolution": "XL 903 × 1200",
+                  "pixel_width": 903,
+                  "pixel_height": 1200,
+                  "orientation": "Near port-side view",
+                  "source_type": "manufacturer_gallery",
+                  "inspected": true
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/2319_xl.webp",
+                  "resolution": "XL 945 × 1200",
+                  "pixel_width": 945,
+                  "pixel_height": 1200,
+                  "orientation": "Vent side and stand",
+                  "source_type": "manufacturer_gallery",
+                  "inspected": true
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/2320_xl.webp",
+                  "resolution": "XL 771 × 1200",
+                  "pixel_width": 771,
+                  "pixel_height": 1200,
+                  "orientation": "Elevated port-side view",
+                  "source_type": "manufacturer_gallery",
+                  "inspected": true
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/hAPaxliteLTE6_240321.pdf"
+              ],
+              "qa": "Inkscape orthographic render compared with three exact LTE6 XL photos. Verified 54 × 124 mm port-side silhouette, four vertically stacked Gigabit jacks with straight parallel contacts opposite the side latch, two status indicators, reset, Micro SIM and USB-C power. The manufacturer brochure gives the full 124 × 100 × 54 mm enclosure."
+            },
+            "svg_sha256": "0894a9b5c3b1b543826a9dbf402c574383cc6ce8508db71f4abc8f269948ce4c",
+            "library_sha256": "0bf37e9d8e84d3b3312bc54e1217e6a62acf008653ae684e255abfb3dadd0b2d"
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_AND_ANCHORS",
+          "live_drawio_import": "ATTEMPTED_LOCAL_CHROMIUM_EXECUTABLE_UNAVAILABLE"
+        }
       }
     ],
     "production_inventory": {
@@ -10930,7 +11131,7 @@
       "switches_unique_models": 6
     },
     "batch_selection": {
-      "batch": "09",
+      "batch": "10",
       "earlier_legacy_batches": [
         "01",
         "02"
