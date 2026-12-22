@@ -7,7 +7,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- badges:start -->
 <p align="center">
-<img alt="models: 89 done, 119 planned" src="https://img.shields.io/badge/models-89%20done%20%C2%B7%20119%20planned-2b6cb0">
+<img alt="models: 90 done, 119 planned" src="https://img.shields.io/badge/models-90%20done%20%C2%B7%20119%20planned-2b6cb0">
 <a href="LICENSE"><img alt="license: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-4a5568"></a>
 <a href="#support-the-project"><img alt="Support the project" src="https://img.shields.io/badge/support%20the%20project-c2185b?logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -30,7 +30,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 <a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-iot.xml"><img src="docs/tiles/iot.svg" width="32%" alt="IoT: download MikroTik-iot.xml"></a>
 </p>
 <p align="center">
-<a href="https://github.com/HugoFiermein/drawio-mikrotik/blob/dev/library/MikroTik-60ghz.xml"><img src="docs/tiles/60ghz.svg" width="32%" alt="60 GHz: download MikroTik-60ghz.xml"></a>
+<a href="library/MikroTik-60ghz.xml"><img src="docs/tiles/60ghz.svg" width="32%" alt="60 GHz: download MikroTik-60ghz.xml"></a>
 <a href="library/MikroTik-routerboard.xml"><img src="docs/tiles/routerboard.svg" width="32%" alt="RouterBOARD: download MikroTik-routerboard.xml"></a>
 <a href="library/MikroTik-wireless-systems.xml"><img src="docs/tiles/wireless-systems.svg" width="32%" alt="Wireless Systems: download MikroTik-wireless-systems.xml"></a>
 </p>
@@ -48,7 +48,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 ### draw.io in the browser
 
-**[Open draw.io with the MikroTik libraries](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-60ghz.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-cloud-core-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-indoor-wireless.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-iot.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-lte-5g.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routerboard.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-switches.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-wireless-systems.xml)**: one click, all categories. draw.io keeps them in the sidebar on the next visit (until browser data is cleared).
+**[Open draw.io with the MikroTik libraries](https://app.diagrams.net/?clibs=Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-60ghz.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-cloud-core-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-indoor-wireless.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2FHugoFiermein%2Fdrawio-mikrotik%2Fdev%2Flibrary%2FMikroTik-iot.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-lte-5g.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routerboard.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-routers.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-switches.xml;Uhttps%3A%2F%2Fraw.githubusercontent.com%2Ftmanok%2Fdrawio-mikrotik%2Fstencil-production%2Flibrary%2FMikroTik-wireless-systems.xml)**: one click, all categories. draw.io keeps them in the sidebar on the next visit (until browser data is cleared).
 
 ### draw.io desktop
 
@@ -65,7 +65,7 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 ## Devices
 
 <!-- devices:start -->
-**89 models** in 9 categories, 119 more planned. Click a category to open its list.
+**90 models** in 9 categories, 119 more planned. Click a category to open its list.
 
 <details>
 <summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 17</summary>
@@ -198,11 +198,12 @@ Planned (16): KNOT, KNOT Embedded LTE4, KNOT Embedded LTE4 Global, KNOT Gateway 
 </details>
 
 <details>
-<summary><b>60 GHz</b> &nbsp;·&nbsp; 1</summary>
+<summary><b>60 GHz</b> &nbsp;·&nbsp; 2</summary>
 
 | Model | Added |
 |---|---|
 | LHG 60G (RBLHGG-60ad) | v1.5 |
+| wAP 60G (RBwAPG-60ad) | Unreleased |
 
 Planned (3): Cube 60Pro ac, CubeSA 60Pro ac, Wireless Wire Cube Pro
 
@@ -284,7 +285,7 @@ docs/tiles/       category tiles for this README
 
 ## License
 
-Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA), NetMetal 5 (RB922UAGS-5HPacD-NM), LtAP 4G kit (RBLtAP-2HnD&R11e-4G), Crossroads (RBCRD), RB411AH, RB411R, RB493, RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence. FTC21, QRT 2, RB850Gx2, RB411L, NetBox 5 ax, Chateau 5G, hAP ac3 LTE6 kit, hAP mini, RB411, PWR-LINE AP US, RB411GL, RB493AH, RB800, RB433AH and hAP ax lite LTE6 were also contributed by Triston Line under that licence.
+Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA), NetMetal 5 (RB922UAGS-5HPacD-NM), LtAP 4G kit (RBLtAP-2HnD&R11e-4G), Crossroads (RBCRD), RB411AH, RB411R, RB493, RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence. FTC21, QRT 2, RB850Gx2, RB411L, NetBox 5 ax, Chateau 5G, hAP ac3 LTE6 kit, hAP mini, RB411, PWR-LINE AP US, RB411GL, RB493AH, RB800, RB433AH, hAP ax lite LTE6 and wAP 60G were also contributed by Triston Line under that licence.
 
 - **Using the shapes in your diagrams, documentation and presentations** (commercial work included) is free: no credit is needed on the diagram, and you may recolour or resize the shapes there.
 - **Redistributing the library or the shapes**, changed or not: credit the author with a link to this repository, say what you changed, and keep the same licence.

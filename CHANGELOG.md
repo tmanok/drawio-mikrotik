@@ -14,6 +14,7 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **wAP 60G (RBwAPG-60ad):** orthographic open connector bay with Gigabit Ethernet PoE input, barrel DC input, reset and status indicators.
 - **RB433AH:** Component-side RouterBOARD view with three Fast Ethernet jacks, DB9 console, DC input, microSD and three MiniPCI sockets.
 - **hAP ax lite LTE6 (L41G-2axD&FG621-EA):** Orthographic port-side view with four Gigabit Ethernet jacks, Micro SIM, reset and USB-C power.
 - **RB411GL:** component-side RouterBOARD view with Gigabit Ethernet, USB Type A, DC input and MiniPCI.
