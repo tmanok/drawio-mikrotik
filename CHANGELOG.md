@@ -14,6 +14,8 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **RB433AH:** Component-side RouterBOARD view with three Fast Ethernet jacks, DB9 console, DC input, microSD and three MiniPCI sockets.
+- **hAP ax lite LTE6 (L41G-2axD&FG621-EA):** Orthographic port-side view with four Gigabit Ethernet jacks, Micro SIM, reset and USB-C power.
 - **RB411GL:** component-side RouterBOARD view with Gigabit Ethernet, USB Type A, DC input and MiniPCI.
 - **RB493AH:** component-side RouterBOARD view with nine Fast Ethernet jacks, DB9 console, DC input and three MiniPCI sockets.
 - **RB800:** component-side RouterBOARD view with the factory fan, three Gigabit Ethernet jacks, DB9 console, DC input, four MiniPCI sockets, Mini PCI Express and daughterboard headers.
