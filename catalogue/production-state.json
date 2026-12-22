@@ -11195,6 +11195,103 @@
           "README.md": "89f4e23f143202acc8bea46b620c5bad13250dd0",
           "CHANGELOG.md": "f2f2748a79b36857bd3133395774083181efd790"
         }
+      },
+      {
+        "id": "2026-12-22-b10-wap-60g",
+        "date": "2026-12-22",
+        "status": "INTENT_RECORDED",
+        "batch": "10",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "504b808950e5529b635f5c7652305ab13d38e1c9",
+        "expected_state_parent": "ef78e0900e739981afd18df9c80cff725943107e",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-60ghz.xml",
+          "svg/60ghz/RBwAPG-60ad_panel.svg"
+        ],
+        "intended_path_blobs": {
+          "svg/60ghz/RBwAPG-60ad_panel.svg": "260ad54bf121692e656e27991fa6f4424686112a",
+          "library/MikroTik-60ghz.xml": "d956f2caccec8f3471cc8a28f3a0f9e3065ad091",
+          "README.md": "5ec88dfac92a51d67223d0f028b026183c8f98b9",
+          "CHANGELOG.md": "3a2d3b2e77272fab27cc95b7290357561772f238"
+        },
+        "intended_path_sha256": {
+          "svg/60ghz/RBwAPG-60ad_panel.svg": "da8bf5597ff4601979e0c4cfcb31614842153b40d1fd9b7c0513bea9979372df",
+          "library/MikroTik-60ghz.xml": "f08d200224b93a4a9755a802c443f0fe3452525af3bdb5ddc9711ceb29b16125",
+          "README.md": "7169c5a813fd3a79edb0b0b1270195f9cad296e140eb71da4e6e4f8608dafa31",
+          "CHANGELOG.md": "e35c8d2555d477cc0dd67805997f1b75091e1a4e5edb83b29cd48d38010a8d8a"
+        },
+        "models": [
+          {
+            "id": "mt-0008",
+            "title": "wAP 60G (RBwAPG-60ad)",
+            "points": [
+              [
+                0.496235,
+                0.384667,
+                0
+              ],
+              [
+                0.696471,
+                0.463333,
+                0
+              ]
+            ],
+            "width_mm": 85,
+            "height_mm": 30,
+            "dimensions_px": [
+              485.71,
+              171.43
+            ],
+            "svg_path": "svg/60ghz/RBwAPG-60ad_panel.svg",
+            "library_path": "library/MikroTik-60ghz.xml",
+            "evidence": {
+              "page": "https://mikrotik.com/product/wap_60g",
+              "images": [
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/1461_xl.webp",
+                  "orientation": "Closed front, side, and rear",
+                  "resolution": "XL 1672 × 1200",
+                  "pixel_width": 1672,
+                  "pixel_height": 1200,
+                  "inspected": true,
+                  "source_type": "manufacturer_gallery"
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/rb_images/1473_xl.webp",
+                  "orientation": "Closed housing and separate stand",
+                  "resolution": "XL 782 × 1200",
+                  "pixel_width": 782,
+                  "pixel_height": 1200,
+                  "inspected": true,
+                  "source_type": "manufacturer_gallery"
+                },
+                {
+                  "url": "https://cdn.mikrotik.com/web-assets/product_files/wAP60_180443.pdf#page=3",
+                  "orientation": "Open connector bay",
+                  "resolution": "964 × 668 embedded photograph",
+                  "pixel_width": 964,
+                  "pixel_height": 668,
+                  "inspected": true,
+                  "source_type": "manufacturer_brochure"
+                }
+              ],
+              "documents": [
+                "https://cdn.mikrotik.com/web-assets/product_files/wAP60_180443.pdf"
+              ],
+              "qa": "Inkscape render compared with both exact standalone XL gallery views and the 964 × 668 inset photograph on page 3 of the Wireless Wire brochure, which shows the RBwAPG-60ad unit supplied in the two-unit kit. The exact standalone specifications confirm the 185 × 85 × 30 mm housing, Gigabit Ethernet with PoE and DC input. Verified eight straight contacts opposite the upper RJ45 latch, reset and status indicators. The detachable cable cover is omitted to expose the bay."
+            },
+            "svg_sha256": "da8bf5597ff4601979e0c4cfcb31614842153b40d1fd9b7c0513bea9979372df",
+            "library_sha256": "f08d200224b93a4a9755a802c443f0fe3452525af3bdb5ddc9711ceb29b16125"
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_XL_AND_MANUFACTURER_OPEN_BAY_PHOTO",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
+          "live_drawio_import": "PASS_NATIVE_DRAWIO_GRAPH_IMPORT_AND_SVG_RENDER_PALETTE_UNVERIFIED"
+        }
       }
     ],
     "production_inventory": {
