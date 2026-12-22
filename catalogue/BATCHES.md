@@ -4,7 +4,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 
 | Batch | Assigned | Committed | State |
 |---|---:|---:|---|
-| 10 | 16 | 0 | PENDING |
+| 10 | 16 | 2 | IN_PROGRESS |
 | 11 | 17 | 0 | PENDING |
 | 12 | 14 | 0 | PENDING |
 | 13 | 15 | 0 | PENDING |
@@ -28,6 +28,8 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 09 | 13 | 8 | IN_PROGRESS |
 
 ## Batch 10
+
+December 22 checkpoint: two new stencils and two exact upstream matches. Batch 10 remains in progress.
 
 | ID | Product | Code |
 |---|---|---|
