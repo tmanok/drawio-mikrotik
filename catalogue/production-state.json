@@ -13,7 +13,7 @@
     "requires_fresh_check_each_run": true,
     "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
   },
-  "next_batch": "10",
+  "next_batch": "11",
   "batches": {
     "10": {
       "batch_id": "10",
@@ -24,38 +24,120 @@
           "product_name": "Cube Lite60",
           "product_code": "RBCube-60ad",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/cube_lite60",
+          "research_notes": "Exact XL rear view shows housing, label, mounting moulding and service cover. The single PoE jack face and reset positions under the cover were unresolved.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1896_xl.webp",
+              "orientation": "Mounted oblique",
+              "resolution": "XL 1440 × 1200",
+              "pixel_width": 1440,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1897_xl.webp",
+              "orientation": "Closed front",
+              "resolution": "XL 1440 × 1200",
+              "pixel_width": 1440,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1898_xl.webp",
+              "orientation": "Closed rear",
+              "resolution": "XL 1440 × 1200",
+              "pixel_width": 1440,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_REFERENCE_BLOCKED",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Exact XL rear view shows housing, label, mounting moulding and service cover. The single PoE jack face and reset positions under the cover were unresolved."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "manufacturer_dimensions": "130 × 130 × 132 mm",
+            "missing_evidence": "Exact XL rear view shows housing, label, mounting moulding and service cover. The single PoE jack face and reset positions under the cover were unresolved.",
+            "documents": [
+              "https://manual.mikrotik.com/hardware/quick-guide-g8-a-cube-lite60/"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0008",
           "product_name": "wAP 60G",
           "product_code": "RBwAPG-60ad",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/wap_60g",
+          "research_notes": "Inkscape render compared with both exact standalone XL gallery views and the 964 × 668 inset photograph on page 3 of the Wireless Wire brochure, which shows the RBwAPG-60ad unit supplied in the two-unit kit. The exact standalone specifications confirm the 185 × 85 × 30 mm housing, Gigabit Ethernet with PoE and DC input. Verified eight straight contacts opposite the upper RJ45 latch, reset and status indicators. The detachable cable cover is omitted to expose the bay.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1461_xl.webp",
+              "orientation": "Closed front, side, and rear",
+              "resolution": "XL 1672 × 1200",
+              "pixel_width": 1672,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1473_xl.webp",
+              "orientation": "Closed housing and separate stand",
+              "resolution": "XL 782 × 1200",
+              "pixel_width": 782,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/product_files/wAP60_180443.pdf#page=3",
+              "orientation": "Open connector bay",
+              "resolution": "964 × 668 embedded photograph",
+              "pixel_width": 964,
+              "pixel_height": 668,
+              "inspected": true,
+              "source_type": "manufacturer_brochure"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MANUFACTURER_XL_AND_BROCHURE",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_XL_AND_MANUFACTURER_OPEN_BAY_PHOTO",
+          "svg_path": "svg/60ghz/RBwAPG-60ad_panel.svg",
+          "xml_path": "library/MikroTik-60ghz.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "da8bf5597ff4601979e0c4cfcb31614842153b40d1fd9b7c0513bea9979372df",
+            "library_sha256": "f08d200224b93a4a9755a802c443f0fe3452525af3bdb5ddc9711ceb29b16125",
+            "svg_blob": "260ad54bf121692e656e27991fa6f4424686112a",
+            "library_blob": "d956f2caccec8f3471cc8a28f3a0f9e3065ad091"
+          },
+          "library_title": "wAP 60G (RBwAPG-60ad)",
+          "checkpoint_commit": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 2,
+            "projection_dimensions_mm": [
+              85,
+              30
+            ],
+            "live_drawio_import": "PASS_NATIVE_DRAWIO_GRAPH_IMPORT_AND_SVG_RENDER_PALETTE_UNVERIFIED",
+            "intent_commit": "273ba8d9ab781f56d8cb99020a25ca10578712f6"
+          }
         },
         {
           "id": "mt-0044",
@@ -130,7 +212,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "model": "hAP ax lite",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "active_claim_confirmed": false,
+            "disposition": "Recheck eligibility on the next live upstream reconciliation."
+          }
         },
         {
           "id": "mt-0104",
@@ -211,7 +301,15 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "model": "CME Gateway",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "active_claim_confirmed": false,
+            "disposition": "Recheck eligibility on the next live upstream reconciliation."
+          }
         },
         {
           "id": "mt-0138",
@@ -230,26 +328,64 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "model": "KNOT LR8G kit",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "active_claim_confirmed": false,
+            "disposition": "Recheck eligibility on the next live upstream reconciliation."
+          }
         },
         {
           "id": "mt-0146",
           "product_name": "Chateau 5G R16",
           "product_code": "D53G-5HacD2HnD-TC&RG520F-EU",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/chateau5gr16",
+          "research_notes": "Exact brochure close-up verifies reset, DC, five Ethernet jacks, USB-A and Mode. The gallery shows the front only. Full rear geometry and the Micro SIM location were unresolved.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2303_xl.webp",
+              "orientation": "Front",
+              "resolution": "XL 1666 × 1200",
+              "pixel_width": 1666,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2304_xl.webp",
+              "orientation": "Front oblique",
+              "resolution": "XL 1237 × 1200",
+              "pixel_width": 1237,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_REFERENCE_BLOCKED",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Exact brochure close-up verifies reset, DC, five Ethernet jacks, USB-A and Mode. The gallery shows the front only. Full rear geometry and the Micro SIM location were unresolved."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "manufacturer_dimensions": "240 × 156 × 44 mm",
+            "missing_evidence": "Exact brochure close-up verifies reset, DC, five Ethernet jacks, USB-A and Mode. The gallery shows the front only. Full rear geometry and the Micro SIM location were unresolved.",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/Chateau5GR16_241239.pdf#page=2"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0152",
@@ -268,18 +404,45 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "model": "Chateau LTE7",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "evidence": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md",
+            "active_claim_confirmed": false,
+            "disposition": "Recheck eligibility on the next live upstream reconciliation."
+          }
         },
         {
           "id": "mt-0188",
           "product_name": "wAP ac 4G kit",
           "product_code": "RBwAPGR-5HacD2HnD&R11e-4G",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/wap_ac_4g_kit",
+          "research_notes": "MikroTik family brochure lists the wAP R ac base board, wAP ac LTE kit and wAP ac 4G kit with the same enclosure, two Gigabit Ethernet ports and shared external hardware. The 4G kit adds the R11e-4G modem. Gallery corroborates the open bay. Canonical base device remains queued in Batch 20 as mt-0195.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1796_xl.webp",
+              "orientation": "Housing",
+              "resolution": "XL 782 × 1200",
+              "pixel_width": 782,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1797_xl.webp",
+              "orientation": "Open connector bay with two Ethernet jacks, DC and reset",
+              "resolution": "XL 1300 × 1200",
+              "pixel_width": 1300,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MANUFACTURER_XL",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
           "svg_path": null,
           "xml_path": null,
@@ -287,7 +450,13 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBwAPGR-5HacD2HnD",
+          "production": {
+            "status": "VERIFIED_DUPLICATE_KIT",
+            "target_device_id": "mt-0195",
+            "target_model": "RBwAPGR-5HacD2HnD",
+            "evidence": "https://cdn.mikrotik.com/web-assets/product_files/wAPacLTE_230248.pdf"
+          }
         },
         {
           "id": "mt-0214",
@@ -338,81 +507,226 @@
           "product_name": "GrooveA 52 ac",
           "product_code": "RBGrooveGA-52HPacn",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RBGrooveGA-52HPacn",
+          "research_notes": "Exact photos show the N connector and sealed housing. No inspected image established the Ethernet jack face and reset positions under the end cap.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1208_xl.webp",
+              "orientation": "Side profile with N connector and closed Ethernet cap",
+              "resolution": "XL 1920 × 738",
+              "pixel_width": 1920,
+              "pixel_height": 738,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1209_xl.webp",
+              "orientation": "Mounted profile",
+              "resolution": "XL 355 × 1200",
+              "pixel_width": 355,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_REFERENCE_BLOCKED",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Exact photos show the N connector and sealed housing. No inspected image established the Ethernet jack face and reset positions under the end cap."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "manufacturer_dimensions": "177 × 44 × 44 mm",
+            "missing_evidence": "Exact photos show the N connector and sealed housing. No inspected image established the Ethernet jack face and reset positions under the end cap.",
+            "documents": [
+              "https://manual.mikrotik.com/hardware/quick-guide-g5/"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0316",
           "product_name": "LHG XL HP5",
           "product_code": "RBLHG-5HPnD-XL",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RBLHG-5HPnD-XL",
+          "research_notes": "Exact XL views establish the dish and feed support, with no view into the PoE connector compartment.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1312_xl.webp",
+              "orientation": "Dish oblique",
+              "resolution": "XL 1920 × 1158",
+              "pixel_width": 1920,
+              "pixel_height": 1158,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1381_xl.webp",
+              "orientation": "Dish front",
+              "resolution": "XL 1256 × 1200",
+              "pixel_width": 1256,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_REFERENCE_BLOCKED",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Exact XL views establish the dish and feed support, with no view into the PoE connector compartment."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "manufacturer_dimensions": "Ø 550 × 245 mm",
+            "missing_evidence": "Exact XL views establish the dish and feed support, with no view into the PoE connector compartment.",
+            "documents": [],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0324",
           "product_name": "Metal 52 ac",
           "product_code": "RBMetalG-52SHPacn",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RBMetalG-52SHPacn",
+          "research_notes": "Exact XL views establish the N connector, fins and cap. Ethernet jack face and the reset position under the cap were unresolved.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1190_xl.webp",
+              "orientation": "Labeled profile",
+              "resolution": "XL 1920 × 553",
+              "pixel_width": 1920,
+              "pixel_height": 553,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1191_xl.webp",
+              "orientation": "Oblique closed casing",
+              "resolution": "XL 1920 × 1200",
+              "pixel_width": 1920,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1193_xl.webp",
+              "orientation": "Opposite profile",
+              "resolution": "XL 1920 × 1200",
+              "pixel_width": 1920,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_REFERENCE_BLOCKED",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Exact XL views establish the N connector, fins and cap. Ethernet jack face and the reset position under the cap were unresolved."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "manufacturer_dimensions": "215 × 60 × 38 mm",
+            "missing_evidence": "Exact XL views establish the N connector, fins and cap. Ethernet jack face and the reset position under the cap were unresolved.",
+            "documents": [
+              "https://manual.mikrotik.com/hardware/quick-guide-g5/"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         },
         {
           "id": "mt-0339",
           "product_name": "QRT 5 ac",
           "product_code": "RB911G-5HPacD-QRT",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RB911G-5HPacD-QRT",
+          "research_notes": "Exact quick guide shows the lifted latch, the reset access and LED legend. The orthographic illustration leaves the Ethernet socket face obscured. The exact XL photos show the closed unit.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1044_xl.webp",
+              "orientation": "Closed front and rear",
+              "resolution": "XL 1434 × 1200",
+              "pixel_width": 1434,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1049_xl.webp",
+              "orientation": "Mounting-side profile",
+              "resolution": "XL 1600 × 1200",
+              "pixel_width": 1600,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_REFERENCE_BLOCKED",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Exact quick guide shows the lifted latch, the reset access and LED legend. The orthographic illustration leaves the Ethernet socket face obscured. The exact XL photos show the closed unit."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "manufacturer_dimensions": "309 × 320 × 50 mm",
+            "missing_evidence": "Exact quick guide shows the lifted latch, the reset access and LED legend. The orthographic illustration leaves the Ethernet socket face obscured. The exact XL photos show the closed unit.",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/RB911G-5HPacD-QRTqg_191202.pdf#page=3"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336"
+          }
         }
       ],
       "consumed_review_labels": [],
       "review_history": [],
-      "blockers": []
+      "blockers": [
+        "mt-0003: Exact XL rear view shows housing, label, mounting moulding and service cover. The single PoE jack face and reset positions under the cover were unresolved.",
+        "mt-0146: Exact brochure close-up verifies reset, DC, five Ethernet jacks, USB-A and Mode. The gallery shows the front only. Full rear geometry and the Micro SIM location were unresolved.",
+        "mt-0304: Exact photos show the N connector and sealed housing. No inspected image established the Ethernet jack face and reset positions under the end cap.",
+        "mt-0316: Exact XL views establish the dish and feed support, with no view into the PoE connector compartment.",
+        "mt-0324: Exact XL views establish the N connector, fins and cap. Ethernet jack face and the reset position under the cap were unresolved.",
+        "mt-0339: Exact quick guide shows the lifted latch, the reset access and LED legend. The orthographic illustration leaves the Ethernet socket face obscured. The exact XL photos show the closed unit."
+      ],
+      "production_summary": {
+        "status": "IN_PROGRESS",
+        "new_artwork": 3,
+        "migrated_artwork": 0,
+        "upstream_covered": 2,
+        "duplicate_kit": 1,
+        "deferred_roadmap_only": 4,
+        "active_claim_deferred": 0,
+        "reference_blocked": 6,
+        "next_eligible_batch": "11"
+      }
     },
     "11": {
       "batch_id": "11",
@@ -8465,7 +8779,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "504b808950e5529b635f5c7652305ab13d38e1c9",
+    "last_verified_artwork_head": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -11199,7 +11513,7 @@
       {
         "id": "2026-12-22-b10-wap-60g",
         "date": "2026-12-22",
-        "status": "INTENT_RECORDED",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "batch": "10",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "504b808950e5529b635f5c7652305ab13d38e1c9",
@@ -11291,19 +11605,28 @@
           "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_XL_AND_MANUFACTURER_OPEN_BAY_PHOTO",
           "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_BYTES_ANCHORS_AND_PRESERVED_UPSTREAM_ENTRIES",
           "live_drawio_import": "PASS_NATIVE_DRAWIO_GRAPH_IMPORT_AND_SVG_RENDER_PALETTE_UNVERIFIED"
+        },
+        "intent_commit": "273ba8d9ab781f56d8cb99020a25ca10578712f6",
+        "artwork_commit": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
+        "verified_path_blobs": {
+          "svg/60ghz/RBwAPG-60ad_panel.svg": "260ad54bf121692e656e27991fa6f4424686112a",
+          "library/MikroTik-60ghz.xml": "d956f2caccec8f3471cc8a28f3a0f9e3065ad091",
+          "README.md": "5ec88dfac92a51d67223d0f028b026183c8f98b9",
+          "CHANGELOG.md": "3a2d3b2e77272fab27cc95b7290357561772f238"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 89,
+      "unique_models": 90,
       "category_libraries": 9,
-      "source_svgs": 95,
+      "source_svgs": 96,
       "indoor_wireless_unique_models": 17,
       "routerboard_unique_models": 15,
       "routers_unique_models": 22,
       "lte_5g_unique_models": 7,
       "wireless_systems_unique_models": 3,
-      "switches_unique_models": 6
+      "switches_unique_models": 6,
+      "60ghz_unique_models": 2
     },
     "batch_selection": {
       "batch": "10",
@@ -11327,13 +11650,14 @@
         "2026-12-14_recheck": "Reviewed the three exact-model manufacturer XL views and 4640 × 6960 teardown. The teardown confirms the RBwAPG-60ad-SA label, the RJ45 metal shell and the DC barrel jack. It does not show the socket faces or the assembled bay, so it cannot establish latch orientation, contacts or the bay opening. Direct FCC downloads again returned HTTP 403. Eleven archived Batch 03 drawings retain their legacy status."
       },
       "review_requests": 0,
-      "next_eligible_batch": "10",
+      "next_eligible_batch": "11",
       "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run.",
       "batch_05_followup": "Two exact open connector-bay reference blockers and seven roadmap-only deferrals. Recheck under live upstream. Batch 06 is the next eligible production batch if these remain unresolved.",
       "batch_06_followup": "Four new models verified, one upstream match and one regional alias. Four roadmap deferrals and three reference blockers remain.",
       "batch_07_followup": "Five cumulative verified new models. LHG R and LDF 2 remain reference-blocked, and five models are deferred against the upstream roadmap. Batch 07 remains IN_PROGRESS. Advance to Batch 08 if the earlier blockers and deferrals still apply.",
       "batch_08_followup": "Two new models, two upstream matches, one verified kit alias, four roadmap-only deferrals and five reference blockers. Batch 08 remains unresolved. Advance to Batch 09 if no earlier blocker clears or roadmap status changes.",
-      "batch_09_followup": "Eight cumulative verified new models. Four roadmap-only deferrals and one exact open-bay reference blocker (SXT HG5) remain. Advance to Batch 10 on the next invocation if no earlier work becomes actionable."
+      "batch_09_followup": "Eight cumulative verified new models. Four roadmap-only deferrals and one exact open-bay reference blocker (SXT HG5) remain. Advance to Batch 10 on the next invocation if no earlier work becomes actionable.",
+      "batch_10_followup": "Three new stencils, two upstream matches, one verified kit alias, four roadmap-only deferrals and six reference blockers. Batch 10 remains in progress. Advance to Batch 11 if no earlier blocker clears or roadmap status changes."
     }
   }
 }

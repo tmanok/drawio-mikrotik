@@ -448,18 +448,17 @@
     "date": "2026-12-22",
     "batch": "10",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "504b808950e5529b635f5c7652305ab13d38e1c9",
+    "production_commit": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routerboard/RB433AH.svg",
-      "svg/lte-5g/L41G-2axD&FG621-EA.svg"
+      "svg/60ghz/RBwAPG-60ad_panel.svg"
     ],
     "upstream_covered_in_selected_batch": [
       "mt-0044",
       "mt-0052"
     ],
-    "history_note": "Two exact-model new stencils. Neither service code is recorded as an archive asset. All historical migration records preserved."
+    "history_note": "Third exact-model new stencil in Batch 10. Standalone RBwAPG-60ad is distinct from the unresolved RBwAPG-60ad-SA. All 52 historical asset records preserved."
   },
   "production_reconciliation_history": [
     {
@@ -644,6 +643,22 @@
         "mt-0052"
       ],
       "history_note": "Two exact-model new stencils. Neither service code is recorded as an archive asset. All historical migration records preserved."
+    },
+    {
+      "date": "2026-12-22",
+      "batch": "10",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/60ghz/RBwAPG-60ad_panel.svg"
+      ],
+      "upstream_covered_in_selected_batch": [
+        "mt-0044",
+        "mt-0052"
+      ],
+      "history_note": "Third exact-model new stencil in Batch 10. Standalone RBwAPG-60ad is distinct from the unresolved RBwAPG-60ad-SA. All 52 historical asset records preserved."
     }
   ]
 }
