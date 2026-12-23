@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="112mm" height="126mm" viewBox="0 0 112 126">
+  <title>wsAP ac lite (RBwsAP-5Hac2nD, rear)</title>
+  <desc>Rear wall plate with PoE-in Ethernet and telephone pass-through. Front LAN ports and USB on the adjacent side are outside the rear elevation. Artwork by Triston Line, CC BY-SA 4.0. Manufacturer reference: https://mikrotik.com/product/wsap_ac_lite</desc>
+  <path d="M1.2 17.3Q45.5 1.0 107.8 .3L111.7 1.9V125.7H.3V20.4Z" fill="#dedfd9" stroke="#a1a39e" stroke-width="0.55" stroke-linejoin="round"/>
+  <path d="M3.8 19.1Q48.3 4 107.8 2.9V122.4H3.8Z" fill="#d2d4cf" stroke="#ecece8" stroke-width="0.72" stroke-linejoin="round"/>
+  <path d="M87 79H104.5V109Q104.5 112 102 112H87Z" fill="#c7c9c5" stroke="#a7a9a4" stroke-width="0.33" stroke-linejoin="round"/>
+  <circle cx="53.6" cy="14.4" r="2.4" fill="#414442" stroke="#bcbeb8" stroke-width="0.43"/>
+  <path d="M17.2 47.5Q15.2 31.2 25.7 22.7Q46 11.5 72.2 14.8Q86.8 15.7 88.7 26.7Q90 52.5 83.5 76.9Q75 103.7 57 117.2Q48.6 120.1 42.9 114.4Q25.5 99.4 18.7 70.2Z" fill="#777a73" stroke="#50534e" stroke-width="0.54" stroke-linejoin="round"/>
+  <path d="M18.3 46.8Q16.7 32.1 26.4 24.4Q46.2 13.0 72.0 16.3Q84.6 16.9 87.1 26.9" fill="none" stroke="#94978e" stroke-width="0.63" stroke-linejoin="round"/>
+  <rect x="32.3" y="47" width="43" height="29.5" rx="1.05" fill="#acb0aa" stroke="#626761" stroke-width="0.62"/>
+  <rect x="34.6" y="41.9" width="39.0" height="19.9" rx="1.15" fill="#e0e3db" stroke="#8c9288" stroke-width="0.5"/>
+  <rect x="37.3" y="44.4" width="16.6" height="15.1" rx="0.25" fill="#959c93" stroke="#7c8178" stroke-width="0.45"/>
+  <g transform="translate(45.6 51.4) scale(1.12 1.17)"><g transform="translate(0 0)"><rect x="-6.7" y="-5.3" width="13.4" height="12" rx="0.16" fill="#d7d8d3" stroke="#646460" stroke-width="0.2"/><path d="M-6 -4.3H6V2.1H5.05V3.55H3.5V5.45H-3.5V3.55H-5.05V2.1H-6Z" fill="#181a19" stroke="#777872" stroke-width="0.2" stroke-linejoin="round"/><path d="M-5.75 -3.96H5.72L4.91 -2.78H-4.9Z" fill="#494b46" stroke="none" stroke-width="0.2" stroke-linejoin="round"/><rect x="-4.6" y="-2.75" width="9.2" height="3.18" rx="0" fill="#252521" stroke="none" stroke-width="0.2"/><rect x="-3.92" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-2.8" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-1.68" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-0.56" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="0.56" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="1.68" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="2.8" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="3.92" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><path d="M-5.8 1.7h1.1v1h1.8v1.7h5.8v-1.7h1.8v-1h1.1v.4h-.75v1.45H3.5v1.9h-7v-1.9h-1.55V2.1h-.75z" fill="#363832" stroke="none" stroke-width="0.2" stroke-linejoin="round"/></g></g>
+  <rect x="54.4" y="44.35" width="16.6" height="15.1" rx="0.26" fill="#459254" stroke="#306638" stroke-width="0.5"/>
+  <path d="M57.5 45.9H67.9V53.0H67.0V54.7H65.7V56.9H59.7V54.7H58.5V53H57.5Z" fill="#1f3929" stroke="#5c9c63" stroke-width="0.2" stroke-linejoin="round"/>
+  <text x="45.6" y="66.5" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="2.58" font-weight="700" fill="#525b52">E1 PoE in</text>
+  <text x="45.6" y="70.75" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="2.45" font-weight="400" fill="#525b52">18–57V</text>
+  <text x="63.0" y="66.5" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="2.62" font-weight="700" fill="#525b52">PASS</text>
+  <text x="63.0" y="70.75" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="2.42" font-weight="700" fill="#525b52">THROUGH</text>
+  <path d="M68 62.3q4.1-1.65 4.5-5q1.1.3 1.23 1.5q-1.08 2.61-4.2 4.27l-1.4.45z" fill="none" stroke="#596159" stroke-width="0.34" stroke-linejoin="round"/>
+  <circle cx="27.2" cy="31.6" r="2" fill="#c1c4bc" stroke="#555951" stroke-width="0.27"/>
+  <circle cx="26.97" cy="31.37" r="1.4" fill="#d4d6ce" stroke="none" stroke-width="0.2"/>
+  <circle cx="77.6" cy="25.3" r="2" fill="#c1c4bc" stroke="#555951" stroke-width="0.27"/>
+  <circle cx="77.36999999999999" cy="25.07" r="1.4" fill="#d4d6ce" stroke="none" stroke-width="0.2"/>
+  <circle cx="22.9" cy="54.6" r="2" fill="#c1c4bc" stroke="#555951" stroke-width="0.27"/>
+  <circle cx="22.669999999999998" cy="54.370000000000005" r="1.4" fill="#d4d6ce" stroke="none" stroke-width="0.2"/>
+  <circle cx="80.6" cy="63.5" r="2" fill="#c1c4bc" stroke="#555951" stroke-width="0.27"/>
+  <circle cx="80.36999999999999" cy="63.27" r="1.4" fill="#d4d6ce" stroke="none" stroke-width="0.2"/>
+  <circle cx="29.5" cy="87.9" r="2" fill="#c1c4bc" stroke="#555951" stroke-width="0.27"/>
+  <circle cx="29.27" cy="87.67" r="1.4" fill="#d4d6ce" stroke="none" stroke-width="0.2"/>
+  <circle cx="73.5" cy="94.7" r="2" fill="#c1c4bc" stroke="#555951" stroke-width="0.27"/>
+  <circle cx="73.27" cy="94.47" r="1.4" fill="#d4d6ce" stroke="none" stroke-width="0.2"/>
+  <circle cx="48.8" cy="111.8" r="2" fill="#c1c4bc" stroke="#555951" stroke-width="0.27"/>
+  <circle cx="48.57" cy="111.57" r="1.4" fill="#d4d6ce" stroke="none" stroke-width="0.2"/>
+  <path d="M40.2 33.4Q48.9 25.4 62.5 27.1M51.4 22.3V35.8" fill="none" stroke="#d0d2c9" stroke-width="1.52" stroke-linejoin="round"/>
+  <path d="M20.7 67.7L28.7 65.4M25.0 56.0Q23.3 65.7 26.9 77.9" fill="none" stroke="#d0d2c9" stroke-width="1.52" stroke-linejoin="round"/>
+  <path d="M74.8 65.4L81.3 67.4M79.7 54.8Q82.0 68.0 77.4 78.7" fill="none" stroke="#d0d2c9" stroke-width="1.52" stroke-linejoin="round"/>
+  <path d="M36.8 93.7Q48.4 100.7 62.3 94.4M50.9 90.1V103.0" fill="none" stroke="#d0d2c9" stroke-width="1.52" stroke-linejoin="round"/>
+  <path d="M46.6 111.9h9.4M51.3 105.0v11.7" fill="none" stroke="#d0d2c9" stroke-width="1.52" stroke-linejoin="round"/>
+  <rect x="99.0" y="36.58" width="2.25" height="1.65" rx="0.14" fill="#494e47" stroke="#b4b8af" stroke-width="0.18"/>
+  <text x="97.3" y="38.3" text-anchor="end" font-family="Liberation Sans,Arial,sans-serif" font-size="1.78" font-weight="700" fill="#727872">2.4</text>
+  <rect x="99.0" y="40.68" width="2.25" height="1.65" rx="0.14" fill="#494e47" stroke="#b4b8af" stroke-width="0.18"/>
+  <text x="97.3" y="42.4" text-anchor="end" font-family="Liberation Sans,Arial,sans-serif" font-size="1.78" font-weight="700" fill="#727872">5</text>
+  <rect x="99.0" y="44.78" width="2.25" height="1.65" rx="0.14" fill="#494e47" stroke="#b4b8af" stroke-width="0.18"/>
+  <text x="97.3" y="46.5" text-anchor="end" font-family="Liberation Sans,Arial,sans-serif" font-size="1.78" font-weight="700" fill="#727872">E1</text>
+  <rect x="99.0" y="48.879999999999995" width="2.25" height="1.65" rx="0.14" fill="#494e47" stroke="#b4b8af" stroke-width="0.18"/>
+  <text x="97.3" y="50.599999999999994" text-anchor="end" font-family="Liberation Sans,Arial,sans-serif" font-size="1.78" font-weight="700" fill="#727872">E2</text>
+  <rect x="99.0" y="52.98" width="2.25" height="1.65" rx="0.14" fill="#494e47" stroke="#b4b8af" stroke-width="0.18"/>
+  <text x="97.3" y="54.699999999999996" text-anchor="end" font-family="Liberation Sans,Arial,sans-serif" font-size="1.78" font-weight="700" fill="#727872">E3</text>
+  <rect x="99.0" y="57.08" width="2.25" height="1.65" rx="0.14" fill="#494e47" stroke="#b4b8af" stroke-width="0.18"/>
+  <text x="97.3" y="58.8" text-anchor="end" font-family="Liberation Sans,Arial,sans-serif" font-size="1.78" font-weight="700" fill="#727872">PWR</text>
+  <rect x="99.0" y="61.17999999999999" width="2.25" height="1.65" rx="0.14" fill="#494e47" stroke="#b4b8af" stroke-width="0.18"/>
+  <text x="97.3" y="62.89999999999999" text-anchor="end" font-family="Liberation Sans,Arial,sans-serif" font-size="1.78" font-weight="700" fill="#727872">USR</text>
+  <rect x="18.4" y="121.1" width="3.75" height="2.75" rx="0.1" fill="#5e6259" stroke="#adb1a8" stroke-width="0.22"/>
+  <rect x="48.7" y="121.1" width="3.75" height="2.75" rx="0.1" fill="#5e6259" stroke="#adb1a8" stroke-width="0.22"/>
+  <rect x="76.2" y="121.1" width="3.75" height="2.75" rx="0.1" fill="#5e6259" stroke="#adb1a8" stroke-width="0.22"/>
+  <rect x="100.7" y="121.1" width="3.75" height="2.75" rx="0.1" fill="#5e6259" stroke="#adb1a8" stroke-width="0.22"/>
+</svg>

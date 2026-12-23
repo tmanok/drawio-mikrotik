@@ -7,7 +7,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- badges:start -->
 <p align="center">
-<img alt="models: 92 done, 119 planned" src="https://img.shields.io/badge/models-92%20done%20%C2%B7%20119%20planned-2b6cb0">
+<img alt="models: 94 done, 119 planned" src="https://img.shields.io/badge/models-94%20done%20%C2%B7%20119%20planned-2b6cb0">
 <a href="LICENSE"><img alt="license: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-4a5568"></a>
 <a href="#support-the-project"><img alt="Support the project" src="https://img.shields.io/badge/support%20the%20project-c2185b?logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -65,7 +65,7 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 ## Devices
 
 <!-- devices:start -->
-**92 models** in 9 categories, 119 more planned. Click a category to open its list.
+**94 models** in 9 categories, 119 more planned. Click a category to open its list.
 
 <details>
 <summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 17</summary>
@@ -128,7 +128,7 @@ Planned (9): RB1000, RB1000U, RB1100AHx4, RB1100AHx4 Dude Edition, hEX lite, hEX
 </details>
 
 <details>
-<summary><b>Indoor Wireless</b> &nbsp;·&nbsp; 17</summary>
+<summary><b>Indoor Wireless</b> &nbsp;·&nbsp; 18</summary>
 
 | Model | Added |
 |---|---|
@@ -149,6 +149,7 @@ Planned (9): RB1000, RB1000U, RB1100AHx4, RB1100AHx4 Dude Edition, hEX lite, hEX
 | hAP ac2 (RBD52G-5HacD2HnD-TC) | v1.5 |
 | wAP (RBwAP2nD, connector bay) | Unreleased |
 | wAP ac (RBwAPG-5HacD2HnD) | v1.5 |
+| wsAP ac lite (RBwsAP-5Hac2nD, rear) | Unreleased |
 
 Planned (15): hAP, hAP lite TC, hAP ac lite TC, hAP ac3, hAP ax lite, hAP ax S, hAP be lite, hAP be3 Media, cAP, cAP lite, cAP XL ac, cAP ax, mAP, mAP lite, wAP ax
 
@@ -211,7 +212,7 @@ Planned (3): Cube 60Pro ac, CubeSA 60Pro ac, Wireless Wire Cube Pro
 </details>
 
 <details>
-<summary><b>RouterBOARD</b> &nbsp;·&nbsp; 15</summary>
+<summary><b>RouterBOARD</b> &nbsp;·&nbsp; 16</summary>
 
 | Model | Added |
 |---|---|
@@ -224,6 +225,7 @@ Planned (3): Cube 60Pro ac, CubeSA 60Pro ac, Wireless Wire Cube Pro
 | RB433AH | Unreleased |
 | RB435G | Unreleased |
 | RB450Gx4 | v1.5 |
+| 911 Lite5 (RB911-5Hn) | Unreleased |
 | RB493 | Unreleased |
 | RB493AH | Unreleased |
 | RB800 | Unreleased |
@@ -287,7 +289,7 @@ docs/tiles/       category tiles for this README
 
 ## License
 
-Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA), NetMetal 5 (RB922UAGS-5HPacD-NM), LtAP 4G kit (RBLtAP-2HnD&R11e-4G), Crossroads (RBCRD), RB411AH, RB411R, RB493, RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence. FTC21, QRT 2, RB850Gx2, RB411L, NetBox 5 ax, Chateau 5G, hAP ac3 LTE6 kit, hAP mini, RB411, PWR-LINE AP US, RB411GL, RB493AH, RB800, RB433AH, hAP ax lite LTE6 wAP 60G, RB750UP and NetMetal ax were also contributed by Triston Line under that licence.
+Drawings and libraries: © HugoFiermein, [CC BY-SA 4.0](LICENSE). The Chateau LTE6 ax (S53UG+5HaxD2HaxD-TC&FG621-EA), NetMetal 5 (RB922UAGS-5HPacD-NM), LtAP 4G kit (RBLtAP-2HnD&R11e-4G), Crossroads (RBCRD), RB411AH, RB411R, RB493, RB433, RB435G, RB911G-5HPacD, RB750G, RB951-2n, RB951G-2HnD and wAP (RBwAP2nD) drawings were contributed by Triston Line under the same licence. FTC21, QRT 2, RB850Gx2, RB411L, NetBox 5 ax, Chateau 5G, hAP ac3 LTE6 kit, hAP mini, RB411, PWR-LINE AP US, RB411GL, RB493AH, RB800, RB433AH, hAP ax lite LTE6 wAP 60G, RB750UP, NetMetal ax, 911 Lite5 and wsAP ac lite were also contributed by Triston Line under that licence.
 
 - **Using the shapes in your diagrams, documentation and presentations** (commercial work included) is free: no credit is needed on the diagram, and you may recolour or resize the shapes there.
 - **Redistributing the library or the shapes**, changed or not: credit the author with a link to this repository, say what you changed, and keep the same licence.
