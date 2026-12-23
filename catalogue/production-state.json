@@ -859,7 +859,7 @@
           "initial_csv_status": "queued",
           "status": "EXCLUDED_VERIFIED",
           "product_page": "https://mikrotik.com/product/rds2216",
-          "research_notes": "MikroTik product code exactly matches both upstream Router category drawings. Upstream dev has front and rear views in the released-scale XML format.",
+          "research_notes": "MikroTik's exact product code matches the front and rear SVGs and category library at the verified upstream dev revision.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -904,19 +904,62 @@
           "product_name": "wsAP ac lite",
           "product_code": "RBwsAP-5Hac2nD",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/wsap_ac_lite",
+          "research_notes": "Compared the Inkscape render with the exact rear XL and manufacturer brochure. Verified the 112 × 126 mm rear projection, steel plate and its attachment slots, Fast Ethernet PoE input, green telephone pass-through and seven indicator windows. The two front LAN ports, front telephone pass-through and side USB are outside this projection.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1492_xl.webp",
+              "orientation": "Rear with mounting plate and side USB",
+              "resolution": "XL 979 × 1200",
+              "pixel_width": 979,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1490_xl.webp",
+              "orientation": "Front with service door open",
+              "resolution": "XL 1200 × 1200",
+              "pixel_width": 1200,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1491_xl.webp",
+              "orientation": "Front, removable mounting plate and wall box",
+              "resolution": "XL 1356 × 1200",
+              "pixel_width": 1356,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
+          "svg_path": "svg/indoor-wireless/RBwsAP-5Hac2nD_rear.svg",
+          "xml_path": "library/MikroTik-indoor-wireless.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "405049e0e382ec5824487bf36db36a2113bdf88dd21e147ca8b2b0831cf5a1d0",
+            "library_sha256": "c5141d080af6854f47c55be833d2992564e41d9eebdfe0b1f72671a9e2a6c1d1",
+            "svg_blob": "3147144e61910712df5f2d75c14c06105ee2f643",
+            "library_blob": "06405130906b6dc024abdb33b01ef64971626ecc"
+          },
+          "library_title": "wsAP ac lite (RBwsAP-5Hac2nD, rear)",
+          "checkpoint_commit": "98eac9b522b8f2a3d4201cdd23a9871f7a0e90a1",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 2,
+            "projection_dimensions_mm": [
+              112,
+              126
+            ],
+            "live_drawio_import": "PASS_LIVE_DRAWIO_GRAPH_IMPORT_SVG_CANVAS_RENDER_AND_ANCHOR_COUNTS",
+            "intent_commit": "7e0e3a9b1b664a99e88c4c7263aecdcd6d6c4b07"
+          }
         },
         {
           "id": "mt-0181",
@@ -942,19 +985,44 @@
           "product_name": "911 Lite5",
           "product_code": "RB911-5Hn",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB911-5Hn",
+          "research_notes": "Compared the Inkscape render with the official orthographic XL board photo. Verified the 105 × 105 mm PCB, single Fast Ethernet shield, single populated RF connector, radio shield, processor, main capacitors, mounting holes and shared 911L 5nD silkscreen. The illustrated 105 × 111 mm bounds include the Ethernet overhang estimated from the photo. The Ethernet connector mouth is edge-on. Fine traces and small passives are simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/921_xl.webp",
+              "orientation": "Orthographic component side",
+              "resolution": "XL 1129 × 1200",
+              "pixel_width": 1129,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
+          "svg_path": "svg/routerboard/RB911-5Hn.svg",
+          "xml_path": "library/MikroTik-routerboard.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "b012108d666d1fcd1b1a4237b3a8abc1d799801ef8eb878b0627ba7e9d3cb96e",
+            "library_sha256": "b5a0761daaa53bcd3410f65978ca73c112fb831378a1d0800da101c2536440ef",
+            "svg_blob": "f77bfcc2198a974baaa6822c09aff548cd3eedb8",
+            "library_blob": "7fa610bcfb1dbedcf17645f69395ed14e9f5652c"
+          },
+          "library_title": "911 Lite5 (RB911-5Hn)",
+          "checkpoint_commit": "98eac9b522b8f2a3d4201cdd23a9871f7a0e90a1",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 2,
+            "projection_dimensions_mm": [
+              105,
+              111
+            ],
+            "live_drawio_import": "PASS_LIVE_DRAWIO_GRAPH_IMPORT_SVG_CANVAS_RENDER_AND_ANCHOR_COUNTS",
+            "intent_commit": "7e0e3a9b1b664a99e88c4c7263aecdcd6d6c4b07"
+          }
         },
         {
           "id": "mt-0245",
@@ -8856,7 +8924,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "abf8e65bb2439316d1c843494ce67320e255dc21",
+    "last_verified_artwork_head": "98eac9b522b8f2a3d4201cdd23a9871f7a0e90a1",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -11942,7 +12010,7 @@
         "id": "2026-12-23-b11-rb911-wsap",
         "date": "2026-12-23",
         "batch": "11",
-        "status": "INTENT_PENDING_ARTWORK",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "abf8e65bb2439316d1c843494ce67320e255dc21",
         "expected_state_parent": "8e9ca82d9b660210ba840a91ba5f8a376fee1a0f",
@@ -12109,15 +12177,25 @@
           "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
           "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_AND_ANCHORS_PRIOR_ENTRIES_PRESERVED",
           "live_drawio_import": "PASS_LIVE_DRAWIO_GRAPH_IMPORT_SVG_CANVAS_RENDER_AND_ANCHOR_COUNTS"
+        },
+        "intent_commit": "7e0e3a9b1b664a99e88c4c7263aecdcd6d6c4b07",
+        "artwork_commit": "98eac9b522b8f2a3d4201cdd23a9871f7a0e90a1",
+        "verified_path_blobs": {
+          "svg/routerboard/RB911-5Hn.svg": "f77bfcc2198a974baaa6822c09aff548cd3eedb8",
+          "library/MikroTik-routerboard.xml": "7fa610bcfb1dbedcf17645f69395ed14e9f5652c",
+          "svg/indoor-wireless/RBwsAP-5Hac2nD_rear.svg": "3147144e61910712df5f2d75c14c06105ee2f643",
+          "library/MikroTik-indoor-wireless.xml": "06405130906b6dc024abdb33b01ef64971626ecc",
+          "README.md": "8bf389f9dbe11fa13371619d4b12e37f0a117d7d",
+          "CHANGELOG.md": "e1a3694d350bb8a70eefafa8fd3a88cb4ed65a72"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 92,
+      "unique_models": 94,
       "category_libraries": 9,
-      "source_svgs": 98,
-      "indoor_wireless_unique_models": 17,
-      "routerboard_unique_models": 15,
+      "source_svgs": 100,
+      "indoor_wireless_unique_models": 18,
+      "routerboard_unique_models": 16,
       "routers_unique_models": 23,
       "lte_5g_unique_models": 7,
       "wireless_systems_unique_models": 4,
@@ -12154,7 +12232,7 @@
       "batch_08_followup": "Two new models, two upstream matches, one verified kit alias, four roadmap-only deferrals and five reference blockers. Batch 08 remains unresolved. Advance to Batch 09 if no earlier blocker clears or roadmap status changes.",
       "batch_09_followup": "Eight cumulative verified new models. Four roadmap-only deferrals and one exact open-bay reference blocker (SXT HG5) remain. Advance to Batch 10 on the next invocation if no earlier work becomes actionable.",
       "batch_10_followup": "Three new stencils, two upstream matches, one verified kit alias, four roadmap-only deferrals and six reference blockers. Batch 10 remains in progress. Advance to Batch 11 if no earlier blocker clears or roadmap status changes.",
-      "batch_11_followup": "Two verified new stencils so far and exact ROSE upstream match. Remaining orthographic candidates are still in Batch 11."
+      "batch_11_followup": "December 23 checkpoints: four new stencils and one exact upstream match. Batch 11 remains in progress."
     }
   }
 }
