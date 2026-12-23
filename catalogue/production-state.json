@@ -12188,6 +12188,206 @@
           "README.md": "8bf389f9dbe11fa13371619d4b12e37f0a117d7d",
           "CHANGELOG.md": "e1a3694d350bb8a70eefafa8fd3a88cb4ed65a72"
         }
+      },
+      {
+        "id": "2026-12-23-b11-audience-sxt-5hnd",
+        "date": "2026-12-23",
+        "batch": "11",
+        "status": "INTENT_PENDING_ARTWORK",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "98eac9b522b8f2a3d4201cdd23a9871f7a0e90a1",
+        "expected_state_parent": "7876c723098589eaab341d82f6f4e60b89a914f8",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-indoor-wireless.xml",
+          "library/MikroTik-wireless-systems.xml",
+          "svg/indoor-wireless/RBD25G-5HPacQD2HPnD_rear.svg",
+          "svg/wireless-systems/RBSXT_panel.svg"
+        ],
+        "intended_path_blobs": {
+          "svg/indoor-wireless/RBD25G-5HPacQD2HPnD_rear.svg": "32d46232b302643420f013aacb1fdc98a81da5bf",
+          "library/MikroTik-indoor-wireless.xml": "9aff8fd223e51f2774e72a0a4453acdd31a40c2f",
+          "svg/wireless-systems/RBSXT_panel.svg": "369051145e44301f0a589dc1af41a007484b4dc4",
+          "library/MikroTik-wireless-systems.xml": "82a1a1931d340c5132962833b79250e2b62a75a1",
+          "README.md": "7691279a917fb5cdfb36bc2d15921f2c5a10c72f",
+          "CHANGELOG.md": "19676def2c5afdff3a8a089aec614a13a110708a"
+        },
+        "intended_path_sha256": {
+          "svg/indoor-wireless/RBD25G-5HPacQD2HPnD_rear.svg": "3e741ecad73f95e1a19c63390f8efb87929f4f2bf9aa4d45684d8bcaddb6447e",
+          "library/MikroTik-indoor-wireless.xml": "0aad4fe25a335b602f4a0d40708d43a3b755c1a4188fe4ad904438e3f25e7bc1",
+          "svg/wireless-systems/RBSXT_panel.svg": "d920d80184149cc4f10bbbe6714e3cadd6b6e5fbfb4ba4a0af3ef472c9711b69",
+          "library/MikroTik-wireless-systems.xml": "dc7b973d2fcd7ccc2b9eb17dcef374d17074bd2ca617f86283c4f445927b8c40",
+          "README.md": "ac81f85384c8f9d1744d8aaa8645378fc52b14e537d8ad84a0b18523d4094225",
+          "CHANGELOG.md": "ef2b8d7173583d62fb2e4b258b62c8b5657fd31ac50e0df79a736147ace3e45f"
+        },
+        "models": [
+          {
+            "id": "mt-0084",
+            "stem": "RBD25G-5HPacQD2HPnD_rear",
+            "title": "Audience (RBD25G-5HPacQD2HPnD, rear)",
+            "category": "indoor-wireless",
+            "size": [
+              100,
+              235
+            ],
+            "anchors": [
+              [
+                42.7,
+                223.2
+              ],
+              [
+                57.1,
+                223.2
+              ],
+              [
+                70.95,
+                223.5
+              ]
+            ],
+            "page": "https://mikrotik.com/product/audience",
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1854_xl.webp",
+                "orientation": "Closed front and vented side",
+                "resolution": "XL 625 × 1200",
+                "pixel_width": 625,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1856_xl.webp",
+                "orientation": "Closed front and side profile",
+                "resolution": "XL 623 × 1200",
+                "pixel_width": 623,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://www.androidauthority.com/wp-content/uploads/2021/06/Underside-of-Mikrotik-Audience-showing-ethernet-ports-and-power-connector.jpg",
+                "orientation": "Exact-SKU underside close-up with recessed sockets",
+                "resolution": "1920 × 1080",
+                "pixel_width": 1920,
+                "pixel_height": 1080,
+                "inspected": true,
+                "source_type": "secondary_review"
+              }
+            ],
+            "docs": [
+              "https://cdn.mikrotik.com/web-assets/product_files/Audience-DIM-v1_210716.pdf"
+            ],
+            "qa": "Compared the Inkscape render with the official XL enclosure photos, 100 × 235 mm rear mechanical elevation and a 1920 × 1080 connector-bay review photo bearing the exact non-LTE code. The manufacturer gallery lacks a clear connector-bay view. Verified two Gigabit jacks with contacts opposite the lower latches, DC input immediately to their right, recessed opening and vent margins. Reset, WPS and the compliance label sit on the underside, outside this rear projection.",
+            "change": "rear elevation of the non-LTE mesh access point with two Gigabit Ethernet jacks and recessed DC input.",
+            "svg_path": "svg/indoor-wireless/RBD25G-5HPacQD2HPnD_rear.svg",
+            "library_path": "library/MikroTik-indoor-wireless.xml",
+            "points": [
+              [
+                0.427,
+                0.949787,
+                0
+              ],
+              [
+                0.571,
+                0.949787,
+                0
+              ],
+              [
+                0.7095,
+                0.951064,
+                0
+              ]
+            ],
+            "dimensions_px": [
+              571.43,
+              1342.86
+            ],
+            "svg_sha256": "3e741ecad73f95e1a19c63390f8efb87929f4f2bf9aa4d45684d8bcaddb6447e",
+            "library_sha256": "0aad4fe25a335b602f4a0d40708d43a3b755c1a4188fe4ad904438e3f25e7bc1"
+          },
+          {
+            "id": "mt-0344",
+            "stem": "RBSXT_panel",
+            "title": "SXT 5HnD (RBSXT, inner panel)",
+            "category": "wireless-systems",
+            "size": [
+              140,
+              56
+            ],
+            "anchors": [
+              [
+                67.1,
+                28.05
+              ],
+              [
+                86.37,
+                27.425
+              ]
+            ],
+            "page": "https://mikrotik.com/product/RBSXT",
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1679_xl.webp",
+                "orientation": "Closed oblique housing",
+                "resolution": "XL 1255 × 1200",
+                "pixel_width": 1255,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1680_xl.webp",
+                "orientation": "Closed rear",
+                "resolution": "XL 1200 × 1200",
+                "pixel_width": 1200,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/product_files/SXTug_130502.pdf#page=7",
+                "orientation": "Open bay of the original 5HnD",
+                "resolution": "900 × 665 embedded photograph",
+                "inspected": true,
+                "source_type": "manufacturer_manual",
+                "pixel_width": 900,
+                "pixel_height": 665
+              }
+            ],
+            "docs": [
+              "https://cdn.mikrotik.com/web-assets/product_files/RBSXT-5HnD_130501.pdf"
+            ],
+            "qa": "Compared the Inkscape render with the official XL enclosure views and the original RouterBOARD SXT 5HnD manual’s page 7 photograph. Verified 140 × 56 mm overall side projection, white enclosure/service lips, one shielded Fast Ethernet jack with upper latch and straight lower contacts, adjacent vertical USB-A and exposed board. The sliding door is omitted and the small PCB passives are simplified.",
+            "change": "open bay of the original Fast Ethernet SXT, with one PoE Ethernet port and adjacent USB-A.",
+            "svg_path": "svg/wireless-systems/RBSXT_panel.svg",
+            "library_path": "library/MikroTik-wireless-systems.xml",
+            "points": [
+              [
+                0.479286,
+                0.500893,
+                0
+              ],
+              [
+                0.616929,
+                0.489732,
+                0
+              ]
+            ],
+            "dimensions_px": [
+              800,
+              320
+            ],
+            "svg_sha256": "d920d80184149cc4f10bbbe6714e3cadd6b6e5fbfb4ba4a0af3ef472c9711b69",
+            "library_sha256": "dc7b973d2fcd7ccc2b9eb17dcef374d17074bd2ca617f86283c4f445927b8c40"
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MODEL_PHOTOS_AND_MANUFACTURER_DOCUMENTS",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_AND_ANCHORS_PRIOR_ENTRIES_PRESERVED",
+          "live_drawio_import": "PASS_LIVE_DRAWIO_GRAPH_IMPORT_SVG_CANVAS_RENDER_AND_ANCHOR_COUNTS"
+        }
       }
     ],
     "production_inventory": {
