@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="141mm" height="36mm" viewBox="0 0 141 36">
+  <title>NetMetal ax connector bay</title>
+  <desc>Orthographic open lower bay, 141 mm overall shell width and 36 mm main housing thickness. Hinged flap is omitted. Antenna connectors and the LED bank are outside this projection. Artwork by Triston Line, CC BY-SA 4.0. Manufacturer reference: https://mikrotik.com/product/netmetal_ax</desc>
+  <path d="M3 4Q13 2 19 2H122Q128 2 138 4L140.8 6V27.5L138 31H127Q124 35.8 116 35.8H24Q16 35.8 12 31H3L.2 27.5V7Z" fill="#53564b" stroke="#272a24" stroke-width="0.4" stroke-linejoin="round"/>
+  <path d="M4 8H15Q18 5 24 5H118Q124 5 127 8H138V28H128Q124 33 117 33H24Q17 33 12 28H4Z" fill="#33352c" stroke="#23271f" stroke-width="0.55" stroke-linejoin="round"/>
+  <path d="M13 13Q14.2 8.5 21 8.5H120Q126 8.5 128.1 13V24Q127.5 29.9 120 29.9H22Q14.3 29.9 13 24Z" fill="#242623" stroke="#181b17" stroke-width="0.7" stroke-linejoin="round"/>
+  <path d="M15.2 13.2Q16 9.8 21.6 9.8H119Q124.8 9.8 126.1 13.4V23.9Q125.5 28.6 120 28.6H22Q16.7 28.6 15.2 23.8Z" fill="#aeb1ad" stroke="#626761" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M67 9.8h10v7h6v11.8H67Z" fill="#263c46" stroke="none" stroke-width="0.2" stroke-linejoin="round"/>
+  <circle cx="6.4" cy="6.7" r="2.1" fill="#4b4f44" stroke="#282c24" stroke-width="0.2"/>
+  <circle cx="134.4" cy="6.7" r="2.1" fill="#4b4f44" stroke="#282c24" stroke-width="0.2"/>
+  <rect x="4.1" y="14.6" width="5.3" height="11.7" rx="0.8" fill="#20231e" stroke="none" stroke-width="0.2"/>
+  <rect x="131.5" y="14.6" width="5.3" height="11.7" rx="0.8" fill="#20231e" stroke="none" stroke-width="0.2"/>
+  <rect x="18.7" y="15.15" width="9.0" height="9.0" rx="0.28" fill="#3f4644" stroke="#202520" stroke-width="0.2"/>
+  <circle cx="23.2" cy="19.6" r="3.52" fill="#424742" stroke="#282d2a" stroke-width="0.2"/><circle cx="23.2" cy="19.6" r="2.7808" fill="#1a1e1c" stroke="#7d847f" stroke-width="0.2"/><circle cx="23.2" cy="19.6" r="0.88" fill="#bdbdb0" stroke="#595c54" stroke-width="0.2"/><path d="M21.5808 18.0512q1.4080000000000001 -0.9504 2.8863999999999996 -0.1056" fill="none" stroke="#999b89" stroke-width="0.28" stroke-linejoin="round"/>
+  <circle cx="32.2" cy="23.9" r="1.22" fill="#232822" stroke="#596059" stroke-width="0.2"/>
+  <text x="32.2" y="21.85" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="1.16" font-weight="400" fill="#4e5554">RESET</text>
+  <text x="23.1" y="13.7" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="1.75" font-weight="400" fill="#4e5554">12–28 V DC</text>
+  <text x="43.3" y="13.55" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="1.8" font-weight="400" fill="#4e5554">SFP</text>
+  <rect x="35.6" y="15" width="15.4" height="13.35" rx="0.52" fill="#8b8e86" stroke="#292c26" stroke-width="0.4"/>
+  <rect x="36.55" y="16.1" width="13.5" height="11.05" rx="0.14" fill="#272a26" stroke="#c9cbc5" stroke-width="0.4"/>
+  <rect x="37.35" y="25.72" width="11.85" height="1.42" rx="0.12" fill="#aeb0a6" stroke="none" stroke-width="0.2"/>
+  <text x="58.55" y="12.75" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="1.8" font-weight="400" fill="#4e5554">ETH</text>
+  <g transform="translate(58.55 20.0) rotate(180)"><rect x="-7.25" y="-5.3" width="14.5" height="12" rx="0.16" fill="#d7d8d3" stroke="#646460" stroke-width="0.2"/><path d="M-6 -4.3H6V2.1H5.05V3.55H3.5V5.45H-3.5V3.55H-5.05V2.1H-6Z" fill="#181a19" stroke="#777872" stroke-width="0.2" stroke-linejoin="round"/><path d="M-5.75 -3.96H5.72L4.91 -2.78H-4.9Z" fill="#494b46" stroke="none" stroke-width="0.2" stroke-linejoin="round"/><rect x="-4.6" y="-2.75" width="9.2" height="3.18" rx="0" fill="#252521" stroke="none" stroke-width="0.2"/><rect x="-3.92" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-2.8" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-1.68" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-0.56" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="0.56" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="1.68" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="2.8" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="3.92" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><path d="M-5.8 1.7h1.1v1h1.8v1.7h5.8v-1.7h1.8v-1h1.1v.4h-.75v1.45H3.5v1.9h-7v-1.9h-1.55V2.1h-.75z" fill="#363832" stroke="none" stroke-width="0.2" stroke-linejoin="round"/></g>
+  <rect x="51.3" y="25.3" width="14.55" height="1.77" rx="0" fill="#77aebf" stroke="none" stroke-width="0.2"/>
+  <text x="58.55" y="26.62" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="1.16" font-weight="400" fill="#4e5554">PoE In 18–28 V</text>
+  <text x="79.1" y="13.1" text-anchor="start" font-family="Liberation Sans,Arial,sans-serif" font-size="2.65" font-weight="700" fill="#2d3434">NetMetal ax</text>
+  <rect x="90.3" y="27" width="12" height="1.6" rx="0.19" fill="#282c26" stroke="none" stroke-width="0.2"/>
+  <path d="M94.4 22.35h2.6l1.22 1.1v2.25h-3.82Z" fill="none" stroke="#4e5551" stroke-width="0.2" stroke-linejoin="round"/>
+  <text x="96.3" y="24.86" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="1.05" font-weight="400" fill="#4e5554">SIM</text>
+  <text x="117.1" y="26.4" text-anchor="middle" font-family="Liberation Sans,Arial,sans-serif" font-size="1.6" font-weight="400" fill="#4e5554">USB</text>
+  <rect x="113" y="12.7" width="8.2" height="12.1" rx="0.35" fill="#9ea29d" stroke="#232821" stroke-width="0.65"/>
+  <rect x="114" y="13.6" width="6.2" height="10.3" rx="0.2" fill="#282e29" stroke="#d2d4ca" stroke-width="0.24"/>
+  <rect x="115" y="14.1" width="1.85" height="8.9" rx="0.13" fill="#c5c3b6" stroke="none" stroke-width="0.2"/>
+  <rect x="37.6" y="15.7" width="1.55" height="3.1" rx="0.08" fill="#c0c4b9" stroke="#6f746c" stroke-width="0.2"/>
+  <rect x="40.8" y="15.7" width="1.55" height="3.1" rx="0.08" fill="#c0c4b9" stroke="#6f746c" stroke-width="0.2"/>
+  <rect x="44.0" y="15.7" width="1.55" height="3.1" rx="0.08" fill="#c0c4b9" stroke="#6f746c" stroke-width="0.2"/>
+  <rect x="47.2" y="15.7" width="1.55" height="3.1" rx="0.08" fill="#c0c4b9" stroke="#6f746c" stroke-width="0.2"/>
+  <rect x="115.15" y="15.3" width="1.1" height="0.33" rx="0" fill="#847d5b" stroke="none" stroke-width="0.2"/>
+  <rect x="115.15" y="17.3" width="1.1" height="0.33" rx="0" fill="#847d5b" stroke="none" stroke-width="0.2"/>
+  <rect x="115.15" y="19.3" width="1.1" height="0.33" rx="0" fill="#847d5b" stroke="none" stroke-width="0.2"/>
+  <rect x="115.15" y="21.3" width="1.1" height="0.33" rx="0" fill="#847d5b" stroke="none" stroke-width="0.2"/>
+</svg>
