@@ -11614,6 +11614,242 @@
           "README.md": "5ec88dfac92a51d67223d0f028b026183c8f98b9",
           "CHANGELOG.md": "3a2d3b2e77272fab27cc95b7290357561772f238"
         }
+      },
+      {
+        "id": "2026-12-23-b11-rb750up-netmetal-ax",
+        "date": "2026-12-23",
+        "batch": "11",
+        "status": "INTENT_PENDING_ARTWORK",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
+        "expected_state_parent": "5adf5e3497a705c16deb8bf2a6fc5302265317c9",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-routers.xml",
+          "library/MikroTik-wireless-systems.xml",
+          "svg/routers/RB750UP.svg",
+          "svg/wireless-systems/L23UGSR-5HaxD2HaxD-NM_panel.svg"
+        ],
+        "intended_path_blobs": {
+          "svg/routers/RB750UP.svg": "510a41463f67923eac39f4c5ae04aa1ee5cc4619",
+          "library/MikroTik-routers.xml": "fad7731fce0c0e4847b7a85b3865804931517234",
+          "svg/wireless-systems/L23UGSR-5HaxD2HaxD-NM_panel.svg": "5de836434809fd40de7a25a57ff8c36f80200f02",
+          "library/MikroTik-wireless-systems.xml": "0d17eb6781f06d83a18bf217c65e495c2503574c",
+          "README.md": "bc6d6cb6fb32418aa2bc334c62a642458f69bb1a",
+          "CHANGELOG.md": "007d5badcd11d43b21b0abee9b340d06a0fdea02"
+        },
+        "intended_path_sha256": {
+          "svg/routers/RB750UP.svg": "59e1c1b0a5cdb384c9b7bad056af473180eca8fec8ba6dce5e3b738c2b030137",
+          "library/MikroTik-routers.xml": "c3106b09c0a6e0df1f1579e7ed294566bd05af5e95913c1c68fd23de4816d2e0",
+          "svg/wireless-systems/L23UGSR-5HaxD2HaxD-NM_panel.svg": "208a6b0c1888e058f7bd00ed364b5806dbc2c511e771595211a347ead263623e",
+          "library/MikroTik-wireless-systems.xml": "0369fead4238543b4c25c0f87a7031d3d56f54ac75e587059a7572dce9692b7c",
+          "README.md": "f0833dab447048a11cdc3a7fc2656704e5e09f9067bfa3bbc7dc9aff0416d96d",
+          "CHANGELOG.md": "1fdfa4bf73af98fa40aa5b5db9b504cb3bea380cdf231c3d1bebee41924cff1f"
+        },
+        "models": [
+          {
+            "id": "mt-0082",
+            "stem": "RB750UP",
+            "title": "RB750UP",
+            "category": "routers",
+            "size": [
+              113,
+              28
+            ],
+            "anchors": [
+              [
+                9.25,
+                14.62
+              ],
+              [
+                42.25,
+                14.4
+              ],
+              [
+                56.65,
+                14.4
+              ],
+              [
+                71,
+                14.4
+              ],
+              [
+                85.4,
+                14.4
+              ],
+              [
+                99.75,
+                14.4
+              ]
+            ],
+            "page": "https://mikrotik.com/product/RB750UP",
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/672_xl.webp",
+                "orientation": "Elevated port-side and USB-side view",
+                "resolution": "XL 1358 × 1200",
+                "pixel_width": 1358,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "docs": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb750up_130511.pdf"
+            ],
+            "qa": "Compared the Inkscape render with the exact XL photo and its perspective-corrected port face. Verified DC input, reset and status windows, five numbered shielded RJ45 jacks with straight contacts opposite the lower latch, and the blue and yellow PoE legends. Side-facing USB and lid vents and LEDs are outside this 113 × 28 mm elevation.",
+            "change": "orthographic port side with five shielded Fast Ethernet ports, DC input, reset and the original blue and yellow PoE legend.",
+            "svg_path": "svg/routers/RB750UP.svg",
+            "library_path": "library/MikroTik-routers.xml",
+            "points": [
+              [
+                0.081858,
+                0.522143,
+                0
+              ],
+              [
+                0.373894,
+                0.514286,
+                0
+              ],
+              [
+                0.501327,
+                0.514286,
+                0
+              ],
+              [
+                0.628319,
+                0.514286,
+                0
+              ],
+              [
+                0.755752,
+                0.514286,
+                0
+              ],
+              [
+                0.882743,
+                0.514286,
+                0
+              ]
+            ],
+            "dimensions_px": [
+              645.71,
+              160
+            ],
+            "svg_sha256": "59e1c1b0a5cdb384c9b7bad056af473180eca8fec8ba6dce5e3b738c2b030137",
+            "library_sha256": "c3106b09c0a6e0df1f1579e7ed294566bd05af5e95913c1c68fd23de4816d2e0"
+          },
+          {
+            "id": "mt-0332",
+            "stem": "L23UGSR-5HaxD2HaxD-NM_panel",
+            "title": "NetMetal ax (L23UGSR-5HaxD2HaxD-NM, inner panel)",
+            "category": "wireless-systems",
+            "size": [
+              141,
+              36
+            ],
+            "anchors": [
+              [
+                23.2,
+                19.6
+              ],
+              [
+                43.3,
+                21.68
+              ],
+              [
+                58.55,
+                20
+              ],
+              [
+                96.3,
+                27.8
+              ],
+              [
+                117.1,
+                18.75
+              ]
+            ],
+            "page": "https://mikrotik.com/product/netmetal_ax",
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/2349_xl.webp",
+                "orientation": "Open lower connector bay",
+                "resolution": "XL 1258 × 1200",
+                "pixel_width": 1258,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/2348_xl.webp",
+                "orientation": "Closed enclosure and status lights",
+                "resolution": "XL 745 × 1200",
+                "pixel_width": 745,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/2350_xl.webp",
+                "orientation": "Antenna end",
+                "resolution": "XL 1371 × 1200",
+                "pixel_width": 1371,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "docs": [
+              "https://cdn.mikrotik.com/web-assets/product_files/NM-dimensions-v2_250522.pdf"
+            ],
+            "qa": "Compared the Inkscape render with the exact open-bay XL photo and its corrected port face. Verified DC input, reset, SFP cage, shielded Gigabit PoE RJ45 with straight contacts opposite the upper latch, SIM and vertical USB. The 141 × 36 mm projection takes the full width and main housing thickness from the family mechanical drawing. The hinged flap, external mount, enclosure LED strip and antenna connectors are outside this projection.",
+            "change": "open lower connector bay with DC input, SFP, Gigabit PoE Ethernet, SIM, USB and reset.",
+            "svg_path": "svg/wireless-systems/L23UGSR-5HaxD2HaxD-NM_panel.svg",
+            "library_path": "library/MikroTik-wireless-systems.xml",
+            "points": [
+              [
+                0.164539,
+                0.544444,
+                0
+              ],
+              [
+                0.307092,
+                0.602222,
+                0
+              ],
+              [
+                0.415248,
+                0.555556,
+                0
+              ],
+              [
+                0.682979,
+                0.772222,
+                0
+              ],
+              [
+                0.830496,
+                0.520833,
+                0
+              ]
+            ],
+            "dimensions_px": [
+              805.71,
+              205.71
+            ],
+            "svg_sha256": "208a6b0c1888e058f7bd00ed364b5806dbc2c511e771595211a347ead263623e",
+            "library_sha256": "0369fead4238543b4c25c0f87a7031d3d56f54ac75e587059a7572dce9692b7c"
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_AND_ANCHORS_PRIOR_ENTRIES_PRESERVED",
+          "live_drawio_import": "PENDING_LOCAL_BROWSER_RECOVERY"
+        }
       }
     ],
     "production_inventory": {
