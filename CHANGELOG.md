@@ -14,6 +14,8 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **Audience (RBD25G-5HPacQD2HPnD, rear):** rear elevation of the non-LTE mesh access point with two Gigabit Ethernet jacks and recessed DC input.
+- **SXT 5HnD (RBSXT):** open bay of the original Fast Ethernet SXT, with one PoE Ethernet port and adjacent USB-A.
 - **911 Lite5 (RB911-5Hn):** component-side RouterBOARD view with single Fast Ethernet and RF connectors, the RF shield and mounting holes.
 - **wsAP ac lite (RBwsAP-5Hac2nD, rear):** rear wall-plate view with Fast Ethernet PoE input, telephone pass-through and seven status indicators.
 - **RB750UP:** orthographic port side with five shielded Fast Ethernet ports, DC input, reset and the original blue and yellow PoE legend.

@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="140mm" height="56mm" viewBox="0 0 140 56">
+  <title>SXT 5HnD (RBSXT, inner panel)</title>
+  <desc>140 × 56 mm connector-side silhouette of the original Fast Ethernet model. Raised sliding door is omitted to expose the bay. Artwork by Triston Line, CC BY-SA 4.0. Manufacturer reference: https://mikrotik.com/product/RBSXT</desc>
+  <path d="M3 11Q4.3 6.4 12 4.6Q28 .3 47 .3H93Q112 .3 128 4.6Q135.7 6.4 137 11L139.1 32Q138 50.0 133 55.7H7Q2 50.0 .9 32Z" fill="#e6e4d9" stroke="#b2b0a5" stroke-width="0.58" stroke-linejoin="round"/>
+  <path d="M5.2 12Q22 7.4 46.5 7.0H93.5Q118 7.4 134.8 12L136.0 18H4.0Z" fill="#f4f2e9" stroke="#cfcbc0" stroke-width="0.35" stroke-linejoin="round"/>
+  <path d="M21.7 17.7H112.9V29.5H121.3Q125.2 29.5 125.2 33.65Q125.2 37.5 120.1 39H105.3L104.3 40.7H38.1L35.4 40H19.2Q11 40 11 34.35Q11 29.65 17.35 29.65H21.7Z" fill="#bdbaab" stroke="#a8a695" stroke-width="0.45" stroke-linejoin="round"/>
+  <path d="M24.8 20.35H108.75V33.8L112 36.4H105L102.9 38.15H39.3L35.8 37.6H22.0L25.9 35.55Z" fill="#292d28" stroke="#787970" stroke-width="0.42" stroke-linejoin="round"/>
+  <path d="M20.5 32.25H111.9L107.4 37.2H99.6L95.1 39.35H39.8L37.6 37.9H21.65Z" fill="#43744f" stroke="#294b36" stroke-width="0.31" stroke-linejoin="round"/>
+  <path d="M22 17.7H32.2V29.8L27.8 34.4H24.8V30.65H22ZM104.3 17.7H113.3V30.0H109.8V34.6H106L102.8 28Z" fill="#e2dfd3" stroke="#adab9f" stroke-width="0.38" stroke-linejoin="round"/>
+  <rect x="47.0" y="31.8" width="17.4" height="6.0" rx="0.25" fill="#353b36" stroke="#778178" stroke-width="0.37"/>
+  <rect x="57.9" y="20.9" width="18.4" height="15.2" rx="0.24" fill="#aaab9f" stroke="#505650" stroke-width="0.45"/>
+  <g transform="translate(67.1 28.05) scale(1.2 1.12)"><g transform="translate(0 0) rotate(180)"><rect x="-6.85" y="-5.3" width="13.7" height="12" rx="0.16" fill="#d7d8d3" stroke="#646460" stroke-width="0.2"/><path d="M-6 -4.3H6V2.1H5.05V3.55H3.5V5.45H-3.5V3.55H-5.05V2.1H-6Z" fill="#181a19" stroke="#777872" stroke-width="0.2" stroke-linejoin="round"/><path d="M-5.75 -3.96H5.72L4.91 -2.78H-4.9Z" fill="#494b46" stroke="none" stroke-width="0.2" stroke-linejoin="round"/><rect x="-4.6" y="-2.75" width="9.2" height="3.18" rx="0" fill="#252521" stroke="none" stroke-width="0.2"/><rect x="-3.92" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-2.8" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-1.68" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="-0.56" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="0.56" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="1.68" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="2.8" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><rect x="3.92" y="-2.65" width="0.34" height="2.62" rx="0.1" fill="#98845d" stroke="none" stroke-width="0.2"/><path d="M-5.8 1.7h1.1v1h1.8v1.7h5.8v-1.7h1.8v-1h1.1v.4h-.75v1.45H3.5v1.9h-7v-1.9h-1.55V2.1h-.75z" fill="#363832" stroke="none" stroke-width="0.2" stroke-linejoin="round"/></g></g>
+  <rect x="81.8" y="19.9" width="9.15" height="15.05" rx="0.44" fill="#8f9487" stroke="#4e594e" stroke-width="0.43"/>
+  <rect x="83.0" y="21.2" width="6.7" height="12.4" rx="0.22" fill="#222622" stroke="#c0c2b4" stroke-width="0.38"/>
+  <rect x="87.0" y="21.9" width="1.85" height="10.7" rx="0.11" fill="#c3c0ac" stroke="none" stroke-width="0.2"/>
+  <path d="M35.5 33V29.4q0-3.2 2.9-3.2q2.85 0 2.85 3.2V33" fill="none" stroke="#a3aa97" stroke-width="0.56" stroke-linejoin="round"/>
+  <rect x="127.5" y="20.15" width="2.4" height="2.45" rx="0.11" fill="#555952" stroke="#b7b7a9" stroke-width="0.2"/>
+  <rect x="127.5" y="23.4" width="2.4" height="2.45" rx="0.11" fill="#555952" stroke="#b7b7a9" stroke-width="0.2"/>
+  <rect x="131.0" y="20.15" width="2.55" height="5.5" rx="0.11" fill="#555952" stroke="#b7b7a9" stroke-width="0.2"/>
+  <path d="M5.0 45.5Q18.8 47.3 29.4 47.4H110.6Q121.2 47.3 135.0 45.5" fill="none" stroke="#d3d0c4" stroke-width="0.37" stroke-linejoin="round"/>
+  <path d="M28.9 40.0L25.8 54.7M110.5 40l3.3 14.7" fill="none" stroke="#d4d1c6" stroke-width="0.36" stroke-linejoin="round"/>
+  <rect x="87.2" y="23.1" width="1.16" height="0.37" rx="0.09" fill="#8f815b" stroke="none" stroke-width="0.2"/>
+  <rect x="87.2" y="25.1" width="1.16" height="0.37" rx="0.09" fill="#8f815b" stroke="none" stroke-width="0.2"/>
+  <rect x="87.2" y="27.1" width="1.16" height="0.37" rx="0.09" fill="#8f815b" stroke="none" stroke-width="0.2"/>
+  <rect x="87.2" y="29.1" width="1.16" height="0.37" rx="0.09" fill="#8f815b" stroke="none" stroke-width="0.2"/>
+  <rect x="28" y="35" width="1.37" height="0.92" rx="0.13" fill="#b6ab88" stroke="#7c856b" stroke-width="0.12"/>
+  <rect x="28.39" y="35.16" width="0.61" height="0.6" rx="0.06" fill="#736844" stroke="none" stroke-width="0.2"/>
+  <rect x="31" y="35" width="1.37" height="0.92" rx="0.13" fill="#b6ab88" stroke="#7c856b" stroke-width="0.12"/>
+  <rect x="31.39" y="35.16" width="0.61" height="0.6" rx="0.06" fill="#736844" stroke="none" stroke-width="0.2"/>
+  <rect x="42" y="34" width="1.37" height="0.92" rx="0.13" fill="#b6ab88" stroke="#7c856b" stroke-width="0.12"/>
+  <rect x="42.39" y="34.16" width="0.61" height="0.6" rx="0.06" fill="#736844" stroke="none" stroke-width="0.2"/>
+  <rect x="44" y="34" width="1.37" height="0.92" rx="0.13" fill="#b6ab88" stroke="#7c856b" stroke-width="0.12"/>
+  <rect x="44.39" y="34.16" width="0.61" height="0.6" rx="0.06" fill="#736844" stroke="none" stroke-width="0.2"/>
+  <rect x="46" y="34" width="1.37" height="0.92" rx="0.13" fill="#b6ab88" stroke="#7c856b" stroke-width="0.12"/>
+  <rect x="46.39" y="34.16" width="0.61" height="0.6" rx="0.06" fill="#736844" stroke="none" stroke-width="0.2"/>
+  <rect x="97" y="34" width="1.37" height="0.92" rx="0.13" fill="#b6ab88" stroke="#7c856b" stroke-width="0.12"/>
+  <rect x="97.39" y="34.16" width="0.61" height="0.6" rx="0.06" fill="#736844" stroke="none" stroke-width="0.2"/>
+  <rect x="101.2" y="33.5" width="1.37" height="0.92" rx="0.13" fill="#b6ab88" stroke="#7c856b" stroke-width="0.12"/>
+  <rect x="101.59" y="33.66" width="0.61" height="0.6" rx="0.06" fill="#736844" stroke="none" stroke-width="0.2"/>
+  <rect x="104" y="35" width="1.37" height="0.92" rx="0.13" fill="#b6ab88" stroke="#7c856b" stroke-width="0.12"/>
+  <rect x="104.39" y="35.16" width="0.61" height="0.6" rx="0.06" fill="#736844" stroke="none" stroke-width="0.2"/>
+</svg>
