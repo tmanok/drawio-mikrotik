@@ -730,7 +730,7 @@
     },
     "11": {
       "batch_id": "11",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0001",
@@ -813,28 +813,53 @@
           "product_name": "RB750UP",
           "product_code": "RB750UP",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB750UP",
+          "research_notes": "Compared the Inkscape render with the exact XL photo and its perspective-corrected port face. Verified DC input, reset and status windows, five numbered shielded RJ45 jacks with straight contacts opposite the lower latch, and the blue and yellow PoE legends. Side-facing USB and lid vents and LEDs are outside this 113 × 28 mm elevation.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/672_xl.webp",
+              "orientation": "Elevated port-side and USB-side view",
+              "resolution": "XL 1358 × 1200",
+              "pixel_width": 1358,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MANUFACTURER_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
+          "svg_path": "svg/routers/RB750UP.svg",
+          "xml_path": "library/MikroTik-routers.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "59e1c1b0a5cdb384c9b7bad056af473180eca8fec8ba6dce5e3b738c2b030137",
+            "library_sha256": "c3106b09c0a6e0df1f1579e7ed294566bd05af5e95913c1c68fd23de4816d2e0",
+            "svg_blob": "510a41463f67923eac39f4c5ae04aa1ee5cc4619",
+            "library_blob": "fad7731fce0c0e4847b7a85b3865804931517234"
+          },
+          "library_title": "RB750UP",
+          "checkpoint_commit": "abf8e65bb2439316d1c843494ce67320e255dc21",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 6,
+            "projection_dimensions_mm": [
+              113,
+              28
+            ],
+            "live_drawio_import": "UNAVAILABLE_LOCAL_CHROMIUM_WRAPPER_HAS_NO_BROWSER_BINARY",
+            "intent_commit": "10ff27acd0b643d2350bb2fb5b294b4a9e6fc37d"
+          }
         },
         {
           "id": "mt-0083",
           "product_name": "ROSE Data server (RDS)",
           "product_code": "RDS2216-2XG-4S+4XS-2XQ",
           "initial_csv_status": "queued",
-          "status": "PENDING",
+          "status": "EXCLUDED_VERIFIED",
           "product_page": "https://mikrotik.com/product/rds2216",
-          "research_notes": null,
+          "research_notes": "MikroTik product code exactly matches both upstream Router category drawings. Upstream dev has front and rear views in the released-scale XML format.",
           "reference_images": [],
           "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
           "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
@@ -844,7 +869,16 @@
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RDS2216-2XG-4S+4XS-2XQ",
+          "production": {
+            "status": "UPSTREAM_COVERED",
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "canonical_svg_urls": [
+              "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/routers/RDS2216-2XG-4S%2B4XS-2XQ_front.svg",
+              "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/svg/routers/RDS2216-2XG-4S%2B4XS-2XQ_rear.svg"
+            ],
+            "canonical_library_url": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/library/MikroTik-routers.xml"
+          }
         },
         {
           "id": "mt-0084",
@@ -1003,19 +1037,62 @@
           "product_name": "NetMetal ax",
           "product_code": "L23UGSR-5HaxD2HaxD-NM",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/netmetal_ax",
+          "research_notes": "Compared the Inkscape render with the exact open-bay XL photo and its corrected port face. Verified DC input, reset, SFP cage, shielded Gigabit PoE RJ45 with straight contacts opposite the upper latch, SIM and vertical USB. The 141 × 36 mm projection takes the full width and main housing thickness from the family mechanical drawing. The hinged flap, external mount, enclosure LED strip and antenna connectors are outside this projection.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2349_xl.webp",
+              "orientation": "Open lower connector bay",
+              "resolution": "XL 1258 × 1200",
+              "pixel_width": 1258,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2348_xl.webp",
+              "orientation": "Closed enclosure and status lights",
+              "resolution": "XL 745 × 1200",
+              "pixel_width": 745,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/2350_xl.webp",
+              "orientation": "Antenna end",
+              "resolution": "XL 1371 × 1200",
+              "pixel_width": 1371,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MANUFACTURER_XL",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
+          "svg_path": "svg/wireless-systems/L23UGSR-5HaxD2HaxD-NM_panel.svg",
+          "xml_path": "library/MikroTik-wireless-systems.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "208a6b0c1888e058f7bd00ed364b5806dbc2c511e771595211a347ead263623e",
+            "library_sha256": "0369fead4238543b4c25c0f87a7031d3d56f54ac75e587059a7572dce9692b7c",
+            "svg_blob": "5de836434809fd40de7a25a57ff8c36f80200f02",
+            "library_blob": "0d17eb6781f06d83a18bf217c65e495c2503574c"
+          },
+          "library_title": "NetMetal ax (L23UGSR-5HaxD2HaxD-NM, inner panel)",
+          "checkpoint_commit": "abf8e65bb2439316d1c843494ce67320e255dc21",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 5,
+            "projection_dimensions_mm": [
+              141,
+              36
+            ],
+            "live_drawio_import": "UNAVAILABLE_LOCAL_CHROMIUM_WRAPPER_HAS_NO_BROWSER_BINARY",
+            "intent_commit": "10ff27acd0b643d2350bb2fb5b294b4a9e6fc37d"
+          }
         },
         {
           "id": "mt-0344",
@@ -8779,7 +8856,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
+    "last_verified_artwork_head": "abf8e65bb2439316d1c843494ce67320e255dc21",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -11619,7 +11696,7 @@
         "id": "2026-12-23-b11-rb750up-netmetal-ax",
         "date": "2026-12-23",
         "batch": "11",
-        "status": "INTENT_PENDING_ARTWORK",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
         "expected_state_parent": "5adf5e3497a705c16deb8bf2a6fc5302265317c9",
@@ -11848,24 +11925,34 @@
         "verification": {
           "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_XL_PHOTOS",
           "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_AND_ANCHORS_PRIOR_ENTRIES_PRESERVED",
-          "live_drawio_import": "PENDING_LOCAL_BROWSER_RECOVERY"
+          "live_drawio_import": "UNAVAILABLE_LOCAL_CHROMIUM_WRAPPER_HAS_NO_BROWSER_BINARY"
+        },
+        "intent_commit": "10ff27acd0b643d2350bb2fb5b294b4a9e6fc37d",
+        "artwork_commit": "abf8e65bb2439316d1c843494ce67320e255dc21",
+        "verified_path_blobs": {
+          "svg/routers/RB750UP.svg": "510a41463f67923eac39f4c5ae04aa1ee5cc4619",
+          "library/MikroTik-routers.xml": "fad7731fce0c0e4847b7a85b3865804931517234",
+          "svg/wireless-systems/L23UGSR-5HaxD2HaxD-NM_panel.svg": "5de836434809fd40de7a25a57ff8c36f80200f02",
+          "library/MikroTik-wireless-systems.xml": "0d17eb6781f06d83a18bf217c65e495c2503574c",
+          "README.md": "bc6d6cb6fb32418aa2bc334c62a642458f69bb1a",
+          "CHANGELOG.md": "007d5badcd11d43b21b0abee9b340d06a0fdea02"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 90,
+      "unique_models": 92,
       "category_libraries": 9,
-      "source_svgs": 96,
+      "source_svgs": 98,
       "indoor_wireless_unique_models": 17,
       "routerboard_unique_models": 15,
-      "routers_unique_models": 22,
+      "routers_unique_models": 23,
       "lte_5g_unique_models": 7,
-      "wireless_systems_unique_models": 3,
+      "wireless_systems_unique_models": 4,
       "switches_unique_models": 6,
       "60ghz_unique_models": 2
     },
     "batch_selection": {
-      "batch": "10",
+      "batch": "11",
       "earlier_legacy_batches": [
         "01",
         "02"
@@ -11893,7 +11980,8 @@
       "batch_07_followup": "Five cumulative verified new models. LHG R and LDF 2 remain reference-blocked, and five models are deferred against the upstream roadmap. Batch 07 remains IN_PROGRESS. Advance to Batch 08 if the earlier blockers and deferrals still apply.",
       "batch_08_followup": "Two new models, two upstream matches, one verified kit alias, four roadmap-only deferrals and five reference blockers. Batch 08 remains unresolved. Advance to Batch 09 if no earlier blocker clears or roadmap status changes.",
       "batch_09_followup": "Eight cumulative verified new models. Four roadmap-only deferrals and one exact open-bay reference blocker (SXT HG5) remain. Advance to Batch 10 on the next invocation if no earlier work becomes actionable.",
-      "batch_10_followup": "Three new stencils, two upstream matches, one verified kit alias, four roadmap-only deferrals and six reference blockers. Batch 10 remains in progress. Advance to Batch 11 if no earlier blocker clears or roadmap status changes."
+      "batch_10_followup": "Three new stencils, two upstream matches, one verified kit alias, four roadmap-only deferrals and six reference blockers. Batch 10 remains in progress. Advance to Batch 11 if no earlier blocker clears or roadmap status changes.",
+      "batch_11_followup": "Two verified new stencils so far and exact ROSE upstream match. Remaining orthographic candidates are still in Batch 11."
     }
   }
 }

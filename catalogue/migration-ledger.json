@@ -445,20 +445,20 @@
     }
   ],
   "last_production_reconciliation": {
-    "date": "2026-12-22",
-    "batch": "10",
+    "date": "2026-12-23",
+    "batch": "11",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "613c71fc8439a0e5cac9a103fc498d25dd89abb0",
+    "production_commit": "abf8e65bb2439316d1c843494ce67320e255dc21",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/60ghz/RBwAPG-60ad_panel.svg"
+      "svg/routers/RB750UP.svg",
+      "svg/wireless-systems/L23UGSR-5HaxD2HaxD-NM_panel.svg"
     ],
     "upstream_covered_in_selected_batch": [
-      "mt-0044",
-      "mt-0052"
+      "mt-0083"
     ],
-    "history_note": "Third exact-model new stencil in Batch 10. Standalone RBwAPG-60ad is distinct from the unresolved RBwAPG-60ad-SA. All 52 historical asset records preserved."
+    "history_note": "The two exact production SKUs have no corresponding asset in the archive. NetMetal 5 and the bare L23UGSR board are separate models. All 52 archived asset records preserved."
   },
   "production_reconciliation_history": [
     {
@@ -659,6 +659,22 @@
         "mt-0052"
       ],
       "history_note": "Third exact-model new stencil in Batch 10. Standalone RBwAPG-60ad is distinct from the unresolved RBwAPG-60ad-SA. All 52 historical asset records preserved."
+    },
+    {
+      "date": "2026-12-23",
+      "batch": "11",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "abf8e65bb2439316d1c843494ce67320e255dc21",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/routers/RB750UP.svg",
+        "svg/wireless-systems/L23UGSR-5HaxD2HaxD-NM_panel.svg"
+      ],
+      "upstream_covered_in_selected_batch": [
+        "mt-0083"
+      ],
+      "history_note": "The two exact production SKUs have no corresponding asset in the archive. NetMetal 5 and the bare L23UGSR board are separate models. All 52 archived asset records preserved."
     }
   ]
 }

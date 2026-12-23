@@ -5,7 +5,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | Batch | Assigned | Committed | State |
 |---|---:|---:|---|
 | 10 | 16 | 3 | IN_PROGRESS |
-| 11 | 17 | 0 | PENDING |
+| 11 | 17 | 2 | IN_PROGRESS |
 | 12 | 14 | 0 | PENDING |
 | 13 | 15 | 0 | PENDING |
 | 14 | 12 | 0 | PENDING |
@@ -51,6 +51,8 @@ December 22 checkpoints: three new stencils, two exact upstream matches, one ver
 | mt-0339 | QRT 5 ac | RB911G-5HPacD-QRT |
 
 ## Batch 11
+
+December 23 checkpoint: two new stencils and one exact upstream match. Batch 11 remains in progress.
 
 | ID | Product | Code |
 |---|---|---|
