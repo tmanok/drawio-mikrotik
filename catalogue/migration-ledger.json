@@ -448,17 +448,17 @@
     "date": "2026-12-23",
     "batch": "11",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "98eac9b522b8f2a3d4201cdd23a9871f7a0e90a1",
+    "production_commit": "fd0d26b6024c13227c535f5757a9706fa5c87486",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routerboard/RB911-5Hn.svg",
-      "svg/indoor-wireless/RBwsAP-5Hac2nD_rear.svg"
+      "svg/indoor-wireless/RBD25G-5HPacQD2HPnD_rear.svg",
+      "svg/wireless-systems/RBSXT_panel.svg"
     ],
     "upstream_covered_in_selected_batch": [
       "mt-0083"
     ],
-    "history_note": "The exact international wsAP ac lite and 911 Lite5 are new artwork. The historical RB911-5HnD is a distinct code and has not been migrated. All 52 archived asset records were preserved."
+    "history_note": "Audience (non-LTE) and original Fast Ethernet RBSXT are new exact-model artwork. Archive SXT candidates use different service codes. The earlier archived RBSXTR is tracked separately from the SXTR&FG621-EA kit pending board and populated connector verification. All 52 archived assets preserved."
   },
   "production_reconciliation_history": [
     {
@@ -691,6 +691,22 @@
         "mt-0083"
       ],
       "history_note": "The exact international wsAP ac lite and 911 Lite5 are new artwork. The historical RB911-5HnD is a distinct code and has not been migrated. All 52 archived asset records were preserved."
+    },
+    {
+      "date": "2026-12-23",
+      "batch": "11",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "fd0d26b6024c13227c535f5757a9706fa5c87486",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/indoor-wireless/RBD25G-5HPacQD2HPnD_rear.svg",
+        "svg/wireless-systems/RBSXT_panel.svg"
+      ],
+      "upstream_covered_in_selected_batch": [
+        "mt-0083"
+      ],
+      "history_note": "Audience (non-LTE) and original Fast Ethernet RBSXT are new exact-model artwork. Archive SXT candidates use different service codes. The earlier archived RBSXTR is tracked separately from the SXTR&FG621-EA kit pending board and populated connector verification. All 52 archived assets preserved."
     }
   ]
 }

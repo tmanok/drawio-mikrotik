@@ -5,7 +5,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | Batch | Assigned | Committed | State |
 |---|---:|---:|---|
 | 10 | 16 | 3 | IN_PROGRESS |
-| 11 | 17 | 4 | IN_PROGRESS |
+| 11 | 17 | 6 | IN_PROGRESS |
 | 12 | 14 | 0 | PENDING |
 | 13 | 15 | 0 | PENDING |
 | 14 | 12 | 0 | PENDING |
@@ -52,7 +52,7 @@ December 22 checkpoints: three new stencils, two exact upstream matches, one ver
 
 ## Batch 11
 
-December 23 checkpoints: four new stencils and one exact upstream match. Batch 11 remains in progress.
+December 23 checkpoints: six new stencils, one exact upstream match, four roadmap-only deferrals and six reference blockers. Batch 11 remains in progress. Batch 12 is next if earlier blockers and deferrals remain.
 
 | ID | Product | Code |
 |---|---|---|
