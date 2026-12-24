@@ -12705,6 +12705,278 @@
           "README.md": "7691279a917fb5cdfb36bc2d15921f2c5a10c72f",
           "CHANGELOG.md": "19676def2c5afdff3a8a089aec614a13a110708a"
         }
+      },
+      {
+        "id": "2026-12-24-b12-rb711-wap4g-netmetal5shp",
+        "date": "2026-12-24",
+        "batch": "12",
+        "status": "INTENT_RECORDED",
+        "kind": "NEW_ARTWORK",
+        "expected_artwork_parent": "fd0d26b6024c13227c535f5757a9706fa5c87486",
+        "expected_state_parent": "3aa667eb6f651ce5009087936d5024e1fd0c8818",
+        "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+        "target_paths": [
+          "CHANGELOG.md",
+          "README.md",
+          "library/MikroTik-lte-5g.xml",
+          "library/MikroTik-routerboard.xml",
+          "library/MikroTik-wireless-systems.xml",
+          "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg",
+          "svg/routerboard/RB711-5Hn-M.svg",
+          "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg"
+        ],
+        "intended_path_blobs": {
+          "CHANGELOG.md": "65d8d5b9deeb5086f706fae67860437fa785eec8",
+          "README.md": "ed4d178953a058aa008d10168a9d538ece0c9760",
+          "library/MikroTik-lte-5g.xml": "1cd6a75cf96a55b5cc4bb72a363552b73c0d334f",
+          "library/MikroTik-routerboard.xml": "2b350b89ca58842a266acdccd606ee8c9d3e8cc2",
+          "library/MikroTik-wireless-systems.xml": "f95bd984b4ad4c9d2d481191835f5c67eeed34a4",
+          "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg": "d99fbcbc1c9daea5a81d89c87a8104141f645cbf",
+          "svg/routerboard/RB711-5Hn-M.svg": "a92a953b4620f8c8ebaa17147d74ab6813d6325b",
+          "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg": "032f2600328fba105b2ee61150e26130621a23a0"
+        },
+        "intended_path_sha256": {
+          "CHANGELOG.md": "60e22c80b0edc9c8899912591b7b076cab042120431537807b20815abfe220a3",
+          "README.md": "fd09e3546b5eca97cfc842c505196e364c5bd71a4f42b61430360307bfbf843c",
+          "library/MikroTik-lte-5g.xml": "ba698323b6e59f237a5fcfa71d7b5cda2afbcfbbaab677f59f45722370446348",
+          "library/MikroTik-routerboard.xml": "e0ccd9dafa7ddbe296ba12348acbc5039f1a470fbefa6eb8f295059e9f9e369d",
+          "library/MikroTik-wireless-systems.xml": "4452d42e7b37c9276e98a97dfe001a22c02cb937319e85cdbde3b2e3e660372f",
+          "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg": "f02ecd0bfc84ae4f8b6445c3a04a2c1bf024882b2f46ad7782335eca6d335b9c",
+          "svg/routerboard/RB711-5Hn-M.svg": "6a74cbc8f35f926072f2262ef5b2fe59f02ad9cad2db3206f55ec96acd9d5f3c",
+          "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg": "840ff2d5dcb167f844019152a1356de4bcd53791beacc017fc5803e058c3fea6"
+        },
+        "models": [
+          {
+            "id": "mt-0230",
+            "category": "routerboard",
+            "stem": "RB711-5Hn-M",
+            "title": "RB711-5Hn-M",
+            "points": [
+              [
+                0.2359,
+                0.98198,
+                0
+              ],
+              [
+                0.37438,
+                0.33189,
+                0
+              ]
+            ],
+            "svg_path": "svg/routerboard/RB711-5Hn-M.svg",
+            "library_path": "library/MikroTik-routerboard.xml",
+            "dimensions_px": [
+              600.0,
+              634.29
+            ],
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1682_xl.webp",
+                "orientation": "Orthographic component side",
+                "resolution": "XL 1138 × 1200",
+                "pixel_width": 1138,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "docs": [
+              "https://cdn.mikrotik.com/web-assets/mum/presentations/CN11/jesse.pdf#page=7"
+            ],
+            "qa": "Compared the Inkscape render against the official XL component-side board photo and checked 105 × 105 mm PCB dimensions in the manufacturer presentation. Verified one Fast Ethernet shield and its overhang, one populated MMCX socket, the separate empty coax landing, perforated RF shield, three main ICs, buzzer and four mounting holes. The 111 mm drawn height includes an approximately 6 mm Ethernet overhang measured from the photo. The jack mouth is edge-on. Fine traces and small passives are simplified. The archived RB711-2Hn is a different model.",
+            "page": "https://mikrotik.com/product/RB711-5Hn-M",
+            "anchors": [
+              [
+                24.77,
+                109
+              ],
+              [
+                39.31,
+                36.84
+              ]
+            ],
+            "size": [
+              105,
+              111
+            ],
+            "change": "component-side view with Fast Ethernet, a populated MMCX socket, a perforated RF shield and four mounting holes.",
+            "svg_sha256": "6a74cbc8f35f926072f2262ef5b2fe59f02ad9cad2db3206f55ec96acd9d5f3c",
+            "library_sha256": "e0ccd9dafa7ddbe296ba12348acbc5039f1a470fbefa6eb8f295059e9f9e369d"
+          },
+          {
+            "id": "mt-0187",
+            "category": "lte-5g",
+            "stem": "RBwAPR-2nD&R11e-4G_panel",
+            "title": "wAP 4G kit (RBwAPR-2nD&R11e-4G, inner panel)",
+            "points": [
+              [
+                0.25941,
+                0.41667,
+                0
+              ],
+              [
+                0.44059,
+                0.505,
+                0
+              ],
+              [
+                0.60647,
+                0.41,
+                0
+              ],
+              [
+                0.72941,
+                0.75017,
+                0
+              ]
+            ],
+            "svg_path": "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg",
+            "library_path": "library/MikroTik-lte-5g.xml",
+            "dimensions_px": [
+              485.71,
+              171.43
+            ],
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1712_xl.webp",
+                "orientation": "Open lower bay, connector faces",
+                "resolution": "XL 1200 × 1200",
+                "pixel_width": 1200,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1789_xl.webp",
+                "orientation": "Closed housing with tabletop stand",
+                "resolution": "XL 675 × 1200",
+                "pixel_width": 675,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "docs": [
+              "https://cdn.mikrotik.com/web-assets/product_files/wAP_lte_kit_230209.pdf"
+            ],
+            "qa": "Compared the Inkscape render with the exact kit gallery XL photos and manufacturer brochure. Verified the 85 × 30 mm end elevation, eight straight Fast Ethernet RJ45 contacts opposite the upper latch, four-pin automotive DC input, barrel DC, paired knockouts, reset and the SIM recess. The removable cover and stand are outside the projection. The manufacturer brochure documents shared exterior hardware for LTE and 4G kits, so use this stencil as the comparison target when the other batch assignments are reviewed.",
+            "page": "https://mikrotik.com/product/wap_4g_kit",
+            "anchors": [
+              [
+                22.05,
+                12.5
+              ],
+              [
+                37.45,
+                15.15
+              ],
+              [
+                51.55,
+                12.3
+              ],
+              [
+                62,
+                22.505
+              ]
+            ],
+            "size": [
+              85,
+              30
+            ],
+            "change": "inner connector bay with Fast Ethernet PoE input, four-pin automotive DC, barrel DC, reset and a SIM slot.",
+            "svg_sha256": "f02ecd0bfc84ae4f8b6445c3a04a2c1bf024882b2f46ad7782335eca6d335b9c",
+            "library_sha256": "ba698323b6e59f237a5fcfa71d7b5cda2afbcfbbaab677f59f45722370446348"
+          },
+          {
+            "id": "mt-0329",
+            "category": "wireless-systems",
+            "stem": "RB921UAGS-5SHPacD-NM_panel",
+            "title": "NetMetal 5SHP (RB921UAGS-5SHPacD-NM, inner panel)",
+            "points": [
+              [
+                0.30709,
+                0.60069,
+                0
+              ],
+              [
+                0.43262,
+                0.55556,
+                0
+              ],
+              [
+                0.8305,
+                0.52083,
+                0
+              ]
+            ],
+            "svg_path": "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg",
+            "library_path": "library/MikroTik-wireless-systems.xml",
+            "dimensions_px": [
+              805.71,
+              205.71
+            ],
+            "photos": [
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1129_xl.webp",
+                "orientation": "Open lower connector bay",
+                "resolution": "XL 1376 × 1200",
+                "pixel_width": 1376,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1128_xl.webp",
+                "orientation": "Open antenna end",
+                "resolution": "XL 1376 × 1200",
+                "pixel_width": 1376,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              },
+              {
+                "url": "https://cdn.mikrotik.com/web-assets/rb_images/1126_xl.webp",
+                "orientation": "Closed front and indicator bank",
+                "resolution": "XL 1376 × 1200",
+                "pixel_width": 1376,
+                "pixel_height": 1200,
+                "inspected": true,
+                "source_type": "manufacturer_gallery"
+              }
+            ],
+            "docs": [
+              "https://cdn.mikrotik.com/web-assets/product_files/NM-dimensions-v2_250522.pdf"
+            ],
+            "qa": "Compared the Inkscape render with the exact dual-chain 5SHP product gallery and the family mechanical drawing. Verified reset, SFP, eight straight RJ45 contacts above the lower latch and vertical USB-A. The 141 × 36 mm projection uses the main housing dimensions from the mechanical drawing. Reused the family housing contour from our NetMetal ax SVG and redrew the 5SHP connector face. The cover, mounting hardware, antenna connectors and lid LEDs are outside this projection.",
+            "page": "https://mikrotik.com/product/RB921UAGS-5SHPacD-NM",
+            "anchors": [
+              [
+                43.3,
+                21.625
+              ],
+              [
+                61,
+                20
+              ],
+              [
+                117.1,
+                18.75
+              ]
+            ],
+            "size": [
+              141,
+              36
+            ],
+            "change": "open connector bay of the dual-chain 5SHP with SFP, Gigabit Ethernet PoE input, USB-A and reset.",
+            "svg_sha256": "840ff2d5dcb167f844019152a1356de4bcd53791beacc017fc5803e058c3fea6",
+            "library_sha256": "4452d42e7b37c9276e98a97dfe001a22c02cb937319e85cdbde3b2e3e660372f"
+          }
+        ],
+        "verification": {
+          "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
+          "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_ANCHORS_AND_PRESERVED_EXISTING_ENTRIES",
+          "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE"
+        }
       }
     ],
     "production_inventory": {
