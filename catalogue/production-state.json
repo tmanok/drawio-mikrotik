@@ -13,7 +13,7 @@
     "requires_fresh_check_each_run": true,
     "readme": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
   },
-  "next_batch": "12",
+  "next_batch": "13",
   "batches": {
     "10": {
       "batch_id": "10",
@@ -1514,273 +1514,591 @@
     },
     "12": {
       "batch_id": "12",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0062",
           "product_name": "RB1100AHx4",
           "product_code": "RB1100x4",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "DEFERRED",
+          "product_page": "https://mikrotik.com/product/rb1100ahx4",
+          "research_notes": "Named in the current upstream dev roadmap. No matching upstream stencil or active claim was found. Prioritized unclaimed devices outside the roadmap.",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_REQUIRED_FOR_DISPOSITION",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "documents": [],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "roadmap": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          }
         },
         {
           "id": "mt-0090",
           "product_name": "cAP XL ac",
           "product_code": "RBcAPGi-5acD2nD-XLr4",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "DEFERRED",
+          "product_page": "https://mikrotik.com/product/cap_xl_ac",
+          "research_notes": "Named in the current upstream dev roadmap. No matching upstream stencil or active claim was found. Prioritized unclaimed devices outside the roadmap.",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_REQUIRED_FOR_DISPOSITION",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "documents": [],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "roadmap": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          }
         },
         {
           "id": "mt-0128",
           "product_name": "wAP BE",
           "product_code": "RBwAP2nD-BE",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/RBwAP2nD-BE",
+          "research_notes": "Manufacturer identifies RBwAP2nD-BE as the black colour of RBwAP2nD. The official black and white galleries show the same housing seam and enclosure geometry. Specifications and shared brochure give the same 185 × 85 × 30 mm shell and Fast Ethernet and DC configuration. Batch 04 already has the canonical white-model stencil.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1074_xl.webp",
+              "orientation": "Black enclosure oblique",
+              "resolution": "XL 1477 × 1200",
+              "pixel_width": 1477,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1438_xl.webp",
+              "orientation": "Black enclosure upright",
+              "resolution": "XL 503 × 1200",
+              "pixel_width": 503,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1071_xl.webp",
+              "orientation": "White model open bay",
+              "resolution": "XL 1807 × 1200",
+              "pixel_width": 1807,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBwAP2nD",
+          "production": {
+            "status": "EXCLUDED_VERIFIED_COLOR_ALIAS",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/wAP_regular_220258.pdf"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "canonical_target": "RBwAP2nD"
+          }
         },
         {
           "id": "mt-0163",
           "product_name": "LHGG LTE6 kit",
           "product_code": "RBLHGGR&R11e-LTE6",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "BLOCKED",
+          "product_page": "https://manual.mikrotik.com/hardware/lhgg-lte6-kit/",
+          "research_notes": "The old official manual and declaration confirm RBLHGGR&R11e-LTE6. The current manufacturer gallery is for the 2024 LHGGR&FG621-EA refresh. Its cable-connected bay image cannot establish the original R11e kit’s installed connector geometry or revision. No exact old open-bay photo was verified.",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_REQUIRED_FOR_DISPOSITION",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "The old official manual and declaration confirm RBLHGGR&R11e-LTE6. The current manufacturer gallery is for the 2024 LHGGR&FG621-EA refresh. Its cable-connected bay image cannot establish the original R11e kit’s installed connector geometry or revision. No exact old open-bay photo was verified."
+          ],
+          "alias_target": null,
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/ID158_RBLHGGRR11e-LTE6_DOC_210946.pdf",
+              "https://mikrotik.com/product/lhgg_lte6"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "missing_evidence": "The old official manual and declaration confirm RBLHGGR&R11e-LTE6. The current manufacturer gallery is for the 2024 LHGGR&FG621-EA refresh. Its cable-connected bay image cannot establish the original R11e kit’s installed connector geometry or revision. No exact old open-bay photo was verified."
+          }
         },
         {
           "id": "mt-0178",
           "product_name": "SXT LTE kit",
           "product_code": "RBSXTR&R11e-LTE",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/sxt_lte_kit",
+          "research_notes": "The official shared brochure explicitly identifies the international kit as the RBSXTR platform supplied with the R11e-LTE modem. Its enclosure, two Fast Ethernet ports and two Micro SIM slots match the bare RBSXTR specification. The canonical RBSXTR drawing remains legacy-only and still requires exact open-bay visual QA before migration.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1543_xl.webp",
+              "orientation": "Closed housing oblique",
+              "resolution": "XL 1443 × 1200",
+              "pixel_width": 1443,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1544_xl.webp",
+              "orientation": "Rear enclosure and mount",
+              "resolution": "XL 1419 × 1200",
+              "pixel_width": 1419,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBSXTR",
+          "production": {
+            "status": "VERIFIED_DUPLICATE_KIT",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/SXT_LTE_kit_200753.pdf",
+              "https://mikrotik.com/product/sxt_r"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "canonical_target": "RBSXTR"
+          }
         },
         {
           "id": "mt-0187",
           "product_name": "wAP 4G kit",
           "product_code": "RBwAPR-2nD&R11e-4G",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/wap_4g_kit",
+          "research_notes": "Compared the Inkscape render with the exact kit gallery XL photos and manufacturer brochure. Verified the 85 × 30 mm end elevation, eight straight Fast Ethernet RJ45 contacts opposite the upper latch, four-pin automotive DC input, barrel DC, paired knockouts, reset and the SIM recess. The removable cover and stand are outside the projection. The manufacturer brochure documents shared exterior hardware for LTE and 4G kits, so use this stencil as the comparison target when the other batch assignments are reviewed.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1712_xl.webp",
+              "orientation": "Open lower bay, connector faces",
+              "resolution": "XL 1200 × 1200",
+              "pixel_width": 1200,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1789_xl.webp",
+              "orientation": "Closed housing with tabletop stand",
+              "resolution": "XL 675 × 1200",
+              "pixel_width": 675,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
+          "svg_path": "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg",
+          "xml_path": "library/MikroTik-lte-5g.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "f02ecd0bfc84ae4f8b6445c3a04a2c1bf024882b2f46ad7782335eca6d335b9c",
+            "library_sha256": "ba698323b6e59f237a5fcfa71d7b5cda2afbcfbbaab677f59f45722370446348",
+            "svg_blob": "d99fbcbc1c9daea5a81d89c87a8104141f645cbf",
+            "library_blob": "1cd6a75cf96a55b5cc4bb72a363552b73c0d334f"
+          },
+          "library_title": "wAP 4G kit (RBwAPR-2nD&R11e-4G, inner panel)",
+          "checkpoint_commit": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 4,
+            "projection_dimensions_mm": [
+              85,
+              30
+            ],
+            "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE",
+            "intent_commit": "4329ed5fb0764079340daefa16f1b5ba4c853245"
+          }
         },
         {
           "id": "mt-0230",
           "product_name": "RB711-5Hn-M",
           "product_code": "RB711-5Hn-M",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB711-5Hn-M",
+          "research_notes": "Compared the Inkscape render against the official XL component-side board photo and checked 105 × 105 mm PCB dimensions in the manufacturer presentation. Verified one Fast Ethernet shield and its overhang, one populated MMCX socket, the separate empty coax landing, perforated RF shield, three main ICs, buzzer and four mounting holes. The 111 mm drawn height includes an approximately 6 mm Ethernet overhang measured from the photo. The jack mouth is edge-on. Fine traces and small passives are simplified. The archived RB711-2Hn is a different model.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1682_xl.webp",
+              "orientation": "Orthographic component side",
+              "resolution": "XL 1138 × 1200",
+              "pixel_width": 1138,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
+          "svg_path": "svg/routerboard/RB711-5Hn-M.svg",
+          "xml_path": "library/MikroTik-routerboard.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "6a74cbc8f35f926072f2262ef5b2fe59f02ad9cad2db3206f55ec96acd9d5f3c",
+            "library_sha256": "e0ccd9dafa7ddbe296ba12348acbc5039f1a470fbefa6eb8f295059e9f9e369d",
+            "svg_blob": "a92a953b4620f8c8ebaa17147d74ab6813d6325b",
+            "library_blob": "2b350b89ca58842a266acdccd606ee8c9d3e8cc2"
+          },
+          "library_title": "RB711-5Hn-M",
+          "checkpoint_commit": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 2,
+            "projection_dimensions_mm": [
+              105,
+              111
+            ],
+            "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE",
+            "intent_commit": "4329ed5fb0764079340daefa16f1b5ba4c853245"
+          }
         },
         {
           "id": "mt-0269",
           "product_name": "CRS328-4C-20S-4S+RM",
           "product_code": "CRS328-4C-20S-4S+RM",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "DEFERRED",
+          "product_page": "https://mikrotik.com/product/crs328_4c_20s_4s_rm",
+          "research_notes": "Named in the current upstream dev roadmap. No matching upstream stencil or active claim was found. Prioritized unclaimed devices outside the roadmap.",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_REQUIRED_FOR_DISPOSITION",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "documents": [],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "roadmap": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          }
         },
         {
           "id": "mt-0278",
           "product_name": "CRS520-4XS-16XQ-RM",
           "product_code": "CRS520-4XS-16XQ-RM",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
+          "status": "DEFERRED",
+          "product_page": "https://mikrotik.com/product/crs520_4xs_16xq_rm",
+          "research_notes": "Named in the current upstream dev roadmap. No matching upstream stencil or active claim was found. Prioritized unclaimed devices outside the roadmap.",
           "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "photo_inspection": "NOT_REQUIRED_FOR_DISPOSITION",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "DEFERRED_ROADMAP_ONLY",
+            "documents": [],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "roadmap": "https://github.com/HugoFiermein/drawio-mikrotik/blob/df8d04958829812a4c8b1b801ae7a77244f65336/README.md"
+          }
         },
         {
           "id": "mt-0296",
           "product_name": "BaseBox 2",
           "product_code": "RB912UAG-2HPnD-OUT",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RB912UAG-2HPnD-OUT",
+          "research_notes": "Official XL photos verify the shell, mount, LED bank and two RP-SMA sockets. The lower door is closed in the verified gallery. The BaseBox series service-document lead describes the partly opened bay, but a direct PDF download was incomplete and a rendered page could not be verified. RJ45 face, reset and USB placement remain unresolved. The bare RB912UAG-2HPnD on the RouterBOARD roadmap is a different catalogue item.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/662_xl.webp",
+              "orientation": "Closed front",
+              "resolution": "XL 675 × 1200",
+              "pixel_width": 675,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/663_xl.webp",
+              "orientation": "Closed rear",
+              "resolution": "XL 675 × 1200",
+              "pixel_width": 675,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/664_xl.webp",
+              "orientation": "Antenna end detail",
+              "resolution": "XL 1920 × 1080",
+              "pixel_width": 1920,
+              "pixel_height": 1080,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "Official XL photos verify the shell, mount, LED bank and two RP-SMA sockets. The lower door is closed in the verified gallery. The BaseBox series service-document lead describes the partly opened bay, but a direct PDF download was incomplete and a rendered page could not be verified. RJ45 face, reset and USB placement remain unresolved. The bare RB912UAG-2HPnD on the RouterBOARD roadmap is a different catalogue item."
+          ],
+          "alias_target": "",
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "documents": [
+              "https://download.discomp.cz/MikroTik/Overvoltage/mikrotik-overvoltage.pdf#page=102"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "manufacturer_dimensions": "246 × 135 × 50 mm",
+            "missing_evidence": "Official XL photos verify the shell, mount, LED bank and two RP-SMA sockets. The lower door is closed in the verified gallery. The BaseBox series service-document lead describes the partly opened bay, but a direct PDF download was incomplete and a rendered page could not be verified. RJ45 face, reset and USB placement remain unresolved. The bare RB912UAG-2HPnD on the RouterBOARD roadmap is a different catalogue item."
+          }
         },
         {
           "id": "mt-0315",
           "product_name": "LHG XL 52 ac",
           "product_code": "RBLHGG-5HPacD2HPnD-XL",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/lhg_xl_52_ac",
+          "research_notes": "The exact gallery image identifies the 550 mm dish and the closed feed arm. Product specifications confirm Gigabit Ethernet and SFP, but no verified open connector view established the port arrangement or latch orientation.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1833_xl.webp",
+              "orientation": "Dish and closed feed arm",
+              "resolution": "XL 1037 × 1200",
+              "pixel_width": 1037,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "The exact gallery image identifies the 550 mm dish and the closed feed arm. Product specifications confirm Gigabit Ethernet and SFP, but no verified open connector view established the port arrangement or latch orientation."
+          ],
+          "alias_target": "",
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/LHG_XL_52_ac_191048.pdf"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "manufacturer_dimensions": "Ø550 × 291 mm",
+            "missing_evidence": "The exact gallery image identifies the 550 mm dish and the closed feed arm. Product specifications confirm Gigabit Ethernet and SFP, but no verified open connector view established the port arrangement or latch orientation."
+          }
         },
         {
           "id": "mt-0329",
           "product_name": "NetMetal 5SHP",
           "product_code": "RB921UAGS-5SHPacD-NM",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB921UAGS-5SHPacD-NM",
+          "research_notes": "Compared the Inkscape render with the exact dual-chain 5SHP product gallery and the family mechanical drawing. Verified reset, SFP, eight straight RJ45 contacts above the lower latch and vertical USB-A. The 141 × 36 mm projection uses the main housing dimensions from the mechanical drawing. Reused the family housing contour from our NetMetal ax SVG and redrew the 5SHP connector face. The cover, mounting hardware, antenna connectors and lid LEDs are outside this projection.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1129_xl.webp",
+              "orientation": "Open lower connector bay",
+              "resolution": "XL 1376 × 1200",
+              "pixel_width": 1376,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1128_xl.webp",
+              "orientation": "Open antenna end",
+              "resolution": "XL 1376 × 1200",
+              "pixel_width": 1376,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1126_xl.webp",
+              "orientation": "Closed front and indicator bank",
+              "resolution": "XL 1376 × 1200",
+              "pixel_width": 1376,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
+          "svg_path": "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg",
+          "xml_path": "library/MikroTik-wireless-systems.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "840ff2d5dcb167f844019152a1356de4bcd53791beacc017fc5803e058c3fea6",
+            "library_sha256": "4452d42e7b37c9276e98a97dfe001a22c02cb937319e85cdbde3b2e3e660372f",
+            "svg_blob": "032f2600328fba105b2ee61150e26130621a23a0",
+            "library_blob": "f95bd984b4ad4c9d2d481191835f5c67eeed34a4"
+          },
+          "library_title": "NetMetal 5SHP (RB921UAGS-5SHPacD-NM, inner panel)",
+          "checkpoint_commit": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 3,
+            "projection_dimensions_mm": [
+              141,
+              36
+            ],
+            "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE",
+            "intent_commit": "4329ed5fb0764079340daefa16f1b5ba4c853245"
+          }
         },
         {
           "id": "mt-0352",
           "product_name": "SXT SA5",
           "product_code": "RBSXTG-5HPnD-SAr2",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "BLOCKED",
+          "product_page": "https://mikrotik.com/product/RBSXTG-5HPnD-SAr2",
+          "research_notes": "The exact XL open-door photograph shows the board and label but obscures the RJ45 and USB connector faces. The manufacturer brochure confirms Gigabit Ethernet and USB-A. Their placement and latch orientation in the actual bay remain unresolved.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/761_xl.webp",
+              "orientation": "Closed housing oblique",
+              "resolution": "XL 1176 × 1200",
+              "pixel_width": 1176,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/762_xl.webp",
+              "orientation": "Open door, upper PCB view",
+              "resolution": "XL 1528 × 1200",
+              "pixel_width": 1528,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
-          "blockers": [],
-          "alias_target": null
+          "blockers": [
+            "The exact XL open-door photograph shows the board and label but obscures the RJ45 and USB connector faces. The manufacturer brochure confirms Gigabit Ethernet and USB-A. Their placement and latch orientation in the actual bay remain unresolved."
+          ],
+          "alias_target": "",
+          "production": {
+            "status": "REFERENCE_BLOCKED",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/sxt_sa-150924142734_150934.pdf"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "manufacturer_dimensions": "140 × 140 × 56 mm",
+            "missing_evidence": "The exact XL open-door photograph shows the board and label but obscures the RJ45 and USB connector faces. The manufacturer brochure confirms Gigabit Ethernet and USB-A. Their placement and latch orientation in the actual bay remain unresolved."
+          }
         },
         {
           "id": "mt-0354",
           "product_name": "SXT Sixpack",
           "product_code": "RBSXTG-5HPnD-SAr2",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
+          "status": "EXCLUDED_VERIFIED",
+          "product_page": "https://mikrotik.com/product/RBSXTKit",
+          "research_notes": "The official Sixpack contains the same RBSXTG-5HPnD-SAr2 sector AP and five SXT client units. The package is not a distinct physical stencil. The SA5 entry remains the canonical target and carries its own reference blocker.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/748_xl.webp",
+              "orientation": "Bundle illustration showing AP and five clients",
+              "resolution": "XL 1200 × 1200",
+              "pixel_width": 1200,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            },
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1024_xl.webp",
+              "orientation": "Bundled sector AP on pole",
+              "resolution": "XL 988 × 1200",
+              "pixel_width": 988,
+              "pixel_height": 1200,
+              "inspected": true,
+              "source_type": "manufacturer_gallery"
+            }
+          ],
+          "photo_inspection": "PARTIAL_EXACT_MODEL_REFERENCE_INSPECTED",
+          "visual_qa": "NOT_RUN_NO_ARTWORK",
           "svg_path": null,
           "xml_path": null,
           "artwork_fingerprints": {},
           "library_title": null,
           "checkpoint_commit": null,
           "blockers": [],
-          "alias_target": null
+          "alias_target": "RBSXTG-5HPnD-SAr2",
+          "production": {
+            "status": "VERIFIED_DUPLICATE_KIT",
+            "documents": [
+              "https://mikrotik.com/product/RBSXTG-5HPnD-SAr2"
+            ],
+            "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+            "canonical_target": "RBSXTG-5HPnD-SAr2"
+          }
         }
       ],
       "consumed_review_labels": [],
@@ -9231,7 +9549,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "fd0d26b6024c13227c535f5757a9706fa5c87486",
+    "last_verified_artwork_head": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -12710,7 +13028,7 @@
         "id": "2026-12-24-b12-rb711-wap4g-netmetal5shp",
         "date": "2026-12-24",
         "batch": "12",
-        "status": "INTENT_RECORDED",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "fd0d26b6024c13227c535f5757a9706fa5c87486",
         "expected_state_parent": "3aa667eb6f651ce5009087936d5024e1fd0c8818",
@@ -12976,23 +13294,35 @@
           "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
           "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_ANCHORS_AND_PRESERVED_EXISTING_ENTRIES",
           "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE"
+        },
+        "intent_commit": "4329ed5fb0764079340daefa16f1b5ba4c853245",
+        "artwork_commit": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "65d8d5b9deeb5086f706fae67860437fa785eec8",
+          "README.md": "ed4d178953a058aa008d10168a9d538ece0c9760",
+          "library/MikroTik-lte-5g.xml": "1cd6a75cf96a55b5cc4bb72a363552b73c0d334f",
+          "library/MikroTik-routerboard.xml": "2b350b89ca58842a266acdccd606ee8c9d3e8cc2",
+          "library/MikroTik-wireless-systems.xml": "f95bd984b4ad4c9d2d481191835f5c67eeed34a4",
+          "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg": "d99fbcbc1c9daea5a81d89c87a8104141f645cbf",
+          "svg/routerboard/RB711-5Hn-M.svg": "a92a953b4620f8c8ebaa17147d74ab6813d6325b",
+          "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg": "032f2600328fba105b2ee61150e26130621a23a0"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 96,
+      "unique_models": 99,
       "category_libraries": 9,
-      "source_svgs": 102,
+      "source_svgs": 105,
       "indoor_wireless_unique_models": 19,
-      "routerboard_unique_models": 16,
+      "routerboard_unique_models": 17,
       "routers_unique_models": 23,
-      "lte_5g_unique_models": 7,
-      "wireless_systems_unique_models": 5,
+      "lte_5g_unique_models": 8,
+      "wireless_systems_unique_models": 6,
       "switches_unique_models": 6,
       "60ghz_unique_models": 2
     },
     "batch_selection": {
-      "batch": "11",
+      "batch": "12",
       "earlier_legacy_batches": [
         "01",
         "02"
@@ -13013,7 +13343,7 @@
         "2026-12-14_recheck": "Reviewed the three exact-model manufacturer XL views and 4640 × 6960 teardown. The teardown confirms the RBwAPG-60ad-SA label, the RJ45 metal shell and the DC barrel jack. It does not show the socket faces or the assembled bay, so it cannot establish latch orientation, contacts or the bay opening. Direct FCC downloads again returned HTTP 403. Eleven archived Batch 03 drawings retain their legacy status."
       },
       "review_requests": 0,
-      "next_eligible_batch": "12",
+      "next_eligible_batch": "13",
       "batch_04_followup": "Seven roadmap deferrals and the SXT SA5 ac exact open connector-bay reference blocker remain. Recheck eligibility each run.",
       "batch_05_followup": "Two exact open connector-bay reference blockers and seven roadmap-only deferrals. Recheck under live upstream. Batch 06 is the next eligible production batch if these remain unresolved.",
       "batch_06_followup": "Four new models verified, one upstream match and one regional alias. Four roadmap deferrals and three reference blockers remain.",
@@ -13021,7 +13351,8 @@
       "batch_08_followup": "Two new models, two upstream matches, one verified kit alias, four roadmap-only deferrals and five reference blockers. Batch 08 remains unresolved. Advance to Batch 09 if no earlier blocker clears or roadmap status changes.",
       "batch_09_followup": "Eight cumulative verified new models. Four roadmap-only deferrals and one exact open-bay reference blocker (SXT HG5) remain. Advance to Batch 10 on the next invocation if no earlier work becomes actionable.",
       "batch_10_followup": "Three new stencils, two upstream matches, one verified kit alias, four roadmap-only deferrals and six reference blockers. Batch 10 remains in progress. Advance to Batch 11 if no earlier blocker clears or roadmap status changes.",
-      "batch_11_followup": "December 23 checkpoints: six new stencils, one exact upstream match, four roadmap-only deferrals and six reference blockers. Batch 11 remains in progress. Batch 12 is next if earlier blockers and deferrals remain."
+      "batch_11_followup": "December 23 checkpoints: six new stencils, one exact upstream match, four roadmap-only deferrals and six reference blockers. Batch 11 remains in progress. Batch 12 is next if earlier blockers and deferrals remain.",
+      "batch_12_followup": "December 24 checkpoints: three new stencils, two verified kit aliases, one verified colour alias, four roadmap-only deferrals and four reference blockers. Batch 12 remains in progress. Batch 13 is next if earlier blockers and deferrals remain."
     }
   }
 }

@@ -427,7 +427,17 @@
       "sha": "c2839e79725f8dd235d15e2beb846f5c4ee7b026",
       "model": "RBSXTR",
       "upstream_candidates": [],
-      "migration_status": "LEGACY_REVIEW_REQUIRED"
+      "migration_status": "LEGACY_REVIEW_REQUIRED",
+      "last_batch_12_reconciliation": {
+        "date": "2026-12-24",
+        "release_scope": "Legacy-only",
+        "verified_kit_alias": "RBSXTR&R11e-LTE",
+        "evidence": [
+          "https://cdn.mikrotik.com/web-assets/product_files/SXT_LTE_kit_200753.pdf",
+          "https://mikrotik.com/product/sxt_r"
+        ],
+        "disposition": "Pending exact open-bay visual QA. This is a kit-to-platform identity record, not a migration."
+      }
     },
     {
       "path": "vector-sources/RBwAPG-5HacD2HnD-BE.svg",
@@ -445,20 +455,19 @@
     }
   ],
   "last_production_reconciliation": {
-    "date": "2026-12-23",
-    "batch": "11",
+    "date": "2026-12-24",
+    "batch": "12",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "fd0d26b6024c13227c535f5757a9706fa5c87486",
+    "production_commit": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/indoor-wireless/RBD25G-5HPacQD2HPnD_rear.svg",
-      "svg/wireless-systems/RBSXT_panel.svg"
+      "svg/routerboard/RB711-5Hn-M.svg",
+      "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg",
+      "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg"
     ],
-    "upstream_covered_in_selected_batch": [
-      "mt-0083"
-    ],
-    "history_note": "Audience (non-LTE) and original Fast Ethernet RBSXT are new exact-model artwork. Archive SXT candidates use different service codes. The earlier archived RBSXTR is tracked separately from the SXTR&FG621-EA kit pending board and populated connector verification. All 52 archived assets preserved."
+    "upstream_covered_in_selected_batch": [],
+    "history_note": "Three exact-model stencils added. Shared NetMetal housing contour reused from canonical production. The LTE kit aliases the archived RBSXTR platform. No legacy asset migrated. All 52 archived assets retained."
   },
   "production_reconciliation_history": [
     {
@@ -707,6 +716,21 @@
         "mt-0083"
       ],
       "history_note": "Audience (non-LTE) and original Fast Ethernet RBSXT are new exact-model artwork. Archive SXT candidates use different service codes. The earlier archived RBSXTR is tracked separately from the SXTR&FG621-EA kit pending board and populated connector verification. All 52 archived assets preserved."
+    },
+    {
+      "date": "2026-12-24",
+      "batch": "12",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/routerboard/RB711-5Hn-M.svg",
+        "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg",
+        "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg"
+      ],
+      "upstream_covered_in_selected_batch": [],
+      "history_note": "Three exact-model stencils added. Shared NetMetal housing contour reused from canonical production. The LTE kit aliases the archived RBSXTR platform. No legacy asset migrated. All 52 archived assets retained."
     }
   ]
 }

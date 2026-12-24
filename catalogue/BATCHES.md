@@ -6,7 +6,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 |---|---:|---:|---|
 | 10 | 16 | 3 | IN_PROGRESS |
 | 11 | 17 | 6 | IN_PROGRESS |
-| 12 | 14 | 0 | PENDING |
+| 12 | 14 | 3 | IN_PROGRESS |
 | 13 | 15 | 0 | PENDING |
 | 14 | 12 | 0 | PENDING |
 | 15 | 13 | 0 | PENDING |
@@ -75,6 +75,8 @@ December 23 checkpoints: six new stencils, one exact upstream match, four roadma
 | mt-0346 | SXT G-5HnD | RBSXTG-5HnD |
 
 ## Batch 12
+
+December 24 checkpoints: three new stencils, two verified kit aliases, one verified colour alias, four roadmap-only deferrals and four reference blockers. Batch 12 remains in progress. Batch 13 is next if earlier blockers and deferrals remain.
 
 | ID | Product | Code |
 |---|---|---|
