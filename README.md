@@ -7,7 +7,7 @@ Front panels drawn by hand as clean SVG, no raster images.
 
 <!-- badges:start -->
 <p align="center">
-<img alt="models: 96 done, 119 planned" src="https://img.shields.io/badge/models-96%20done%20%C2%B7%20119%20planned-2b6cb0">
+<img alt="models: 99 done, 119 planned" src="https://img.shields.io/badge/models-99%20done%20%C2%B7%20119%20planned-2b6cb0">
 <a href="LICENSE"><img alt="license: CC BY-SA 4.0" src="https://img.shields.io/badge/license-CC%20BY--SA%204.0-4a5568"></a>
 <a href="#support-the-project"><img alt="Support the project" src="https://img.shields.io/badge/support%20the%20project-c2185b?logo=githubsponsors&logoColor=white"></a>
 </p>
@@ -65,7 +65,7 @@ Shapes are images with `editableCssRules`; colours can be tweaked via *Edit Styl
 ## Devices
 
 <!-- devices:start -->
-**96 models** in 9 categories, 119 more planned. Click a category to open its list.
+**99 models** in 9 categories, 119 more planned. Click a category to open its list.
 
 <details>
 <summary><b>Cloud Core Routers</b> &nbsp;·&nbsp; 17</summary>
@@ -173,7 +173,7 @@ Planned (46): RB250GS, RB260GS, RB260GSP, CRS106-1C-5S, CRS109-8G-1S-2HnD-IN, CR
 </details>
 
 <details>
-<summary><b>LTE/5G</b> &nbsp;·&nbsp; 7</summary>
+<summary><b>LTE/5G</b> &nbsp;·&nbsp; 8</summary>
 
 | Model | Added |
 |---|---|
@@ -184,6 +184,7 @@ Planned (46): RB250GS, RB260GS, RB260GSP, CRS106-1C-5S, CRS109-8G-1S-2HnD-IN, CR
 | hAP ac3 LTE6 kit (RBD53GR-5HacD2HnD&R11e-LTE6) | Unreleased |
 | LtAP 4G kit (RBLtAP-2HnD&R11e-4G) | Unreleased |
 | hAP ax lite LTE6 (L41G-2axD&amp;FG621-EA) | Unreleased |
+| wAP 4G kit (RBwAPR-2nD&R11e-4G, inner panel) | Unreleased |
 
 Planned (20): Chateau LTE6-US, Chateau LTE7, Chateau LTE7 ax, Chateau LTE18 ax, Chateau PRO ax, cAP LTE12 ax, wAP R, wAP LTE kit, wAP ax LTE7 kit, LtAP mini, LtAP mini LTE kit, LtAP LTE7 kit, SXT LTE7 kit, SXTsq Embedded LTE4, SXTsq Embedded LTE4 Global, LHG LTE18 kit, LHGG LTE7 kit, ATL LTE18 kit, ATL 5G R16, LAMP 5G R16
 
@@ -213,7 +214,7 @@ Planned (3): Cube 60Pro ac, CubeSA 60Pro ac, Wireless Wire Cube Pro
 </details>
 
 <details>
-<summary><b>RouterBOARD</b> &nbsp;·&nbsp; 16</summary>
+<summary><b>RouterBOARD</b> &nbsp;·&nbsp; 17</summary>
 
 | Model | Added |
 |---|---|
@@ -233,13 +234,14 @@ Planned (3): Cube 60Pro ac, CubeSA 60Pro ac, Wireless Wire Cube Pro
 | RB850Gx2 | Unreleased |
 | RB411L | Unreleased |
 | RB911G-5HPacD | Unreleased |
+| RB711-5Hn-M | Unreleased |
 
 Planned (7): RBM33G, RB911G-5HPnD, RB912UAG-2HPnD, RB912UAG-5HPnD, RB922UAGS-5HPacD, L11UG-5HaxD, L23UGSR-5HaxD2HaxD
 
 </details>
 
 <details>
-<summary><b>Wireless Systems</b> &nbsp;·&nbsp; 5</summary>
+<summary><b>Wireless Systems</b> &nbsp;·&nbsp; 6</summary>
 
 | Model | Added |
 |---|---|
@@ -248,6 +250,7 @@ Planned (7): RBM33G, RB911G-5HPnD, RB912UAG-2HPnD, RB912UAG-5HPnD, RB922UAGS-5HP
 | SXT 5HnD (RBSXT, inner panel) | Unreleased |
 | QRT 2 (RBQRTG-2SHPnD, rear) | Unreleased |
 | NetBox 5 ax (L11UG-5HaxD-NB, inner panel) | Unreleased |
+| NetMetal 5SHP (RB921UAGS-5SHPacD-NM, inner panel) | Unreleased |
 
 </details>
 
