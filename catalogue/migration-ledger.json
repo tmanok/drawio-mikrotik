@@ -455,19 +455,20 @@
     }
   ],
   "last_production_reconciliation": {
-    "date": "2026-12-24",
-    "batch": "12",
+    "date": "2026-12-25",
+    "batch": "13",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
+    "production_commit": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routerboard/RB711-5Hn-M.svg",
-      "svg/lte-5g/RBwAPR-2nD&R11e-4G_panel.svg",
-      "svg/wireless-systems/RB921UAGS-5SHPacD-NM_panel.svg"
+      "svg/routerboard/RB433GL.svg",
+      "svg/routerboard/RB433UAH.svg",
+      "svg/routerboard/RB600A.svg",
+      "svg/routerboard/RB711-5Hn-U.svg"
     ],
     "upstream_covered_in_selected_batch": [],
-    "history_note": "Three exact-model stencils added. Shared NetMetal housing contour reused from canonical production. The LTE kit aliases the archived RBSXTR platform. No legacy asset migrated. All 52 archived assets retained."
+    "history_note": "Four new RouterBOARD stencils. RB711-5Hn-U adapts canonical production PCB outlines from RB711-5Hn-M. All 52 immutable archive assets were retained."
   },
   "production_reconciliation_history": [
     {
@@ -731,6 +732,22 @@
       ],
       "upstream_covered_in_selected_batch": [],
       "history_note": "Three exact-model stencils added. Shared NetMetal housing contour reused from canonical production. The LTE kit aliases the archived RBSXTR platform. No legacy asset migrated. All 52 archived assets retained."
+    },
+    {
+      "date": "2026-12-25",
+      "batch": "13",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/routerboard/RB433GL.svg",
+        "svg/routerboard/RB433UAH.svg",
+        "svg/routerboard/RB600A.svg",
+        "svg/routerboard/RB711-5Hn-U.svg"
+      ],
+      "upstream_covered_in_selected_batch": [],
+      "history_note": "Four new RouterBOARD stencils. RB711-5Hn-U adapts canonical production PCB outlines from RB711-5Hn-M. All 52 immutable archive assets were retained."
     }
   ]
 }

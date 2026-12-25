@@ -2107,7 +2107,7 @@
     },
     "13": {
       "batch_id": "13",
-      "status": "PENDING",
+      "status": "IN_PROGRESS",
       "devices": [
         {
           "id": "mt-0092",
@@ -2209,76 +2209,188 @@
           "product_name": "RB433GL",
           "product_code": "RB433GL",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/rb433gl_130",
+          "research_notes": "Compared the render with the exact manufacturer component-side image and product specifications. Verified three unshielded Gigabit Ethernet jacks, top-edge USB, DC barrel input, three MiniPCI sockets, six mounting holes and both black heatsinks. Shield and latch faces are edge-on. The published board size is 105 \u00d7 154 mm and the connector overhangs are photo-derived. Fine traces and passives are simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/678_xl.webp",
+              "orientation": "orthographic component side",
+              "resolution": "XL 752 \u00d7 1200",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "pixel_width": 752,
+              "pixel_height": 1200
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
+          "svg_path": "svg/routerboard/RB433GL.svg",
+          "xml_path": "library/MikroTik-routerboard.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "5762f9df971c5769d39ec1a41a110d62e5834ef35cdd774f14198eff9c494a69",
+            "library_sha256": "ef68b7a0237dc62fec604702be508a5e4b786c0b3b6984b81b1c25733922fd4c",
+            "svg_blob": "41f6f71d163a569704c8c2bc70b32aaaaed359c8",
+            "library_blob": "a97f1fb2a46235ffc5b456ff6ad9eafa66bb5570"
+          },
+          "library_title": "RB433GL",
+          "checkpoint_commit": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 5,
+            "projection_dimensions_mm": [
+              105.48,
+              174.02
+            ],
+            "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE",
+            "intent_commit": "5771fb67a7c2a3a864457f4762403721ee6b7a45",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/RB400L_differences_130557.pdf#page=2"
+            ]
+          }
         },
         {
           "id": "mt-0217",
           "product_name": "RB433UAH",
           "product_code": "RB433UAH",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB433UAH",
+          "research_notes": "Compared the render with the exact manufacturer image and the 105 \u00d7 150 mm datasheet. Verified two top-edge USB-A sockets, three shielded Fast Ethernet jacks, the bottom DB9 console and DC jack, microSD and six mounting holes. Connector faces are edge-on and overhangs are measured from the photo. Fine traces and passives are simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/652_xl.webp",
+              "orientation": "orthographic component side",
+              "resolution": "XL 751 \u00d7 1200",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "pixel_width": 751,
+              "pixel_height": 1200
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
+          "svg_path": "svg/routerboard/RB433UAH.svg",
+          "xml_path": "library/MikroTik-routerboard.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "cb65f3751de6aa04f252854f7e1f485def83b219fdd7e3821d9be964cc316b16",
+            "library_sha256": "ef68b7a0237dc62fec604702be508a5e4b786c0b3b6984b81b1c25733922fd4c",
+            "svg_blob": "4c45c1ec282236ae57c29cb870a540a33f415cc4",
+            "library_blob": "a97f1fb2a46235ffc5b456ff6ad9eafa66bb5570"
+          },
+          "library_title": "RB433UAH",
+          "checkpoint_commit": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 7,
+            "projection_dimensions_mm": [
+              107.2,
+              173.65
+            ],
+            "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE",
+            "intent_commit": "5771fb67a7c2a3a864457f4762403721ee6b7a45",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb433UAH_130549.pdf"
+            ]
+          }
         },
         {
           "id": "mt-0227",
           "product_name": "RB600A",
           "product_code": "RB600A",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB600A",
+          "research_notes": "Compared the render with the manufacturer\u2019s exact-model board photo and the 140 \u00d7 200 mm mechanical specification. Verified four MiniPCI slots, three Gigabit Ethernet jacks, serial console, DC input, daughterboard header and eight mounting holes. Connector faces are edge-on. Overhangs are photo-derived and fine traces and passives are simplified.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/894_xl.webp",
+              "orientation": "orthographic component side",
+              "resolution": "XL 770 \u00d7 1200",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "pixel_width": 770,
+              "pixel_height": 1200
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
+          "svg_path": "svg/routerboard/RB600A.svg",
+          "xml_path": "library/MikroTik-routerboard.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "d19b06d75ff39191986e72c6b7885416a586ce85187a3e3833239d8b5244b87d",
+            "library_sha256": "ef68b7a0237dc62fec604702be508a5e4b786c0b3b6984b81b1c25733922fd4c",
+            "svg_blob": "bf295e87ee3ce3d21f64eb08c6e81a22d59a617b",
+            "library_blob": "a97f1fb2a46235ffc5b456ff6ad9eafa66bb5570"
+          },
+          "library_title": "RB600A",
+          "checkpoint_commit": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 5,
+            "projection_dimensions_mm": [
+              140.94,
+              224.06
+            ],
+            "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE",
+            "intent_commit": "5771fb67a7c2a3a864457f4762403721ee6b7a45",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb600ugA_130503.pdf"
+            ]
+          }
         },
         {
           "id": "mt-0231",
           "product_name": "RB711-5Hn-U",
           "product_code": "RB711-5Hn-U",
           "initial_csv_status": "queued",
-          "status": "PENDING",
-          "product_page": null,
-          "research_notes": null,
-          "reference_images": [],
-          "photo_inspection": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "visual_qa": "NOT_VERIFIED_BY_BOOTSTRAP",
-          "svg_path": null,
-          "xml_path": null,
-          "artwork_fingerprints": {},
-          "library_title": null,
-          "checkpoint_commit": null,
+          "status": "COMMITTED",
+          "product_page": "https://mikrotik.com/product/RB711-5Hn-U",
+          "research_notes": "Compared the render to the exact U variant and the manufacturer\u2019s 105 \u00d7 105 mm PCB specification. Reused shared geometry from our RB711-5Hn-M, replaced its MMCX connector with the low-profile U.FL part, and checked the Fast Ethernet shield, perforated RF shield, populated U.FL location and four mounting holes. The Ethernet face is edge-on. The 111 mm projection includes the photo-derived Ethernet overhang.",
+          "reference_images": [
+            {
+              "url": "https://cdn.mikrotik.com/web-assets/rb_images/1683_xl.webp",
+              "orientation": "orthographic component side",
+              "resolution": "XL 1119 \u00d7 1200",
+              "inspected": true,
+              "source_type": "manufacturer_gallery",
+              "pixel_width": 1119,
+              "pixel_height": 1200
+            }
+          ],
+          "photo_inspection": "PASS_EXACT_MODEL_PHOTO",
+          "visual_qa": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
+          "svg_path": "svg/routerboard/RB711-5Hn-U.svg",
+          "xml_path": "library/MikroTik-routerboard.xml",
+          "artwork_fingerprints": {
+            "svg_sha256": "3d48c4161da8315b60f56cdc333794cab9ae5234c3d29c12a5571461a0f29b6e",
+            "library_sha256": "ef68b7a0237dc62fec604702be508a5e4b786c0b3b6984b81b1c25733922fd4c",
+            "svg_blob": "1aeb80c442e8d1bc50bf0abda244978f87748bd1",
+            "library_blob": "a97f1fb2a46235ffc5b456ff6ad9eafa66bb5570"
+          },
+          "library_title": "RB711-5Hn-U",
+          "checkpoint_commit": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
           "blockers": [],
-          "alias_target": null
+          "alias_target": null,
+          "production": {
+            "status": "NEW_ARTWORK",
+            "anchor_count": 2,
+            "projection_dimensions_mm": [
+              105,
+              111
+            ],
+            "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE",
+            "intent_commit": "5771fb67a7c2a3a864457f4762403721ee6b7a45",
+            "documents": [
+              "https://cdn.mikrotik.com/web-assets/product_files/rb711-5hn_130548.pdf"
+            ]
+          }
         },
         {
           "id": "mt-0248",
@@ -9549,7 +9661,7 @@
   "canonical_production": {
     "artwork_branch": "stencil-production",
     "state_branch": "automation-state",
-    "last_verified_artwork_head": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
+    "last_verified_artwork_head": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
     "upstream_snapshot": {
       "dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
       "main": "1a30857e52ea1eae3e2b9b412cea6d1ce5fa0607",
@@ -13312,7 +13424,7 @@
         "id": "2026-12-25-b13-routerboards",
         "date": "2026-12-25",
         "batch": "13",
-        "status": "INTENT_PENDING_ARTWORK",
+        "status": "FINALIZED_VERIFIED_REMOTE",
         "kind": "NEW_ARTWORK",
         "expected_artwork_parent": "623b9267b871209e7c0f78a82170a1ae1a2cd4f8",
         "expected_state_parent": "1ae89b525f39f00529d3ca4743eb411bafa6558e",
@@ -13677,15 +13789,26 @@
           "visual": "PASS_INKSCAPE_RENDER_VS_EXACT_MANUFACTURER_PHOTOS",
           "structural": "PASS_SCALE_XML_JSON_EXACT_SOURCE_ANCHORS_AND_PRESERVED_EXISTING_ENTRIES",
           "live_drawio_import": "NOT_RUN_CHROMIUM_EXECUTABLE_UNAVAILABLE"
+        },
+        "intent_commit": "5771fb67a7c2a3a864457f4762403721ee6b7a45",
+        "artwork_commit": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
+        "verified_path_blobs": {
+          "CHANGELOG.md": "1e027f6c0241f774772a3cf57dbe36df629a4a70",
+          "README.md": "983ae01b7c32cc30875f7997330f1ed239fd3594",
+          "library/MikroTik-routerboard.xml": "a97f1fb2a46235ffc5b456ff6ad9eafa66bb5570",
+          "svg/routerboard/RB433GL.svg": "41f6f71d163a569704c8c2bc70b32aaaaed359c8",
+          "svg/routerboard/RB433UAH.svg": "4c45c1ec282236ae57c29cb870a540a33f415cc4",
+          "svg/routerboard/RB600A.svg": "bf295e87ee3ce3d21f64eb08c6e81a22d59a617b",
+          "svg/routerboard/RB711-5Hn-U.svg": "1aeb80c442e8d1bc50bf0abda244978f87748bd1"
         }
       }
     ],
     "production_inventory": {
-      "unique_models": 99,
+      "unique_models": 103,
       "category_libraries": 9,
-      "source_svgs": 105,
+      "source_svgs": 109,
       "indoor_wireless_unique_models": 19,
-      "routerboard_unique_models": 17,
+      "routerboard_unique_models": 21,
       "routers_unique_models": 23,
       "lte_5g_unique_models": 8,
       "wireless_systems_unique_models": 6,

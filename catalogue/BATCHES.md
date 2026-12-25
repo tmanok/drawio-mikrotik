@@ -7,7 +7,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 10 | 16 | 3 | IN_PROGRESS |
 | 11 | 17 | 6 | IN_PROGRESS |
 | 12 | 14 | 3 | IN_PROGRESS |
-| 13 | 15 | 0 | PENDING |
+| 13 | 15 | 4 | IN_PROGRESS |
 | 14 | 12 | 0 | PENDING |
 | 15 | 13 | 0 | PENDING |
 | 16 | 10 | 0 | PENDING |
@@ -96,6 +96,8 @@ December 24 checkpoints: three new stencils, two verified kit aliases, one verif
 | mt-0354 | SXT Sixpack | RBSXTG-5HPnD-SAr2 |
 
 ## Batch 13
+
+December 25 RouterBOARD checkpoint: four new component-side stencils verified. Other Batch 13 dispositions are pending.
 
 | ID | Product | Code |
 |---|---|---|
