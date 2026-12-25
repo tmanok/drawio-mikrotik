@@ -1,0 +1,962 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="350mm"
+   height="314mm"
+   viewBox="0 0 350 314"
+   version="1.1"
+   id="svg98"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <title
+     id="title1">Chateau 5G ax (S53UG+M-5HaxD2HaxD-TC&amp;RG502Q-EA, rear)</title>
+  <desc
+     id="desc1">Rear elevation showing four antennas in their photographed positions, four Gigabit Ethernet and one 2.5GbE, USB-A, DC and two detachable LTE/5G antenna positions. Antenna outline is photo-derived at the published 240 by 156 mm body scale. The SIM slot lies outside this elevation. Artwork by Triston Line, CC BY-SA 4.0.</desc>
+  <defs
+     id="defs12">
+    <linearGradient
+       id="shell">
+      <stop
+         stop-color="#a9aaac"
+         id="stop1" />
+      <stop
+         offset=".04"
+         stop-color="#d7d7d7"
+         id="stop2" />
+      <stop
+         offset=".12"
+         stop-color="#e9e9e8"
+         id="stop3" />
+      <stop
+         offset=".86"
+         stop-color="#e8e8e7"
+         id="stop4" />
+      <stop
+         offset=".96"
+         stop-color="#d2d2d1"
+         id="stop5" />
+      <stop
+         offset="1"
+         stop-color="#fafaf9"
+         id="stop6" />
+    </linearGradient>
+    <linearGradient
+       id="black"
+       x2="0"
+       y2="1">
+      <stop
+         stop-color="#242525"
+         id="stop7" />
+      <stop
+         offset=".6"
+         stop-color="#353636"
+         id="stop8" />
+      <stop
+         offset="1"
+         stop-color="#202121"
+         id="stop9" />
+    </linearGradient>
+    <linearGradient
+       id="aluminum"
+       x2="0"
+       y2="1">
+      <stop
+         stop-color="#cbccc8"
+         id="stop10" />
+      <stop
+         offset=".44"
+         stop-color="#8b8d89"
+         id="stop11" />
+      <stop
+         offset="1"
+         stop-color="#e1e2df"
+         id="stop12" />
+    </linearGradient>
+    <pattern
+       id="triangles"
+       patternUnits="userSpaceOnUse"
+       width="9"
+       height="6">
+      <rect
+         width="9"
+         height="6"
+         fill="#262727"
+         id="rect12" />
+      <path
+         d="M0 0h9M0 6h9M0 6L4.5 0 9 6"
+         fill="none"
+         stroke="#525450"
+         stroke-width=".55"
+         id="path12" />
+    </pattern>
+  </defs>
+  <g
+     transform="translate(55 158)"
+     id="g98">
+    <path
+       d="M.6 146h238.6l1 4.8q.4 2.5-13.5 4.3H14q-13.6-1-13.4-4.4Z"
+       fill="url(#black)"
+       stroke="#6e7070"
+       stroke-width=".35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path13" />
+    <path
+       d="M.8 1.1Q3 .5 8 .5h225q5 0 7.1 1.7v143q-1.7 4-13 4H13q-9 .2-12.2-2.6Z"
+       fill="url(#shell)"
+       stroke="#b6b6b5"
+       stroke-width=".35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path14" />
+    <path
+       d="M23 .7h197q-8 2.7-12 12-2 5-9 5H42q-8 0-12-7Q27 3 23 .7Z"
+       fill="url(#triangles)"
+       stroke="#4e504e"
+       stroke-width=".35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path15" />
+    <path
+       d="M20 148q10-.5 15-11l4.4-9.5q4-7 12-7h137q8 0 12 7l5 10q5 9.5 13 11Z"
+       fill="url(#black)"
+       stroke="#555654"
+       stroke-width=".35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path16" />
+    <path
+       d="M49 26q1-2 5-2h132q7 0 7.5 6l-9.4 19.3q-1 3.2-7.5 3.2h-39q-2 2.4-5 5H109q-3.6 0-5-5H62q-4.4 0-6-4Z"
+       fill="#dededb"
+       stroke="#b5b7b4"
+       stroke-width=".35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path17" />
+    <path
+       d="M54 25H187"
+       fill="none"
+       stroke="#f7f7f5"
+       stroke-width="1.4"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path18" />
+    <circle
+       cx="120"
+       cy="35"
+       r="2.5"
+       fill="#8b8b87"
+       stroke="none"
+       stroke-width="1"
+       id="circle18" />
+    <circle
+       cx="120"
+       cy="35"
+       r="1.35"
+       fill="#333532"
+       stroke="none"
+       stroke-width="1"
+       id="circle19" />
+    <rect
+       x="89"
+       y="31"
+       width="5.2"
+       height="5.5"
+       rx="0.3"
+       fill="#454643"
+       stroke="none"
+       stroke-width="1"
+       id="rect19" />
+    <rect
+       x="155"
+       y="31"
+       width="5.2"
+       height="5.5"
+       rx="0.3"
+       fill="#454643"
+       stroke="none"
+       stroke-width="1"
+       id="rect20" />
+    <rect
+       x="64"
+       y="48"
+       width="6.1"
+       height="2.2"
+       rx="0.25"
+       fill="#30312f"
+       stroke="none"
+       stroke-width="1"
+       id="rect21" />
+    <rect
+       x="99"
+       y="48"
+       width="6.1"
+       height="2.2"
+       rx="0.25"
+       fill="#30312f"
+       stroke="none"
+       stroke-width="1"
+       id="rect22" />
+    <rect
+       x="117"
+       y="48"
+       width="6.1"
+       height="2.2"
+       rx="0.25"
+       fill="#30312f"
+       stroke="none"
+       stroke-width="1"
+       id="rect23" />
+    <rect
+       x="135"
+       y="48"
+       width="6.1"
+       height="2.2"
+       rx="0.25"
+       fill="#30312f"
+       stroke="none"
+       stroke-width="1"
+       id="rect24" />
+    <rect
+       x="171"
+       y="48"
+       width="6.1"
+       height="2.2"
+       rx="0.25"
+       fill="#30312f"
+       stroke="none"
+       stroke-width="1"
+       id="rect25" />
+    <rect
+       x="80.8"
+       y="126.2"
+       width="70.8"
+       height="15.2"
+       rx="0"
+       fill="url(#aluminum)"
+       stroke="#121313"
+       stroke-width="0.4"
+       id="rect26" />
+    <g
+       aria-label="RJ45"
+       id="g35">
+      <rect
+         x="81.4"
+         y="126.7"
+         width="13.6"
+         height="11.5"
+         rx="0.2"
+         fill="url(#aluminum)"
+         stroke="#343535"
+         stroke-width="0.25"
+         id="rect27" />
+      <path
+         d="M82.4 137.2H94.0V130.7h-2.3V129.2h-2.2V127.7h-4.9v1.5H84.7V130.7H82.4Z"
+         fill="#121414"
+         stroke="#888a87"
+         stroke-width="0.26"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path27" />
+      <path
+         d="M84.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path28" />
+      <path
+         d="M85.343 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path29" />
+      <path
+         d="M86.486 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path30" />
+      <path
+         d="M87.629 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path31" />
+      <path
+         d="M88.771 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path32" />
+      <path
+         d="M89.914 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path33" />
+      <path
+         d="M91.057 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path34" />
+      <path
+         d="M92.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path35" />
+    </g>
+    <g
+       aria-label="RJ45"
+       id="g44">
+      <rect
+         x="95.4"
+         y="126.7"
+         width="13.6"
+         height="11.5"
+         rx="0.2"
+         fill="url(#aluminum)"
+         stroke="#343535"
+         stroke-width="0.25"
+         id="rect35" />
+      <path
+         d="M96.4 137.2H108.0V130.7h-2.3V129.2h-2.2V127.7h-4.9v1.5H98.7V130.7H96.4Z"
+         fill="#121414"
+         stroke="#888a87"
+         stroke-width="0.26"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path36" />
+      <path
+         d="M98.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path37" />
+      <path
+         d="M99.343 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path38" />
+      <path
+         d="M100.486 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path39" />
+      <path
+         d="M101.629 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path40" />
+      <path
+         d="M102.771 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path41" />
+      <path
+         d="M103.914 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path42" />
+      <path
+         d="M105.057 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path43" />
+      <path
+         d="M106.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path44" />
+    </g>
+    <g
+       aria-label="RJ45"
+       id="g53">
+      <rect
+         x="109.4"
+         y="126.7"
+         width="13.6"
+         height="11.5"
+         rx="0.2"
+         fill="url(#aluminum)"
+         stroke="#343535"
+         stroke-width="0.25"
+         id="rect44" />
+      <path
+         d="M110.4 137.2H122.0V130.7h-2.3V129.2h-2.2V127.7h-4.9v1.5H112.7V130.7H110.4Z"
+         fill="#121414"
+         stroke="#888a87"
+         stroke-width="0.26"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path45" />
+      <path
+         d="M112.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path46" />
+      <path
+         d="M113.343 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path47" />
+      <path
+         d="M114.486 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path48" />
+      <path
+         d="M115.629 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path49" />
+      <path
+         d="M116.771 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path50" />
+      <path
+         d="M117.914 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path51" />
+      <path
+         d="M119.057 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path52" />
+      <path
+         d="M120.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path53" />
+    </g>
+    <g
+       aria-label="RJ45"
+       id="g62">
+      <rect
+         x="123.4"
+         y="126.7"
+         width="13.6"
+         height="11.5"
+         rx="0.2"
+         fill="url(#aluminum)"
+         stroke="#343535"
+         stroke-width="0.25"
+         id="rect53" />
+      <path
+         d="M124.4 137.2H136.0V130.7h-2.3V129.2h-2.2V127.7h-4.9v1.5H126.7V130.7H124.4Z"
+         fill="#121414"
+         stroke="#888a87"
+         stroke-width="0.26"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path54" />
+      <path
+         d="M126.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path55" />
+      <path
+         d="M127.343 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path56" />
+      <path
+         d="M128.486 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path57" />
+      <path
+         d="M129.629 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path58" />
+      <path
+         d="M130.771 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path59" />
+      <path
+         d="M131.914 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path60" />
+      <path
+         d="M133.057 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path61" />
+      <path
+         d="M134.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path62" />
+    </g>
+    <g
+       aria-label="RJ45"
+       id="g71">
+      <rect
+         x="137.4"
+         y="126.7"
+         width="13.6"
+         height="11.5"
+         rx="0.2"
+         fill="url(#aluminum)"
+         stroke="#343535"
+         stroke-width="0.25"
+         id="rect62" />
+      <path
+         d="M138.4 137.2H150.0V130.7h-2.3V129.2h-2.2V127.7h-4.9v1.5H140.70000000000002V130.7H138.4Z"
+         fill="#121414"
+         stroke="#888a87"
+         stroke-width="0.26"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path63" />
+      <path
+         d="M140.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path64" />
+      <path
+         d="M141.343 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path65" />
+      <path
+         d="M142.486 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path66" />
+      <path
+         d="M143.629 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path67" />
+      <path
+         d="M144.771 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path68" />
+      <path
+         d="M145.914 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path69" />
+      <path
+         d="M147.057 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path70" />
+      <path
+         d="M148.200 136.7v-3"
+         fill="none"
+         stroke="#b7a478"
+         stroke-width="0.32"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path71" />
+    </g>
+    <circle
+       cx="65"
+       cy="134"
+       r="4.7"
+       fill="#181a19"
+       stroke="#666862"
+       stroke-width="0.4"
+       id="circle71" />
+    <circle
+       cx="65"
+       cy="134"
+       r="3.055"
+       fill="#0b0c0b"
+       stroke="#969892"
+       stroke-width="0.4"
+       id="circle72" />
+    <circle
+       cx="65"
+       cy="134"
+       r="1.034"
+       fill="#cfd1cc"
+       stroke="none"
+       stroke-width="1"
+       id="circle73" />
+    <rect
+       x="160.5"
+       y="127.1"
+       width="6.5"
+       height="14"
+       rx="0.5"
+       fill="url(#aluminum)"
+       stroke="#626362"
+       stroke-width="0.3"
+       id="rect73" />
+    <rect
+       x="161.15"
+       y="127.69999999999999"
+       width="5.2"
+       height="12.8"
+       rx="0.35"
+       fill="#141616"
+       stroke="none"
+       stroke-width="1"
+       id="rect74" />
+    <rect
+       x="161.95"
+       y="129.1"
+       width="1.5"
+       height="10"
+       rx="0"
+       fill="#f4efe5"
+       stroke="none"
+       stroke-width="1"
+       id="rect75" />
+    <path
+       d="M163.5 129.79999999999998h1.6"
+       fill="none"
+       stroke="#bbaa78"
+       stroke-width="0.35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path75" />
+    <path
+       d="M163.5 132.14999999999998h1.6"
+       fill="none"
+       stroke="#bbaa78"
+       stroke-width="0.35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path76" />
+    <path
+       d="M163.5 134.49999999999997h1.6"
+       fill="none"
+       stroke="#bbaa78"
+       stroke-width="0.35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path77" />
+    <path
+       d="M163.5 136.85h1.6"
+       fill="none"
+       stroke="#bbaa78"
+       stroke-width="0.35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path78" />
+    <path
+       d="M38.3 138.5l4.8-8.5h8.5v8.5Z"
+       fill="#292b2a"
+       stroke="#131615"
+       stroke-width=".35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path79" />
+    <path
+       d="M190 130h8l5.7 8.5H190Z"
+       fill="#292b2a"
+       stroke="#131615"
+       stroke-width=".35"
+       stroke-linecap="round"
+       stroke-linejoin="round"
+       id="path80" />
+    <path
+       d="m 44.422511,142.51132 q 0.08252,0.0279 0.159961,0.11934 0.07871,0.0914 0.157422,0.25137 l 0.260254,0.51796 H 44.72466 l -0.242481,-0.48623 q -0.09395,-0.19043 -0.182812,-0.25263 -0.0876,-0.0622 -0.239942,-0.0622 h -0.279296 v 0.80107 h -0.256446 v -1.89541 h 0.578907 q 0.325,0 0.48496,0.13584 0.159961,0.13584 0.159961,0.41006 0,0.17901 -0.08379,0.29707 -0.08252,0.11807 -0.241211,0.16377 z m -0.642382,-0.79599 v 0.67285 h 0.322461 q 0.185351,0 0.279296,-0.0851 0.09521,-0.0863 0.09521,-0.25264 0,-0.16631 -0.09521,-0.2501 -0.09395,-0.085 -0.279296,-0.085 z m 2.639355,0.91533 v 0.11426 h -1.074023 q 0.01523,0.24121 0.144726,0.36816 0.130762,0.12568 0.363086,0.12568 0.13457,0 0.260254,-0.033 0.126953,-0.033 0.251367,-0.099 v 0.2209 q -0.125683,0.0533 -0.257715,0.0813 -0.132031,0.0279 -0.267871,0.0279 -0.340234,0 -0.539551,-0.19805 -0.198046,-0.19804 -0.198046,-0.53574 0,-0.34912 0.18789,-0.55351 0.18916,-0.20567 0.509082,-0.20567 0.286914,0 0.453223,0.18535 0.167578,0.18409 0.167578,0.50147 z m -0.233594,-0.0686 q -0.0025,-0.1917 -0.10791,-0.30595 -0.104101,-0.11426 -0.276758,-0.11426 -0.195508,0 -0.313574,0.11045 -0.116797,0.11045 -0.13457,0.31103 z m 1.523438,-0.54209 v 0.2209 q -0.09902,-0.0508 -0.205664,-0.0762 -0.106641,-0.0254 -0.220899,-0.0254 -0.173926,0 -0.261523,0.0533 -0.08633,0.0533 -0.08633,0.15996 0,0.0812 0.06221,0.12822 0.06221,0.0457 0.250097,0.0876 l 0.07998,0.0178 q 0.248828,0.0533 0.352929,0.15108 0.105371,0.0965 0.105371,0.27041 0,0.19805 -0.157421,0.31357 -0.156153,0.11553 -0.430371,0.11553 -0.114258,0 -0.238672,-0.0229 -0.123145,-0.0216 -0.260254,-0.066 v -0.24121 q 0.129492,0.0673 0.255176,0.10156 0.125683,0.033 0.248828,0.033 0.165039,0 0.253906,-0.0559 0.08887,-0.0571 0.08887,-0.15996 0,-0.0952 -0.06475,-0.14599 -0.06348,-0.0508 -0.280566,-0.0978 l -0.08125,-0.019 q -0.21709,-0.0457 -0.313575,-0.13965 -0.09648,-0.0952 -0.09648,-0.26025 0,-0.20059 0.142188,-0.30977 0.142187,-0.10918 0.40371,-0.10918 0.129493,0 0.24375,0.019 0.114258,0.019 0.210743,0.0571 z m 1.664355,0.61065 v 0.11426 H 48.29966 q 0.01523,0.24121 0.144726,0.36816 0.130762,0.12568 0.363086,0.12568 0.134571,0 0.260254,-0.033 0.126953,-0.033 0.251367,-0.099 v 0.2209 q -0.125683,0.0533 -0.257715,0.0813 -0.132031,0.0279 -0.267871,0.0279 -0.340234,0 -0.53955,-0.19805 -0.198047,-0.19804 -0.198047,-0.53574 0,-0.34912 0.18789,-0.55351 0.189161,-0.20567 0.509082,-0.20567 0.286914,0 0.453223,0.18535 0.167578,0.18409 0.167578,0.50147 z m -0.233594,-0.0686 q -0.0025,-0.1917 -0.10791,-0.30595 -0.104101,-0.11426 -0.276758,-0.11426 -0.195507,0 -0.313574,0.11045 -0.116797,0.11045 -0.13457,0.31103 z m 0.848047,-0.98769 v 0.40371 h 0.481153 v 0.18154 h -0.481153 v 0.77188 q 0,0.17392 0.04697,0.22343 0.04824,0.0495 0.194238,0.0495 h 0.239942 v 0.1955 h -0.239942 q -0.27041,0 -0.373242,-0.10029 -0.102832,-0.10156 -0.102832,-0.36816 v -0.77188 h -0.171387 v -0.18154 h 0.171387 v -0.40371 z"
+       id="text80"
+       style="font-size:2.6px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="Reset" />
+    <path
+       d="m 191.51319,141.50458 h 0.38213 l 0.48369,1.28985 0.48623,-1.28985 h 0.38213 v 1.89541 h -0.2501 v -1.66435 l -0.48877,1.3 h -0.25772 l -0.48877,-1.3 v 1.66435 h -0.24882 z m 2.78408,0.63731 q -0.18789,0 -0.29707,0.14726 -0.10918,0.146 -0.10918,0.40118 0,0.25517 0.10791,0.40244 0.10918,0.14599 0.29834,0.14599 0.18662,0 0.2958,-0.14726 0.10918,-0.14727 0.10918,-0.40117 0,-0.25264 -0.10918,-0.39991 -0.10918,-0.14853 -0.2958,-0.14853 z m 0,-0.19805 q 0.30469,0 0.47861,0.19805 0.17393,0.19805 0.17393,0.54844 0,0.34912 -0.17393,0.54843 -0.17392,0.19805 -0.47861,0.19805 -0.30596,0 -0.47988,-0.19805 -0.17266,-0.19931 -0.17266,-0.54843 0,-0.35039 0.17266,-0.54844 0.17392,-0.19805 0.47988,-0.19805 z m 1.97539,0.2501 v -0.76934 h 0.23359 v 1.97539 h -0.23359 v -0.21328 q -0.0736,0.12696 -0.18662,0.18916 -0.11172,0.0609 -0.26914,0.0609 -0.25772,0 -0.42022,-0.20566 -0.16123,-0.20567 -0.16123,-0.54082 0,-0.33516 0.16123,-0.54082 0.1625,-0.20567 0.42022,-0.20567 0.15742,0 0.26914,0.0622 0.11299,0.0609 0.18662,0.18789 z m -0.796,0.49639 q 0,0.25771 0.10537,0.40498 0.10664,0.14599 0.292,0.14599 0.18535,0 0.29199,-0.14599 0.10664,-0.14727 0.10664,-0.40498 0,-0.25772 -0.10664,-0.40371 -0.10664,-0.14727 -0.29199,-0.14727 -0.18536,0 -0.292,0.14727 -0.10537,0.14599 -0.10537,0.40371 z m 2.72696,-0.0597 v 0.11426 h -1.07403 q 0.0152,0.24121 0.14473,0.36816 0.13076,0.12568 0.36309,0.12568 0.13457,0 0.26025,-0.033 0.12695,-0.033 0.25137,-0.099 v 0.2209 q -0.12569,0.0533 -0.25772,0.0813 -0.13203,0.0279 -0.26787,0.0279 -0.34023,0 -0.53955,-0.19805 -0.19805,-0.19804 -0.19805,-0.53574 0,-0.34912 0.18789,-0.55351 0.18916,-0.20567 0.50909,-0.20567 0.28691,0 0.45322,0.18535 0.16758,0.18409 0.16758,0.50147 z m -0.2336,-0.0686 q -0.003,-0.1917 -0.10791,-0.30595 -0.1041,-0.11426 -0.27676,-0.11426 -0.1955,0 -0.31357,0.11045 -0.1168,0.11045 -0.13457,0.31103 z"
+       id="text81"
+       style="font-size:2.6px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="Mode" />
+    <path
+       d="m 63.602881,141.81533 v 1.47393 h 0.309766 q 0.392285,0 0.573828,-0.17774 0.182812,-0.17773 0.182812,-0.56113 0,-0.38086 -0.182812,-0.55732 -0.181543,-0.17774 -0.573828,-0.17774 z m -0.256445,-0.21074 h 0.526855 q 0.550977,0 0.808691,0.22979 0.257715,0.22851 0.257715,0.71601 0,0.49004 -0.258984,0.71982 Q 64.421729,143.5 63.873291,143.5 h -0.526855 z m 3.421386,0.146 v 0.27041 q -0.129492,-0.12061 -0.276758,-0.18028 -0.145996,-0.0597 -0.311035,-0.0597 -0.325,0 -0.497656,0.19932 -0.172656,0.19805 -0.172656,0.57383 0,0.37451 0.172656,0.57383 0.172656,0.19804 0.497656,0.19804 0.165039,0 0.311035,-0.0597 0.147266,-0.0597 0.276758,-0.18028 v 0.26787 q -0.13457,0.0914 -0.285644,0.13711 -0.149805,0.0457 -0.317383,0.0457 -0.430371,0 -0.67793,-0.2628 -0.247558,-0.26406 -0.247558,-0.71982 0,-0.45703 0.247558,-0.71982 0.247559,-0.26407 0.67793,-0.26407 0.170117,0 0.319922,0.0457 0.151074,0.0444 0.283105,0.13457 z"
+       id="text82"
+       style="font-size:2.6px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="DC" />
+    <path
+       d="m 60.608398,146.80078 h 0.386719 v -1.33476 l -0.420703,0.0844 v -0.21562 l 0.418359,-0.0844 h 0.236719 v 1.55039 h 0.386719 V 147 h -1.007813 z m 1.689844,0 h 0.826172 V 147 h -1.110938 v -0.19922 q 0.134766,-0.13945 0.366797,-0.37383 0.233204,-0.23554 0.292969,-0.30351 0.113672,-0.12774 0.158203,-0.21563 0.0457,-0.0891 0.0457,-0.17461 0,-0.13945 -0.09844,-0.22734 -0.09727,-0.0879 -0.254297,-0.0879 -0.111328,0 -0.235547,0.0387 -0.123047,0.0387 -0.263672,0.11719 v -0.23906 q 0.142969,-0.0574 0.267188,-0.0867 0.124218,-0.0293 0.227343,-0.0293 0.271876,0 0.433594,0.13594 0.161719,0.13593 0.161719,0.36328 0,0.10781 -0.04102,0.20508 -0.03984,0.0961 -0.146484,0.22734 -0.0293,0.034 -0.186328,0.19688 -0.157031,0.16171 -0.442969,0.45351 z m 1.183594,-0.5543 h 0.631641 v 0.19219 h -0.631641 z m 1.209375,0.5543 h 0.826172 V 147 h -1.110938 v -0.19922 q 0.134766,-0.13945 0.366797,-0.37383 0.233203,-0.23554 0.292969,-0.30351 0.113672,-0.12774 0.158203,-0.21563 0.0457,-0.0891 0.0457,-0.17461 0,-0.13945 -0.09844,-0.22734 -0.09727,-0.0879 -0.254297,-0.0879 -0.111328,0 -0.235547,0.0387 -0.123047,0.0387 -0.263672,0.11719 v -0.23906 q 0.142969,-0.0574 0.267188,-0.0867 0.124218,-0.0293 0.227343,-0.0293 0.271875,0 0.433594,0.13594 0.161719,0.13593 0.161719,0.36328 0,0.10781 -0.04102,0.20508 -0.03984,0.0961 -0.146484,0.22734 -0.0293,0.034 -0.186328,0.19688 -0.157031,0.16171 -0.442969,0.45351 z m 1.829297,-0.63164 q -0.16875,0 -0.266015,0.0902 -0.09609,0.0902 -0.09609,0.24844 0,0.15821 0.09609,0.24844 0.09727,0.0902 0.266015,0.0902 0.16875,0 0.266016,-0.0902 0.09726,-0.0914 0.09726,-0.24844 0,-0.1582 -0.09726,-0.24844 -0.09609,-0.0902 -0.266016,-0.0902 z m -0.236719,-0.10078 q -0.152343,-0.0375 -0.23789,-0.1418 -0.08438,-0.10429 -0.08438,-0.25429 0,-0.20977 0.148828,-0.33165 0.15,-0.12187 0.410156,-0.12187 0.261328,0 0.410156,0.12187 0.148829,0.12188 0.148829,0.33165 0,0.15 -0.08555,0.25429 -0.08437,0.1043 -0.235547,0.1418 0.171094,0.0398 0.266015,0.15586 0.09609,0.11601 0.09609,0.28359 0,0.2543 -0.155859,0.39024 -0.154688,0.13593 -0.444141,0.13593 -0.289453,0 -0.445312,-0.13593 -0.154688,-0.13594 -0.154688,-0.39024 0,-0.16758 0.09609,-0.28359 0.09609,-0.11602 0.267187,-0.15586 z m -0.08672,-0.37383 q 0,0.13594 0.08438,0.21211 0.08555,0.0762 0.239062,0.0762 0.152344,0 0.237891,-0.0762 0.08672,-0.0762 0.08672,-0.21211 0,-0.13594 -0.08672,-0.21211 -0.08555,-0.0762 -0.237891,-0.0762 -0.153515,0 -0.239062,0.0762 -0.08438,0.0762 -0.08438,0.21211 z M 68.73418,147 68.066211,145.25039 h 0.247266 l 0.554297,1.47305 0.555468,-1.47305 h 0.246094 L 69.002539,147 Z"
+       id="text83"
+       style="font-size:2.4px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="12-28 V" />
+    <path
+       d="m 161.53925,143.32329 h 0.22798 v 1.0186 q 0,0.26954 0.0977,0.38858 0.0977,0.11792 0.3167,0.11792 0.21787,0 0.31557,-0.11792 0.0977,-0.11904 0.0977,-0.38858 v -1.0186 h 0.22798 v 1.04668 q 0,0.32793 -0.16284,0.49526 -0.16172,0.16734 -0.47842,0.16734 -0.31782,0 -0.48067,-0.16734 -0.16172,-0.16733 -0.16172,-0.49526 z m 2.71441,0.055 v 0.22124 q -0.12915,-0.0618 -0.2437,-0.0921 -0.11455,-0.0303 -0.22124,-0.0303 -0.18531,0 -0.28638,0.0719 -0.1,0.0719 -0.1,0.2044 0,0.11118 0.0663,0.16846 0.0674,0.0562 0.25381,0.091 l 0.13701,0.0281 q 0.25381,0.0483 0.37397,0.1707 0.12129,0.12129 0.12129,0.32568 0,0.24371 -0.16396,0.36949 -0.16284,0.12578 -0.47842,0.12578 -0.11904,0 -0.25381,-0.0269 -0.13364,-0.027 -0.27739,-0.0797 v -0.23359 q 0.13813,0.0775 0.27065,0.11679 0.13252,0.0393 0.26055,0.0393 0.19429,0 0.29985,-0.0764 0.10557,-0.0764 0.10557,-0.21787 0,-0.12353 -0.0764,-0.19316 -0.0752,-0.0696 -0.24819,-0.10445 l -0.13813,-0.0269 q -0.25381,-0.0505 -0.36724,-0.15835 -0.11343,-0.10781 -0.11343,-0.29985 0,-0.22237 0.1561,-0.35039 0.15723,-0.12803 0.43238,-0.12803 0.11792,0 0.24033,0.0213 0.12241,0.0213 0.25044,0.064 z m 0.68169,0.82095 v 0.6143 h 0.36387 q 0.18305,0 0.27065,-0.0752 0.0887,-0.0764 0.0887,-0.23247 0,-0.15723 -0.0887,-0.23135 -0.0876,-0.0752 -0.27065,-0.0752 z m 0,-0.68955 v 0.50537 h 0.33579 q 0.16621,0 0.24707,-0.0618 0.082,-0.0629 0.082,-0.19092 0,-0.1269 -0.082,-0.18979 -0.0809,-0.0629 -0.24707,-0.0629 z m -0.22686,-0.18643 h 0.5795 q 0.25942,0 0.3998,0.10781 0.14038,0.10782 0.14038,0.3066 0,0.15385 -0.0719,0.24482 -0.0719,0.091 -0.21114,0.11343 0.16734,0.0359 0.25943,0.15049 0.0932,0.11342 0.0932,0.28413 0,0.22461 -0.15273,0.34702 Q 165.59233,145 165.31045,145 h -0.60196 z"
+       id="text84"
+       style="font-size:2.3px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="USB" />
+    <path
+       d="m 87.695358,142.98418 h 0.418946 v -1.446 l -0.455762,0.0914 v -0.2336 l 0.453223,-0.0914 h 0.256445 v 1.67959 h 0.418945 V 143.2 h -1.091797 z"
+       id="text85"
+       style="font-size:2.6px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="1" />
+    <path
+       d="m 101.87182,142.98418 h 0.89502 V 143.2 h -1.20351 v -0.21582 q 0.14599,-0.15108 0.39736,-0.40498 0.25264,-0.25518 0.31738,-0.32881 0.12315,-0.13838 0.17139,-0.2336 0.0495,-0.0965 0.0495,-0.18916 0,-0.15107 -0.10664,-0.24629 -0.10537,-0.0952 -0.27549,-0.0952 -0.1206,0 -0.25517,0.0419 -0.1333,0.0419 -0.28565,0.12696 v -0.25899 q 0.15489,-0.0622 0.28946,-0.0939 0.13457,-0.0317 0.24628,-0.0317 0.29454,0 0.46973,0.14727 0.1752,0.14726 0.1752,0.39355 0,0.1168 -0.0444,0.22217 -0.0432,0.1041 -0.15869,0.24629 -0.0317,0.0368 -0.20185,0.21328 -0.17012,0.17519 -0.47989,0.49131 z"
+       id="text86"
+       style="font-size:2.6px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="2" />
+    <path
+       d="m 116.42788,142.17802 q 0.18408,0.0394 0.28691,0.16377 0.1041,0.12442 0.1041,0.30723 0,0.28057 -0.19297,0.43418 -0.19296,0.15361 -0.54843,0.15361 -0.11934,0 -0.24629,-0.0241 -0.12569,-0.0229 -0.26026,-0.0698 v -0.24756 q 0.10664,0.0622 0.2336,0.0939 0.12695,0.0317 0.26533,0.0317 0.24121,0 0.36689,-0.0952 0.12696,-0.0952 0.12696,-0.27676 0,-0.16758 -0.11807,-0.26152 -0.1168,-0.0952 -0.32627,-0.0952 h -0.2209 v -0.21074 h 0.23106 q 0.18916,0 0.28945,-0.0749 0.10029,-0.0762 0.10029,-0.21836 0,-0.146 -0.1041,-0.22344 -0.10283,-0.0787 -0.2958,-0.0787 -0.10537,0 -0.22597,0.0229 -0.12061,0.0229 -0.26534,0.0711 v -0.22852 q 0.146,-0.0406 0.27295,-0.0609 0.12823,-0.0203 0.24121,-0.0203 0.292,0 0.46211,0.1333 0.17012,0.13203 0.17012,0.35801 0,0.15742 -0.0901,0.2666 -0.0901,0.10791 -0.25644,0.1498 z"
+       id="text87"
+       style="font-size:2.6px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="3" />
+    <path
+       d="m 130.35551,141.52802 -0.64746,1.01182 h 0.64746 z m -0.0673,-0.22343 h 0.32246 v 1.23525 h 0.27041 v 0.21328 h -0.27041 V 143.2 h -0.25518 v -0.44688 h -0.85566 v -0.24756 z"
+       id="text88"
+       style="font-size:2.6px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="4" />
+    <path
+       d="m 141.62412,142.98418 h 0.89502 V 143.2 h -1.20352 v -0.21582 q 0.146,-0.15108 0.39737,-0.40498 0.25263,-0.25518 0.31738,-0.32881 0.12314,-0.13838 0.17138,-0.2336 0.0495,-0.0965 0.0495,-0.18916 0,-0.15107 -0.10664,-0.24629 -0.10538,-0.0952 -0.27549,-0.0952 -0.12061,0 -0.25518,0.0419 -0.1333,0.0419 -0.28564,0.12696 v -0.25899 q 0.15488,-0.0622 0.28945,-0.0939 0.13457,-0.0317 0.24629,-0.0317 0.29453,0 0.46973,0.14727 0.17519,0.14726 0.17519,0.39355 0,0.1168 -0.0444,0.22217 -0.0432,0.1041 -0.15869,0.24629 -0.0317,0.0368 -0.20186,0.21328 -0.17012,0.17519 -0.47988,0.49131 z m 1.4333,-0.10664 h 0.26787 V 143.2 h -0.26787 z m 0.829,-1.57295 h 1.00674 v 0.21582 h -0.77187 v 0.46465 q 0.0559,-0.019 0.11171,-0.0279 0.0559,-0.0102 0.11172,-0.0102 0.31739,0 0.50274,0.17393 0.18535,0.17392 0.18535,0.47099 0,0.30596 -0.19043,0.47608 -0.19043,0.16884 -0.53701,0.16884 -0.11934,0 -0.24375,-0.0203 -0.12315,-0.0203 -0.25518,-0.0609 v -0.25771 q 0.11426,0.0622 0.23614,0.0927 0.12187,0.0305 0.25771,0.0305 0.21963,0 0.34785,-0.11552 0.12822,-0.11553 0.12822,-0.31358 0,-0.19805 -0.12822,-0.31357 -0.12822,-0.11553 -0.34785,-0.11553 -0.10283,0 -0.20566,0.0229 -0.10157,0.0229 -0.20821,0.0711 z m 2.92119,1.625 v -0.50909 h -0.41894 v -0.21074 h 0.67285 v 0.81377 q -0.14854,0.10537 -0.32754,0.15996 -0.179,0.0533 -0.38213,0.0533 -0.44433,0 -0.6957,-0.25898 -0.2501,-0.26025 -0.2501,-0.72363 0,-0.46465 0.2501,-0.72364 0.25137,-0.26025 0.6957,-0.26025 0.18535,0 0.35166,0.0457 0.16758,0.0457 0.3085,0.13457 v 0.27295 q -0.14219,-0.1206 -0.30215,-0.18154 -0.15996,-0.0609 -0.33643,-0.0609 -0.34785,0 -0.52304,0.19424 -0.17393,0.19424 -0.17393,0.57891 0,0.38339 0.17393,0.57763 0.17519,0.19424 0.52304,0.19424 0.13584,0 0.24248,-0.0229 0.10665,-0.0241 0.1917,-0.0736 z"
+       id="text89"
+       style="font-size:2.6px;font-family:'DejaVu Sans';text-anchor:middle;fill:#e7e8e4"
+       aria-label="2.5G" />
+    <circle
+       cx="67"
+       cy="34"
+       r="2.4"
+       fill="#333433"
+       stroke="none"
+       stroke-width="1"
+       id="circle89" />
+    <circle
+       cx="174"
+       cy="34"
+       r="2.4"
+       fill="#333433"
+       stroke="none"
+       stroke-width="1"
+       id="circle90" />
+    <g
+       aria-label="Articulated antenna"
+       transform="translate(53 37) rotate(-26)"
+       id="g91">
+      <path
+         d="M-13 -32.5l.7-152.2Q-8 -190 13 -190v158q-.5 6-6 6H-6q-6 0-7-6.5Z"
+         fill="#3d3e3e"
+         stroke="#242525"
+         stroke-width="1.1"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path90" />
+      <path
+         d="M-10 -34v-149q7-3 20-4"
+         fill="none"
+         stroke="#575859"
+         stroke-width="0.7"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path91" />
+      <rect
+         x="-6"
+         y="-34"
+         width="12"
+         height="35"
+         rx="1.5"
+         fill="url(#black)"
+         stroke="#606161"
+         stroke-width="0.25"
+         id="rect91" />
+    </g>
+    <g
+       aria-label="Articulated antenna"
+       transform="translate(100 37) rotate(-7)"
+       id="g93">
+      <path
+         d="M-13 -32.5l.7-152.2Q-8 -190 13 -190v158q-.5 6-6 6H-6q-6 0-7-6.5Z"
+         fill="#3d3e3e"
+         stroke="#242525"
+         stroke-width="1.1"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path92" />
+      <path
+         d="M-10 -34v-149q7-3 20-4"
+         fill="none"
+         stroke="#575859"
+         stroke-width="0.7"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path93" />
+      <rect
+         x="-6"
+         y="-34"
+         width="12"
+         height="35"
+         rx="1.5"
+         fill="url(#black)"
+         stroke="#606161"
+         stroke-width="0.25"
+         id="rect93" />
+    </g>
+    <g
+       aria-label="Articulated antenna"
+       transform="translate(140 37) rotate(7)"
+       id="g95">
+      <path
+         d="M-13 -32.5l.7-152.2Q-8 -190 13 -190v158q-.5 6-6 6H-6q-6 0-7-6.5Z"
+         fill="#3d3e3e"
+         stroke="#242525"
+         stroke-width="1.1"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path94" />
+      <path
+         d="M-10 -34v-149q7-3 20-4"
+         fill="none"
+         stroke="#575859"
+         stroke-width="0.7"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path95" />
+      <rect
+         x="-6"
+         y="-34"
+         width="12"
+         height="35"
+         rx="1.5"
+         fill="url(#black)"
+         stroke="#606161"
+         stroke-width="0.25"
+         id="rect95" />
+    </g>
+    <g
+       aria-label="Articulated antenna"
+       transform="translate(187 37) rotate(26)"
+       id="g97">
+      <path
+         d="M-13 -32.5l.7-152.2Q-8 -190 13 -190v158q-.5 6-6 6H-6q-6 0-7-6.5Z"
+         fill="#3d3e3e"
+         stroke="#242525"
+         stroke-width="1.1"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path96" />
+      <path
+         d="M-10 -34v-149q7-3 20-4"
+         fill="none"
+         stroke="#575859"
+         stroke-width="0.7"
+         stroke-linecap="round"
+         stroke-linejoin="round"
+         id="path97" />
+      <rect
+         x="-6"
+         y="-34"
+         width="12"
+         height="35"
+         rx="1.5"
+         fill="url(#black)"
+         stroke="#606161"
+         stroke-width="0.25"
+         id="rect97" />
+    </g>
+  </g>
+</svg>

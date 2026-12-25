@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="391mm" height="391mm" viewBox="0 0 391 391">
+ <title>LHG 2 (RBLHG-2nD)</title>
+ <desc>Closed front elevation of the 391 mm 2.4 GHz grid dish, with hexagonal ribs, mesh and three-arm feed. The Fast Ethernet PoE jack is concealed behind the feed-arm door. The mounting pole is outside this view. Artwork by Triston Line, CC BY-SA 4.0.</desc>
+ <defs>
+ <linearGradient id="shell"><stop stop-color="#a9aaac"/><stop offset=".04" stop-color="#d7d7d7"/><stop offset=".12" stop-color="#e9e9e8"/><stop offset=".86" stop-color="#e8e8e7"/><stop offset=".96" stop-color="#d2d2d1"/><stop offset="1" stop-color="#fafaf9"/></linearGradient>
+ <linearGradient id="black" x2="0" y2="1"><stop stop-color="#242525"/><stop offset=".6" stop-color="#353636"/><stop offset="1" stop-color="#202121"/></linearGradient>
+ <linearGradient id="aluminum" x2="0" y2="1"><stop stop-color="#cbccc8"/><stop offset=".44" stop-color="#8b8d89"/><stop offset="1" stop-color="#e1e2df"/></linearGradient>
+ <pattern id="triangles" patternUnits="userSpaceOnUse" width="9" height="6"><rect width="9" height="6" fill="#262727"/><path d="M0 0h9M0 6h9M0 6L4.5 0 9 6" fill="none" stroke="#525450" stroke-width=".55"/></pattern>
+ <clipPath id="dish"><circle cx="195.5" cy="195.5" r="192"/></clipPath><pattern id="wire" patternUnits="userSpaceOnUse" width="4" height="4" patternTransform="rotate(45)"><path d="M0 0H4M0 0V4" stroke="#9ca4a7" stroke-width=".56" fill="none"/></pattern><pattern id="grid" patternUnits="userSpaceOnUse" width="38.98" height="67.5"><path d="M-19.49 -22.5l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM19.49 -22.5l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM58.47 -22.5l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM0 11.25l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM38.98 11.25l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM19.49 45.0l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5Z" fill="none" stroke="#adb2b4" stroke-width="3.2"/><path d="M-19.49 -22.5l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM19.49 -22.5l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM58.47 -22.5l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM0 11.25l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM38.98 11.25l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5ZM19.49 45.0l19.49 11.25v22.5l-19.49 11.25-19.49-11.25v-22.5Z" fill="none" stroke="#f1f1ef" stroke-width="1.9"/></pattern></defs>
+ <circle cx="195.5" cy="195.5" r="193.3" fill="url(#wire)" stroke="#a4abad" stroke-width="1.8"/>
+<g clip-path="url(#dish)"><rect x="0" y="0" width="391" height="391" rx="0" fill="url(#grid)" stroke="none" stroke-width="1"/></g>
+<circle cx="195.5" cy="195.5" r="193.5" fill="none" stroke="#eeefef" stroke-width="2.4"/>
+<path d="M25 94l116 56q18 6 31 4h48q14 3 30-4l116-56 5 11-105 66q-17 12-25 30-16 37-30 101l-7 84h-19l-9-82q-12-64-29-103-7-20-25-31L21 106Z" fill="url(#shell)" stroke="#aab1b2" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M25 96l118 56q19 8 34 3h40q16 4 34-3l113-55-102 70q-25 16-33 38l-14 31h-39l-13-31q-10-24-34-40Z" fill="#f3f3f1" stroke="#cbcdcd" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M144 169l-3 7m106-7l3 7" fill="none" stroke="#444a4d" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 238h55l-6 42q-1 10-10 10h-22q-9 0-10-10Z" fill="#e5e6e8" stroke="#b4b8bd" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 289h25" fill="none" stroke="#747b81" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M179 185q-1 25 28 34-17 1-25-8-8-9-3-26Zm10-5q4 24 27 31-17 1-24-8-6-8-3-23Z" fill="#bd2633" stroke="#b4232e" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+ </svg>
+ 

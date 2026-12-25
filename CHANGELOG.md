@@ -14,6 +14,11 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **Chateau 5G ax (S53UG+M-5HaxD2HaxD-TC&RG502Q-EA, rear):** rear elevation with four fitted antennas, four Gigabit jacks, 2.5GbE, USB-A and DC input.
+- **Chateau LTE12 (RBD53G-5HacD2HnD-TC&EG12-EA, rear):** rear elevation of the original LTE12 with five Gigabit Ethernet ports, twin SMA sockets, USB-A and DC input.
+- **LHG 2 (RBLHG-2nD):** front elevation of the 391 mm 2.4 GHz dish with hexagonal ribs and a three-arm feed.
+- **mANTBox 19s (RB921GS-5HPacD-19S, inner panel):** open connector bay with DC, SFP, Ethernet PoE input and reset.
+- **OmniTIK 5 PoE ac (RBOmniTikPG-5HacD, inner panel):** open connector bay with five Gigabit Ethernet jacks, PoE markings, USB-A and reset.
 - **RB433GL:** component-side view with three Gigabit Ethernet jacks, USB-A, DC input and three MiniPCI sockets.
 - **RB433UAH:** component-side view with three Fast Ethernet jacks, DB9 console, two USB-A ports, microSD and three MiniPCI sockets.
 - **RB600A:** component-side view with three Gigabit Ethernet jacks, DB9 console, four MiniPCI slots and the daughterboard header.
