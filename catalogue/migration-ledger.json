@@ -458,17 +458,18 @@
     "date": "2026-12-25",
     "batch": "13",
     "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
-    "production_commit": "00c39e831a8a943b9a4b7d7839c21e0acd3b511a",
+    "production_commit": "ce31f717711b8af3d015c1a8b3bf5a5b4e6f907e",
     "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
     "migrated_paths": [],
     "new_paths": [
-      "svg/routerboard/RB433GL.svg",
-      "svg/routerboard/RB433UAH.svg",
-      "svg/routerboard/RB600A.svg",
-      "svg/routerboard/RB711-5Hn-U.svg"
+      "svg/lte-5g/S53UG+M-5HaxD2HaxD-TC&RG502Q-EA_rear.svg",
+      "svg/lte-5g/RBD53G-5HacD2HnD-TC&EG12-EA_rear.svg",
+      "svg/wireless-systems/RBLHG-2nD.svg",
+      "svg/wireless-systems/RB921GS-5HPacD-19S_panel.svg",
+      "svg/wireless-systems/RBOmniTikPG-5HacD_panel.svg"
     ],
     "upstream_covered_in_selected_batch": [],
-    "history_note": "Four new RouterBOARD stencils. RB711-5Hn-U adapts canonical production PCB outlines from RB711-5Hn-M. All 52 immutable archive assets were retained."
+    "history_note": "Second Batch 13 checkpoint: two Chateau rear elevations, two outdoor connector bays, and one LHG dish elevation. No legacy asset migrated. All 52 archived assets retained."
   },
   "production_reconciliation_history": [
     {
@@ -748,6 +749,23 @@
       ],
       "upstream_covered_in_selected_batch": [],
       "history_note": "Four new RouterBOARD stencils. RB711-5Hn-U adapts canonical production PCB outlines from RB711-5Hn-M. All 52 immutable archive assets were retained."
+    },
+    {
+      "date": "2026-12-25",
+      "batch": "13",
+      "upstream_dev": "df8d04958829812a4c8b1b801ae7a77244f65336",
+      "production_commit": "ce31f717711b8af3d015c1a8b3bf5a5b4e6f907e",
+      "archive_commit": "33911f8998fab7357edaf31eb231c58148f81f9d",
+      "migrated_paths": [],
+      "new_paths": [
+        "svg/lte-5g/S53UG+M-5HaxD2HaxD-TC&RG502Q-EA_rear.svg",
+        "svg/lte-5g/RBD53G-5HacD2HnD-TC&EG12-EA_rear.svg",
+        "svg/wireless-systems/RBLHG-2nD.svg",
+        "svg/wireless-systems/RB921GS-5HPacD-19S_panel.svg",
+        "svg/wireless-systems/RBOmniTikPG-5HacD_panel.svg"
+      ],
+      "upstream_covered_in_selected_batch": [],
+      "history_note": "Second Batch 13 checkpoint: two Chateau rear elevations, two outdoor connector bays, and one LHG dish elevation. No legacy asset migrated. All 52 archived assets retained."
     }
   ]
 }

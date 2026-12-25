@@ -7,7 +7,7 @@ Generated from the existing 358-row catalogue at 4b6ff90ddbde12e876df7cd96b622c0
 | 10 | 16 | 3 | IN_PROGRESS |
 | 11 | 17 | 6 | IN_PROGRESS |
 | 12 | 14 | 3 | IN_PROGRESS |
-| 13 | 15 | 4 | IN_PROGRESS |
+| 13 | 15 | 9 | IN_PROGRESS |
 | 14 | 12 | 0 | PENDING |
 | 15 | 13 | 0 | PENDING |
 | 16 | 10 | 0 | PENDING |
@@ -97,7 +97,7 @@ December 24 checkpoints: three new stencils, two verified kit aliases, one verif
 
 ## Batch 13
 
-December 25 RouterBOARD checkpoint: four new component-side stencils verified. Other Batch 13 dispositions are pending.
+December 25 checkpoints: nine new stencils, one verified colour alias, three roadmap-only deferrals and two exact open connector-bay reference blockers. Batch 13 remains in progress. Batch 14 is next if earlier blockers and deferrals remain.
 
 | ID | Product | Code |
 |---|---|---|
