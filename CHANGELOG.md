@@ -14,6 +14,10 @@ Versions follow `MAJOR.MINOR.PATCH`: see *Versions* in [README](README.md).
 - `vector-hq/` removed: previous library files stay available in releases v1.2–v1.4.1.
 
 ### New models
+- **RB433GL:** component-side view with three Gigabit Ethernet jacks, USB-A, DC input and three MiniPCI sockets.
+- **RB433UAH:** component-side view with three Fast Ethernet jacks, DB9 console, two USB-A ports, microSD and three MiniPCI sockets.
+- **RB600A:** component-side view with three Gigabit Ethernet jacks, DB9 console, four MiniPCI slots and the daughterboard header.
+- **RB711-5Hn-U:** component-side view of the U.FL variant with a Fast Ethernet jack and perforated RF shield.
 - **RB711-5Hn-M:** component-side view with Fast Ethernet, a populated MMCX socket, a perforated RF shield and four mounting holes.
 - **wAP 4G kit (RBwAPR-2nD&R11e-4G, inner panel):** inner connector bay with Fast Ethernet PoE input, four-pin automotive DC, barrel DC, reset and a SIM slot.
 - **NetMetal 5SHP (RB921UAGS-5SHPacD-NM, inner panel):** open connector bay of the dual-chain 5SHP with SFP, Gigabit Ethernet PoE input, USB-A and reset.
